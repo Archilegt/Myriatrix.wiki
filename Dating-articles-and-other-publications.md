@@ -1,0 +1,15 @@
+Myriatrix biblio module has a field for capturing precise publication dates of articles. When a new bibliographic entry is being created and the Publication Type selected is "Journal Article", there will be a field "Date Published" in the tab "Publication". That field allows entering date in the format "MM/YYYY" and "DD/MM/YYYY". 
+When dating old articles, multiple situations can occur. Sometimes the year needs correction, sometimes the specific month and day are "known" but are not printed on the article's pages.
+There are several resources for dating articles, books and other publications. The aim of this wiki is to keep a running list of those resources. It will be of help to Myriatrix users wishing to populate the field "Date Published" with correct and precise information.
+
+**List of resources:**
+
+**Annals and Magazine of Natural History**: Exact publication dates for the Annals and related journals are recorded in: Evenhuis, N. L. (2003) Publication and dating of the journals forming the Annals and Magazine of Natural History and the Journal of Natural History. Zootaxa, 385, 1–68.
+
+**Entomological News**: Exact dates at which the numbers were mailed at the post office for distribution are recorded at the beginning of each volume. See example at [BHL](https://www.biodiversitylibrary.org/page/2739467).
+
+**Journal of Natural History**: Exact publication dates from 1967 until October 30, 2003 are recorded in: Evenhuis, N. L. (2003) Publication and dating of the journals forming the Annals and Magazine of Natural History and the Journal of Natural History. Zootaxa, 385, 1–68.
+
+**Revista do Museu Paulista**: For taxa published in the Revista and other publications of the Museu Paulista, the following paper is most useful: Camargo-Andrade, Carlos Amadeu de. 1936 [1937]. lndice das formas novas e noves nomes technicos vindos a lume na “Revista” e nas outras publicações do Museu Paulista desde sua fundação até junho de 1936. Revista do Museu Paulista, 21: 671-838. (Published 4.ix.1936) [https://www.biodiversitylibrary.org/page/48581434](https://www.biodiversitylibrary.org/page/48581434)
+
+**Proceedings of the United States National Museum**: Exact publication dates are recorded in the table of contents of the respective volume. See an article dated as "January 27, 1960" at [BHL](https://www.biodiversitylibrary.org/page/7304211). 
