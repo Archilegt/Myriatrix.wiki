@@ -1,6 +1,5 @@
-Myriatrix biblio module has a field for capturing precise publication dates of articles. When a new bibliographic entry is being created and the "Publication Type" selected is "Journal Article", a field "Date Published" is shown in the tab "Publication". That field allows entering date in the format "MM/YYYY" and "DD/MM/YYYY". 
-When dating old articles, multiple situations can occur. Sometimes the year needs correction, sometimes the specific month and day are "known" but are not printed on the article's pages.
-There are several resources for dating articles, books and other publications. The aim of this wiki is to keep a running list of those resources. It will be of help to Myriatrix users wishing to populate the field "Date Published" with correct and precise information.
+Myriatrix biblio module has a field for capturing precise publication dates of articles. When a new bibliographic entry is being created and the "Publication Type" selected is "Journal Article", a field "Date Published" is shown in the tab "Publication". That field allows entering date in the format "MM/YYYY" and "DD/MM/YYYY".  
+When dating old articles, multiple situations can occur. Sometimes the year needs correction, sometimes the specific month and day are "known" but are not printed on the article's pages. There are several resources for dating articles, books and other publications. The aim of this wiki is to keep a running list of those resources. It will be of help to Myriatrix users wishing to populate the field "Date Published" with correct and precise information.
 
 **List of resources:**
 
