@@ -5,6 +5,8 @@ When dating old articles, multiple situations can occur. Sometimes the year need
 
 **Annals and Magazine of Natural History**: Exact publication dates for the Annals and related journals are recorded in: Evenhuis, N. L. (2003): Publication and dating of the journals forming the Annals and Magazine of Natural History and the Journal of Natural History. Zootaxa, 385, 1–68.  
 
+**Arthropoda Selecta**: Exact publication dates of Arthropoda Selecta issues can be found at https://kmkjournals.com/journals/AS/AS_Exact_Publ_Dates
+
 **Edinburgh Encyclopaedia**: See some publication dates, with year or month precision, in: Sherborn, C. D. (1937): Brewster's Edinburgh Encyclopaedia. Issued in 18 vols. from 18- to 1830. Journal of the Society for the Bibliography of Natural History, 1 (4): 112. https://doi.org/10.3366/jsbnh.1937.1.4.112
 
 **Entomological News**: Exact dates at which the numbers were mailed at the post office for distribution are recorded at the beginning of each volume. See example at [BHL](https://www.biodiversitylibrary.org/page/2739467).  
@@ -16,6 +18,8 @@ When dating old articles, multiple situations can occur. Sometimes the year need
 **Proceedings of the Zoological Society of London**: Duncan, F.M. (1937). On the dates of publication of the Society’s ‘Proceedings,’ 1859–1926. With an appendix containing the dates of publication of 'Proceedings,' 1830–1858, compiled by the late F.H. Waterhouse, and of the ‘Transactions,’ 1833–1869, by the late Henry Peavot, originally published in P.Z.S. 1893, 1913. Proceedings of the Zoological Society of London, (section A), 107: 71–84.  
 
 **Revista do Museu Paulista**: For taxa published in the Revista and other publications of the Museu Paulista, the following paper is most useful: Camargo-Andrade, Carlos Amadeu de. (1936) [1937]: lndice das formas novas e noves nomes technicos vindos a lume na “Revista” e nas outras publicações do Museu Paulista desde sua fundação até junho de 1936. Revista do Museu Paulista, 21: 671-838. (Published 4.ix.1936) [https://www.biodiversitylibrary.org/page/48581434](https://www.biodiversitylibrary.org/page/48581434)  
+
+**Russian Entomological Journal**: Exact publication dates of Russian Entomological Journal issues can be found at https://kmkjournals.com/journals/REJ/REJ_Exact_Publ_Dates
 
 **Transactions of the Linnean Society of London**: Exact publication dates for Series I are recorded in: Raphael, S. (1970): The publication dates of the Transactions of the Linnean Society of London, Series I, 1791-1875. Biological Journal of the Linnean Society, 2 (1): 61-76. https://doi.org/10.1111/j.1095-8312.1970.tb01688.x  
 
