@@ -4,6 +4,7 @@ When dating old articles, multiple situations can occur. Sometimes the year need
 **List of resources:**
 
 **Annalen des Naturhistorischen Museums in Wien**: Bauernfeind & Kourgli (2013) showed that the Annalen "were at least sometimes issued as dated preprints and that the evidence available to establish the correct date of publication must be examined carefully. Examples are provided from the 1930s. No full study of the problem is known." See: Bauernfeind, E. & A. Kourgli (2013): Dating of papers published in the "Annalen des Naturhistorischen Museums in Wien", Austria, vols. 33/1919 – vol. 83/1979. _Zoological Bibliography_, 2 (4): 143–150. https://www.biodiversitylibrary.org/page/54037893
+
 For additional (but summarized) information on the publication series of the Natural History Museum in Vienna, see: Gaal, S. & E. Vitek (1998): Die Publikationsreihen des Naturhistorischen Museums in Wien. _Annalen des Naturhistorischen Museums in Wien_, 100B: 11–14. http://verlag.nhm-wien.ac.at/pdfs/100B_011014_Gaal.pdf
 
 **Annals and Magazine of Natural History**: Exact publication dates for the Annals and related journals are recorded in: Evenhuis, N. L. (2003): Publication and dating of the journals forming the Annals and Magazine of Natural History and the Journal of Natural History. _Zootaxa_, 385: 1–68.  
