@@ -1,6 +1,8 @@
 [Myriatrix biblio module](http://myriatrix.myspecies.info/biblio) has a field for capturing precise publication dates of articles. When a new bibliographic entry is being created and the "Publication Type" selected is "Journal Article", a field "Date Published" is shown in the tab "Publication". That field allows entering a date in the format "MM/YYYY" and "DD/MM/YYYY".  
 When dating old articles, multiple situations can occur. Sometimes the year needs correction, sometimes the specific month and day are "known" but not printed on the article's pages. There are several resources for dating articles, books and other publications. The aim of this wiki is to keep a running list of those resources. It will be of help to Myriatrix users wishing to populate the field "Date Published" with correct and precise information.
 
+_Last updated: 1.xii.2020_
+
 **List of resources:**
 
 **Annalen des Naturhistorischen Museums in Wien**: Bauernfeind & Kourgli (2013) showed that the Annalen "were at least sometimes issued as dated preprints and that the evidence available to establish the correct date of publication must be examined carefully. Examples are provided from the 1930s. No full study of the problem is known." See: Bauernfeind, E. & A. Kourgli (2013): Dating of papers published in the "Annalen des Naturhistorischen Museums in Wien", Austria, vols. 33/1919 – vol. 83/1979. _Zoological Bibliography_, 2 (4): 143–150. https://www.biodiversitylibrary.org/page/54037893
@@ -14,6 +16,10 @@ For additional (but summarized) information on the publication series of the Nat
 **Edinburgh Encyclopaedia**: See some publication dates, with year or month precision, in: Sherborn, C. D. (1937): Brewster's Edinburgh Encyclopaedia. Issued in 18 vols. from 18- to 1830. _Journal of the Society for the Bibliography of Natural History_, 1 (4): 112. https://doi.org/10.3366/jsbnh.1937.1.4.112
 
 **Entomological News**: Exact dates at which the numbers were mailed at the post office for distribution are recorded at the beginning of each volume. See example at [BHL](https://www.biodiversitylibrary.org/page/2739467).  
+
+**Godeffroy Museum Sales Catalogs**: Historical and bibliographical information on the Godeffroy Catalogs can be found in: Bieler, R & R. E. Petit (2012): Molluscan taxa in the publications of the Museum Godeffroy of Hamburg, with a discussion of the Godeffroy Sales Catalogs (1864–1884), the Journal des Museum Godeffroy (1873–1910), and a history of the museum. _Zootaxa_, 3511. Magnolia Press, New Zealand, 80 pp. ISBN 978-1-77557-022-6 (paperback).  
+
+**Journal des Museum Godeffroy**: Historical and bibliographical information on the Godeffroy Catalogs can be found in: Bieler, R & R. E. Petit (2012): Molluscan taxa in the publications of the Museum Godeffroy of Hamburg, with a discussion of the Godeffroy Sales Catalogs (1864–1884), the Journal des Museum Godeffroy (1873–1910), and a history of the museum. _Zootaxa_, 3511. Magnolia Press, New Zealand, 80 pp. ISBN 978-1-77557-022-6 (paperback).
 
 **Journal of Natural History**: Exact publication dates from 1967 until October 30, 2003 are recorded in: Evenhuis, N. L. (2003): Publication and dating of the journals forming the Annals and Magazine of Natural History and the Journal of Natural History. _Zootaxa_, 385: 1–68.  
 
