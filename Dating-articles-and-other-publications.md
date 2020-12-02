@@ -1,7 +1,7 @@
 [Myriatrix biblio module](http://myriatrix.myspecies.info/biblio) has a field for capturing precise publication dates of articles. When a new bibliographic entry is being created and the "Publication Type" selected is "Journal Article", a field "Date Published" is shown in the tab "Publication". That field allows entering a date in the format "MM/YYYY" and "DD/MM/YYYY".  
 When dating old articles, multiple situations can occur. Sometimes the year needs correction, sometimes the specific month and day are "known" but not printed on the article's pages. There are several resources for dating articles, books and other publications. The aim of this wiki is to keep a running list of those resources. It will be of help to Myriatrix users wishing to populate the field "Date Published" with correct and precise information.
 
-_Last updated: 1.xii.2020_
+_Last updated: 2.xii.2020_
 
 **List of resources:**
 
@@ -20,6 +20,8 @@ For additional (but summarized) information on the publication series of the Nat
 **Godeffroy Museum Sales Catalogs**: Historical and bibliographical information on the Godeffroy Catalogs can be found in: Bieler, R & R. E. Petit (2012): Molluscan taxa in the publications of the Museum Godeffroy of Hamburg, with a discussion of the Godeffroy Sales Catalogs (1864–1884), the Journal des Museum Godeffroy (1873–1910), and a history of the museum. _Zootaxa_, 3511. Magnolia Press, New Zealand, 80 pp. ISBN 978-1-77557-022-6 (paperback). https://doi.org/10.11646/zootaxa.3511.1.1  
 
 **Journal des Museum Godeffroy**: Historical and bibliographical information on the Godeffroy Catalogs can be found in: Bieler, R & R. E. Petit (2012): Molluscan taxa in the publications of the Museum Godeffroy of Hamburg, with a discussion of the Godeffroy Sales Catalogs (1864–1884), the Journal des Museum Godeffroy (1873–1910), and a history of the museum. _Zootaxa_, 3511. Magnolia Press, New Zealand, 80 pp. ISBN 978-1-77557-022-6 (paperback). https://doi.org/10.11646/zootaxa.3511.1.1  
+
+**Journal of the Linnean Society of London (Zoology)**: Exact publication dates of the numbers (including pagination) composing a volume are recorded on a dedicated page of said volume. See dating page for volume 24 at [BHL](https://www.biodiversitylibrary.org/page/31652422).  
 
 **Journal of Natural History**: Exact publication dates from 1967 until October 30, 2003 are recorded in: Evenhuis, N. L. (2003): Publication and dating of the journals forming the Annals and Magazine of Natural History and the Journal of Natural History. _Zootaxa_, 385: 1–68.  
 
