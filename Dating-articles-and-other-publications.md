@@ -1,13 +1,15 @@
 [Myriatrix biblio module](http://myriatrix.myspecies.info/biblio) has a field for capturing precise publication dates of articles. When a new bibliographic entry is being created and the "Publication Type" selected is "Journal Article", a field "Date Published" is shown in the tab "Publication". That field allows entering a date in the format "MM/YYYY" and "DD/MM/YYYY".  
 When dating old articles, multiple situations can occur. Sometimes the year needs correction, sometimes the specific month and day are "known" but not printed on the article's pages. There are several resources for dating articles, books and other publications. The aim of this wiki is to keep a running list of those resources. It will be of help to Myriatrix users wishing to populate the field "Date Published" with correct and precise information.
 
-_Last updated: 4.xii.2020_
+_Last updated: 15.xii.2020_
 
 **List of resources:**
 
 **Annalen des Naturhistorischen Museums in Wien**: Bauernfeind & Kourgli (2013) showed that the Annalen "were at least sometimes issued as dated preprints and that the evidence available to establish the correct date of publication must be examined carefully. Examples are provided from the 1930s. No full study of the problem is known." See: Bauernfeind, E. & A. Kourgli (2013): Dating of papers published in the "Annalen des Naturhistorischen Museums in Wien", Austria, vols. 33/1919 – vol. 83/1979. _Zoological Bibliography_, 2 (4): 143–150. https://www.biodiversitylibrary.org/page/54037893
 
 For additional (but summarized) information on the publication series of the Natural History Museum in Vienna, see: Gaal, S. & E. Vitek (1998): Die Publikationsreihen des Naturhistorischen Museums in Wien. _Annalen des Naturhistorischen Museums in Wien_, 100B: 11–14. http://verlag.nhm-wien.ac.at/pdfs/100B_011014_Gaal.pdf
+
+**Annales de la Société Entomologique de France**: Some exact publication dates can be found in the reports of the society meetings, published in the _Bulletin de la Société Entomologique de France_. See example for the _Annales_ 67, fascicle 3 in the _Bulletin_ for 1898, p. 361, at [BHL](https://www.biodiversitylibrary.org/page/9927362). Additional dating resources for the _Annales_, compiled by Neal Evenhuis, can be found [here](http://hbs.bishopmuseum.org/dating/annsocentfr.html).
 
 **Annals and Magazine of Natural History**: Exact publication dates for the Annals and related journals are recorded in: Evenhuis, N. L. (2003): Publication and dating of the journals forming the Annals and Magazine of Natural History and the Journal of Natural History. _Zootaxa_, 385: 1–68.  
 
