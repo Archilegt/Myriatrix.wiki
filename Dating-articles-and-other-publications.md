@@ -11,7 +11,7 @@ For additional (but summarized) information on the publication series of the Nat
 
 **Annales de la Société Entomologique de France**: Some exact publication dates can be found in the reports of the society meetings, published in the _Bulletin de la Société Entomologique de France_. See example for the _Annales_ 67, fascicle 3 in the _Bulletin_ for 1898, p. 361, at [BHL](https://www.biodiversitylibrary.org/page/9927362). Additional dating resources for the _Annales_, compiled by Neal Evenhuis, can be found [here](http://hbs.bishopmuseum.org/dating/annsocentfr.html).
 
-**Annals and Magazine of Natural History**: Exact publication dates for the Annals and related journals are recorded in: Evenhuis, N. L. (2003): Publication and dating of the journals forming the Annals and Magazine of Natural History and the Journal of Natural History. _Zootaxa_, 385: 1–68.  
+**Annals and Magazine of Natural History**: Exact publication dates for the Annals and related journals are recorded in: Evenhuis, N. L. (2003): Publication and dating of the journals forming the Annals and Magazine of Natural History and the Journal of Natural History. _Zootaxa_, 385: 1–68. https://doi.org/10.11646/zootaxa.385.1.1  
 
 **Arthropoda Selecta**: Exact publication dates of Arthropoda Selecta issues can be found at https://kmkjournals.com/journals/AS/AS_Exact_Publ_Dates
 See also: Mikhailov K.G. & S. I. Golovatch (2020): The exact publication date in Arthropoda Selecta — what does this mean? _Arthropoda Selecta_, 29 (1): 151–153. https://doi.org/10.15298/arthsel.29.1.14  
