@@ -1,7 +1,7 @@
 [Myriatrix biblio module](http://myriatrix.myspecies.info/biblio) has a field for capturing precise publication dates of articles. When a new bibliographic entry is being created and the "Publication Type" selected is "Journal Article", a field "Date Published" is shown in the tab "Publication". That field allows entering a date in the format "MM/YYYY" and "DD/MM/YYYY".  
 When dating old articles, multiple situations can occur. Sometimes the year needs correction, sometimes the specific month and day are "known" but not printed on the article's pages. There are several resources for dating articles, books and other publications. The aim of this wiki is to keep a running list of those resources. It will be of help to Myriatrix users wishing to populate the field "Date Published" with correct and precise information.
 
-_Last updated: 14.i.2020_
+_Last updated: 20.i.2021_
 
 **List of resources:**
 
@@ -14,12 +14,13 @@ For additional (but summarized) information on the publication series of the Nat
 **Annals and Magazine of Natural History**: Exact publication dates for the Annals and related journals are recorded in: Evenhuis, N. L. (2003): Publication and dating of the journals forming the Annals and Magazine of Natural History and the Journal of Natural History. _Zootaxa_, 385: 1–68.  
 
 **Arthropoda Selecta**: Exact publication dates of Arthropoda Selecta issues can be found at https://kmkjournals.com/journals/AS/AS_Exact_Publ_Dates
+See also: Mikhailov K.G. & S. I. Golovatch (2020): The exact publication date in Arthropoda Selecta — what does this mean? _Arthropoda Selecta_, 29 (1): 151–153. https://doi.org/10.15298/arthsel.29.1.14  
 
 **Biologia Centrali-Americana**: Publication dates (month, year) for BCA parts (including pagination and plates) can be found in: Lyal, C. H. C. (2011): The dating of the Biologia Centrali-Americana. _Zoological Bibliography or Opera Zoologica_, 1 (2): 67–100. https://www.biodiversitylibrary.org/page/54040742  
 For remarks on "Volume 14. Chilopoda and Diplopoda", see [Lyal (2011: 77)](https://www.biodiversitylibrary.org/page/54040752) and for the publication dates see [Lyal (2011: 79, table 14)](https://www.biodiversitylibrary.org/page/54040754).  
 "_Volume 14. Chilopoda and Diplopoda. Pocock, R. I., 1895-1910, pp. i + 1-217, pls. i-xv. Published in 9 Parts, as set out in Table 14. Part CCVII included the unnumbered Title page. While the whole volume was published under the title 'Chilopoda and Diplopoda', the text in Parts CXXVI-CXXVII was published under the title 'Chilopoda', and in Parts CLXXX-CCVII under the title 'Diplopoda'._"  
 
-**Edinburgh Encyclopaedia**: See some publication dates, with year or month precision, in: Sherborn, C. D. (1937): Brewster's Edinburgh Encyclopaedia. Issued in 18 vols. from 18- to 1830. _Journal of the Society for the Bibliography of Natural History_, 1 (4): 112. https://doi.org/10.3366/jsbnh.1937.1.4.112
+**Edinburgh Encyclopaedia**: See some publication dates, with year or month precision, in: Sherborn, C. D. (1937): Brewster's Edinburgh Encyclopaedia. Issued in 18 vols. from 18- to 1830. _Journal of the Society for the Bibliography of Natural History_, 1 (4): 112. https://doi.org/10.3366/jsbnh.1937.1.4.112  
 
 **Entomological News**: Exact dates at which the numbers were mailed at the post office for distribution are recorded at the beginning of each volume. See example at [BHL](https://www.biodiversitylibrary.org/page/2739467).  
 
@@ -43,4 +44,6 @@ For remarks on "Volume 14. Chilopoda and Diplopoda", see [Lyal (2011: 77)](https
 
 **Transactions of the Linnean Society of London**: Exact publication dates for Series I are recorded in: Raphael, S. (1970): The publication dates of the Transactions of the Linnean Society of London, Series I, 1791-1875. _Biological Journal of the Linnean Society_, 2 (1): 61-76. https://doi.org/10.1111/j.1095-8312.1970.tb01688.x  
 
-**Transactions of the Zoological Society of London**: Duncan, F.M. (1937): On the dates of publication of the Society’s ‘Proceedings,’ 1859–1926. With an appendix containing the dates of publication of 'Proceedings,' 1830–1858, compiled by the late F.H. Waterhouse, and of the ‘Transactions,’ 1833–1869, by the late Henry Peavot, originally published in P.Z.S. 1893, 1913. _Proceedings of the Zoological Society of London_, (section A), 107: 71–84.
+**Transactions of the Zoological Society of London**: Duncan, F.M. (1937): On the dates of publication of the Society’s ‘Proceedings,’ 1859–1926. With an appendix containing the dates of publication of 'Proceedings,' 1830–1858, compiled by the late F.H. Waterhouse, and of the ‘Transactions,’ 1833–1869, by the late Henry Peavot, originally published in P.Z.S. 1893, 1913. _Proceedings of the Zoological Society of London_, (section A), 107: 71–84.  
+
+**Zoologischer Anzeiger**: Exact publication dates of the numbers are recorded in the table of contents appearing on the first page of each number. Reprints of individual articles bear the exact publication date of the corresponding number. See example of exact date for vol. 34, number 5, at [BHL](https://www.biodiversitylibrary.org/page/30144132).
