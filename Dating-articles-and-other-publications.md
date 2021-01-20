@@ -38,7 +38,7 @@ For remarks on "Volume 14. Chilopoda and Diplopoda", see [Lyal (2011: 77)](https
 
 **Revista do Museu Paulista**: For taxa published in the Revista and other publications of the Museu Paulista, the following paper is most useful: Camargo-Andrade, Carlos Amadeu de. (1936) [1937]: lndice das formas novas e noves nomes technicos vindos a lume na “Revista” e nas outras publicações do Museu Paulista desde sua fundação até junho de 1936. _Revista do Museu Paulista_, 21: 671-838. (Published 4.ix.1936) [https://www.biodiversitylibrary.org/page/48581434](https://www.biodiversitylibrary.org/page/48581434)  
 
-**Revue suisse de zoologie**: Exact publication dates of the numbers are recorded in the table of contents of the respective volume. See example for volume 10, numbers 1 and 2, at [BHL](https://www.biodiversitylibrary.org/page/9476966).  
+**Revue suisse de Zoologie**: Exact publication dates of the numbers are recorded in the table of contents of the respective volume. See example for volume 10, numbers 1 and 2, at [BHL](https://www.biodiversitylibrary.org/page/9476966).  
 
 **Russian Entomological Journal**: Exact publication dates of Russian Entomological Journal issues can be found at https://kmkjournals.com/journals/REJ/REJ_Exact_Publ_Dates
 
