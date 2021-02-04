@@ -38,6 +38,8 @@ For remarks on "Volume 14. Chilopoda and Diplopoda", see [Lyal (2011: 77)](https
 
 **Journal of the Linnean Society of London (Zoology)**: Exact publication dates of the numbers (including pagination) composing a volume are recorded on a dedicated page of said volume. See dating page for volume 24 at [BHL](https://www.biodiversitylibrary.org/page/31652422).  
 
+**Proceedings of the Biological Society of Washington**: Exact publication dates are printed on the first page of each article. See example for volume 71, article 38 at [BHL](https://www.biodiversitylibrary.org/page/34647906).
+
 **Proceedings of the United States National Museum**: Exact publication dates are recorded in the table of contents of the respective volume. See an article dated as "January 27, 1960" at [BHL](https://www.biodiversitylibrary.org/page/7304211).  
 
 **Proceedings of the Zoological Society of London**: Duncan, F.M. (1937): On the dates of publication of the Society’s ‘Proceedings,’ 1859–1926. With an appendix containing the dates of publication of 'Proceedings,' 1830–1858, compiled by the late F.H. Waterhouse, and of the ‘Transactions,’ 1833–1869, by the late Henry Peavot, originally published in P.Z.S. 1893, 1913. _Proceedings of the Zoological Society of London, (section A)_, 107: 71–84. https://doi.org/10.1111/j.1469-7998.1937.tb08500.x  
