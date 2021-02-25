@@ -20,6 +20,7 @@ Subphylum Myriapoda Latreille, 1796
 &nbsp;Class Diplopoda  
 &nbsp;&nbsp;Family Polyxenidae  
 &nbsp;&nbsp;&nbsp;Subfamily Macroxeninae Condé in Condé et Nguyen Duy-Jacquemin, 2008  
+&nbsp;&nbsp;&nbsp;Subfamily Monographinae Condé in Condé et Nguyen Duy-Jacquemin, 2008  
 
 &nbsp;&nbsp;Family Glomeridae Leach, 1816  
 &nbsp;&nbsp;&nbsp;Subfamily Glomerinae Leach, 1816  
