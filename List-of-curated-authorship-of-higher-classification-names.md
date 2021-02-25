@@ -14,7 +14,7 @@ Subphylum Myriapoda Latreille, 1796
 &nbsp;&nbsp;Order Scolopendromorpha Pocock, 1895  
 &nbsp;&nbsp;Order Geophilomorpha Pocock, 1896  
 
-&nbsp;Class Diplopoda
+&nbsp;Class Diplopoda  
 &nbsp;&nbsp;Family Polyxenidae  
 &nbsp;&nbsp;&nbsp;Subfamily Macroxeninae Condé in Condé et Nguyen Duy-Jacquemin, 2008  
 
