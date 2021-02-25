@@ -6,12 +6,21 @@ Phylum Onychophora Grube, 1850
   
   
 Subphylum Myriapoda Latreille, 1796  
-&nbsp;Family Polyxenidae  
-&nbsp;&nbsp;Subfamily Macroxeninae Condé in Condé et Nguyen Duy-Jacquemin, 2008  
+&nbsp;Class Chilopoda
+&nbsp;&nbsp;Order Scutigeromorpha Pocock, 1895  
+&nbsp;&nbsp;Order Lithobiomorpha Pocock, 1895  
+&nbsp;&nbsp;Order Craterostigmomorpha Pocock, 1902  
+&nbsp;&nbsp;Order Devonobiomorpha Shear & Bonamo, 1988  
+&nbsp;&nbsp;Order Scolopendromorpha Pocock, 1895  
+&nbsp;&nbsp;Order Geophilomorpha Pocock, 1896  
 
-&nbsp;Family Glomeridae Leach, 1816  
-&nbsp;&nbsp;Subfamily Glomerinae Leach, 1816  
+&nbsp;Class Diplopoda
+&nbsp;&nbsp;Family Polyxenidae  
+&nbsp;&nbsp;&nbsp;Subfamily Macroxeninae Condé in Condé et Nguyen Duy-Jacquemin, 2008  
 
-&nbsp;Family Pachybolidae Cook, 1897  
-&nbsp;&nbsp;Subfamily Pachybolinae Cook, 1897  
-&nbsp;&nbsp;&nbsp;Tribe Pachybolini Cook, 1897  
+&nbsp;&nbsp;Family Glomeridae Leach, 1816  
+&nbsp;&nbsp;&nbsp;Subfamily Glomerinae Leach, 1816  
+
+&nbsp;&nbsp;Family Pachybolidae Cook, 1897  
+&nbsp;&nbsp;&nbsp;Subfamily Pachybolinae Cook, 1897  
+&nbsp;&nbsp;&nbsp;&nbsp;Tribe Pachybolini Cook, 1897  
