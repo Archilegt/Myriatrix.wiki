@@ -1,7 +1,7 @@
 [Myriatrix biblio module](http://myriatrix.myspecies.info/biblio) has a field for capturing precise publication dates of articles. When a new bibliographic entry is being created and the "Publication Type" selected is "Journal Article", a field "Date Published" is shown in the tab "Publication". That field allows entering a date in the format "MM/YYYY" and "DD/MM/YYYY".  
 When dating old articles, multiple situations can occur. Sometimes the year needs correction, sometimes the specific month and day are "known" but not printed on the article's pages. There are several resources for dating articles, books and other publications. The aim of this wiki is to keep a running list of those resources. It will be of help to Myriatrix users wishing to populate the field "Date Published" with correct and precise information.
 
-_Last updated: 4.ii.2021_
+_Last updated: 25.ii.2021_
 
 **List of resources:**
 
@@ -43,6 +43,8 @@ For remarks on "Volume 14. Chilopoda and Diplopoda", see [Lyal (2011: 77)](https
 **Proceedings of the United States National Museum**: Exact publication dates are recorded in the table of contents of the respective volume. See an article dated as "January 27, 1960" at [BHL](https://www.biodiversitylibrary.org/page/7304211).  
 
 **Proceedings of the Zoological Society of London**: Duncan, F.M. (1937): On the dates of publication of the Society’s ‘Proceedings,’ 1859–1926. With an appendix containing the dates of publication of 'Proceedings,' 1830–1858, compiled by the late F.H. Waterhouse, and of the ‘Transactions,’ 1833–1869, by the late Henry Peavot, originally published in P.Z.S. 1893, 1913. _Proceedings of the Zoological Society of London, (section A)_, 107: 71–84. https://doi.org/10.1111/j.1469-7998.1937.tb08500.x  
+
+**Quarterly Journal of Microscopical Science**: The publication date (down to month and year) of the quarterly numbers of a given volume is given on the table of contents of said volume. See example for volume 45, number 179, new series, at [BHL](https://www.biodiversitylibrary.org/page/14709325).  
 
 **Revista do Museu Paulista**: For taxa published in the Revista and other publications of the Museu Paulista, the following paper is most useful: Camargo-Andrade, Carlos Amadeu de. (1936) [1937]: lndice das formas novas e noves nomes technicos vindos a lume na “Revista” e nas outras publicações do Museu Paulista desde sua fundação até junho de 1936. _Revista do Museu Paulista_, 21: 671-838. (Published 4.ix.1936) [https://www.biodiversitylibrary.org/page/48581434](https://www.biodiversitylibrary.org/page/48581434)  
 
