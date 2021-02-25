@@ -1,0 +1,16 @@
+The scope of the list is from phylum-rank names down to family-rank names (including subfamilies and tribes). The aim is to stabilize authorship (e.g., Author, year) of names in the higher classification of Onychophora and Myriapoda. Taxonomic ranks are included for providing context and guidance, but this list is not meant to support any hypothesis of classification.  
+
+_Last updated: 25.ii.2021_  
+
+Phylum Onychophora Grube, 1850  
+  
+  
+Subphylum Myriapoda Latreille, 1796  
+ Family Polyxenidae  
+  Subfamily Macroxeninae Condé in Condé et Nguyen Duy-Jacquemin, 2008  
+ Family Glomeridae Leach, 1816  
+  Subfamily Glomerinae Leach, 1816  
+
+ Family Pachybolidae Cook, 1897  
+  Subfamily Pachybolinae Cook, 1897  
+   Tribe Pachybolini Cook, 1897  
