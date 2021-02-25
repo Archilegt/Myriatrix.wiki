@@ -6,7 +6,7 @@ Phylum Onychophora Grube, 1850
   
   
 Subphylum Myriapoda Latreille, 1796  
-&nbsp;Class Chilopoda
+&nbsp;Class Chilopoda  
 &nbsp;&nbsp;Order Scutigeromorpha Pocock, 1895  
 &nbsp;&nbsp;Order Lithobiomorpha Pocock, 1895  
 &nbsp;&nbsp;Order Craterostigmomorpha Pocock, 1902  
