@@ -10,11 +10,12 @@ Subphylum Myriapoda Latreille, 1796
 &nbsp;&nbsp;Order Scutigeromorpha Pocock, 1895  
 &nbsp;&nbsp;Order Lithobiomorpha Pocock, 1895  
 &nbsp;&nbsp;Order Craterostigmomorpha Pocock, 1902  
-&nbsp;&nbsp;&nbsp;Family Craterostigmidae Pocock, 1902  
+&nbsp;&nbsp;&nbsp;&nbsp;Family Craterostigmidae Pocock, 1902  
 &nbsp;&nbsp;Order Devonobiomorpha Shear & Bonamo, 1988  
-&nbsp;&nbsp;&nbsp;Devonobiidae Shear & Bonamo, 1988  
+&nbsp;&nbsp;&nbsp;&nbsp;Devonobiidae Shear & Bonamo, 1988  
 &nbsp;&nbsp;Order Scolopendromorpha Pocock, 1895  
 &nbsp;&nbsp;Order Geophilomorpha Pocock, 1896  
+&nbsp;&nbsp;&nbsp;&nbsp;Family Geophilidae Leach, 1816  
 
 &nbsp;Class Diplopoda  
 &nbsp;&nbsp;Family Polyxenidae  
