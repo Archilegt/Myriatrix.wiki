@@ -30,5 +30,5 @@ Subphylum Myriapoda Latreille, 1796
 &nbsp;&nbsp;&nbsp;&nbsp;Tribe Pachybolini Cook, 1897  
 
 &nbsp;Class Pauropoda  
-&nbsp;&nbsp;Family Pauropodidae Lubbock, 1867  
-&nbsp;&nbsp;&nbsp;Subfamily Pauropodinae Lubbock, 1867  
+&nbsp;&nbsp;Family Pauropodidae Lubbock, 1868  
+&nbsp;&nbsp;&nbsp;Subfamily Pauropodinae Lubbock, 1868  
