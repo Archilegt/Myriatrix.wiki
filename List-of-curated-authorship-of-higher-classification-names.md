@@ -1,6 +1,6 @@
 The scope of the list is from phylum-rank names down to family-rank names (including subfamilies and tribes). The aim is to stabilize authorship (e.g., Author, year) of names in the higher classification of Onychophora and Myriapoda. Taxonomic ranks are included for providing context and guidance, but this list is not meant to support any hypothesis of classification.  
 
-_Last updated: 25.ii.2021_  
+_Last updated: 26.ii.2021_  
 
 Phylum Onychophora Grube, 1850  
   
@@ -28,3 +28,7 @@ Subphylum Myriapoda Latreille, 1796
 &nbsp;&nbsp;Family Pachybolidae Cook, 1897  
 &nbsp;&nbsp;&nbsp;Subfamily Pachybolinae Cook, 1897  
 &nbsp;&nbsp;&nbsp;&nbsp;Tribe Pachybolini Cook, 1897  
+
+&nbsp;Class Pauropoda  
+&nbsp;&nbsp;Family Pauropodidae Lubbock, 1867  
+&nbsp;&nbsp;&nbsp;Subfamily Pauropodinae Lubbock, 1867  
