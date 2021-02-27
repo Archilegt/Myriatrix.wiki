@@ -36,7 +36,7 @@ For remarks on "Volume 14. Chilopoda and Diplopoda", see [Lyal (2011: 77)](https
 
 **Journal of Natural History**: Exact publication dates from 1967 until October 30, 2003 are recorded in: Evenhuis, N. L. (2003): Publication and dating of the journals forming the Annals and Magazine of Natural History and the Journal of Natural History. _Zootaxa_, 385: 1–68. https://doi.org/10.11646/zootaxa.385.1.1  
 
-**Journal of Proceedings of the Entomological Society of London**: Exact publication dates are recorded in: Wheeler, G. (1912): On the dates of the publications of the Entomological Society of London. _Transactions of the Royal Entomological Society of London_, 59 (4): 750-767. https://doi.org/10.1111/j.1365-2311.1912.tb02207.x  
+**Journal of Proceedings of the Entomological Society of London**: Exact publication dates from 7th November 1834 to 30th January 1896 were recorded by Wheeler (1912). The "Proceedings" were published together with the "Transactions", except for the "Proceedings" from 1840 to 1846 inclusive, which were published in separate sheets. Since the beginning of the year 1896 each part has borne the month and day of publication, and with very few exceptions these may be taken as correct. The three cases of more important discrepancy (Vol. for 1900, Part 3; Vol. for 1903, Part 2; Vol. for 1907, Part 5) were also clarified by Wheeler (1912: 764, Appendix C). See: Wheeler, G. (1912): On the dates of the publications of the Entomological Society of London. _Transactions of the Royal Entomological Society of London_, 59 (4): 750-767. https://doi.org/10.1111/j.1365-2311.1912.tb02207.x  
 
 **Journal of the Linnean Society of London (Zoology)**: Exact publication dates of the numbers (including pagination) composing a volume are recorded on a dedicated page of said volume. See dating page for volume 24 at [BHL](https://www.biodiversitylibrary.org/page/31652422).  
 
@@ -54,7 +54,7 @@ For remarks on "Volume 14. Chilopoda and Diplopoda", see [Lyal (2011: 77)](https
 
 **Russian Entomological Journal**: Exact publication dates of Russian Entomological Journal issues can be found at https://kmkjournals.com/journals/REJ/REJ_Exact_Publ_Dates  
 
-**Transactions of the Entomological Society of London**: Exact publication dates are recorded in: Wheeler, G. (1912): On the dates of the publications of the Entomological Society of London. _Transactions of the Royal Entomological Society of London_, 59 (4): 750-767. https://doi.org/10.1111/j.1365-2311.1912.tb02207.x  
+**Transactions of the Entomological Society of London**: Exact publication dates from 7th November 1834 to 30th January 1896 were recorded by Wheeler (1912). Since the beginning of the year 1896 each part has borne the month and day of publication, and with very few exceptions these may be taken as correct. The three cases of more important discrepancy (Vol. for 1900, Part 3; Vol. for 1903, Part 2; Vol. for 1907, Part 5) were also clarified by Wheeler (1912: 764, Appendix C). See: Wheeler, G. (1912): On the dates of the publications of the Entomological Society of London. _Transactions of the Royal Entomological Society of London_, 59 (4): 750-767. https://doi.org/10.1111/j.1365-2311.1912.tb02207.x  
 
 **Transactions of the Linnean Society of London**: Exact publication dates for Series I are recorded in: Raphael, S. (1970): The publication dates of the Transactions of the Linnean Society of London, Series I, 1791-1875. _Biological Journal of the Linnean Society_, 2 (1): 61-76. https://doi.org/10.1111/j.1095-8312.1970.tb01688.x  
 
