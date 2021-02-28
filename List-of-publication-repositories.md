@@ -1,6 +1,6 @@
 This alphabetical list of online repositories is intended as an aid in the search for free online versions of publications on Onychophora and Myriapoda.  
 
-_Last updated: 26.ii.2021_  
+_Last updated: 28.ii.2021_  
 
 **BHL - Biodiversity Heritage Library**  
 https://www.biodiversitylibrary.org/  
@@ -9,6 +9,10 @@ The Biodiversity Heritage Library (BHL) is the world’s largest open access dig
 **BUGZ - Bibliography of New Zealand Terrestrial Invertebrates**  
 http://www.bugz.org.nz/WebForms/about.aspx  
 Full-text electronic archive of the Bibliography of New Zealand Terrestrial Invertebrates 1775-1993. It contains a literature database of 16,080 articles on the terrestrial invertebrates of New Zealand, published between 1775 and 1993 and provides full-text indexing of the more than 200,000 pages of text scanned from the articles of the BUGS bibliography.  
+
+**Gallica**  
+https://gallica.bnf.fr  
+Gallica is the digital library of the National Library of France and its partners. Online since 1997, it is enriched every week with thousands of new features and now offers access to several million documents.  
 
 **J-STAGE**  
 https://www.jstage.jst.go.jp/  
