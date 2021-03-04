@@ -1,6 +1,6 @@
 This alphabetical list of online repositories is intended as an aid in the search for free online versions of publications on Onychophora and Myriapoda.  
 
-_Last updated: 3.iii.2021_  
+_Last updated: 4.iii.2021_  
 
 **BHL - Biodiversity Heritage Library**  
 https://www.biodiversitylibrary.org/  
@@ -13,6 +13,10 @@ Full-text electronic archive of the Bibliography of New Zealand Terrestrial Inve
 **Gallica**  
 https://gallica.bnf.fr  
 Gallica is the digital library of the National Library of France and its partners. Online since 1997, it is enriched every week with thousands of new features and now offers access to several million documents.  
+
+**HathiTrust Digital Library**  
+https://www.hathitrust.org/  
+HathiTrust is a partnership of academic and research institutions, offering a collection of millions of titles digitized from libraries around the world.  
 
 **J-STAGE**  
 https://www.jstage.jst.go.jp/  
