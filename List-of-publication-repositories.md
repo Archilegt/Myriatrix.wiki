@@ -6,6 +6,10 @@ _Last updated: 4.iii.2021_
 https://www.biodiversitylibrary.org/  
 The Biodiversity Heritage Library (BHL) is the world’s largest open access digital library for biodiversity literature and archives. BHL is revolutionizing global research by providing free, worldwide access to knowledge about life on Earth. The BHL portal provides free access to hundreds of thousands of volumes, comprising over 59 million pages, from the 15th-21st centuries.  
 
+**Biblioteca Digital del Real Jardín Botánico de Madrid**  
+https://bibdigital.rjb.csic.es/  
+By 2021 it contains circa 7900 documents and 1.9 million pages. It includes publications more recent than those in the BHL.  
+
 **BUGZ - Bibliography of New Zealand Terrestrial Invertebrates**  
 http://www.bugz.org.nz/WebForms/about.aspx  
 Full-text electronic archive of the Bibliography of New Zealand Terrestrial Invertebrates 1775-1993. It contains a literature database of 16,080 articles on the terrestrial invertebrates of New Zealand, published between 1775 and 1993 and provides full-text indexing of the more than 200,000 pages of text scanned from the articles of the BUGS bibliography.  
