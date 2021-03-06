@@ -25,6 +25,9 @@ Subphylum Myriapoda Latreille, 1796
 &nbsp;&nbsp;Family Glomeridae Leach, 1816  
 &nbsp;&nbsp;&nbsp;Subfamily Glomerinae Leach, 1816  
 
+&nbsp;&nbsp;Family Julidae Leach, 1814  
+&nbsp;&nbsp;&nbsp;Subfamily Julinae Leach, 1814  
+
 &nbsp;&nbsp;Family Pachybolidae Cook, 1897  
 &nbsp;&nbsp;&nbsp;Subfamily Pachybolinae Cook, 1897  
 &nbsp;&nbsp;&nbsp;&nbsp;Tribe Pachybolini Cook, 1897  
