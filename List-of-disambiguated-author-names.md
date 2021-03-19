@@ -1,7 +1,7 @@
 A few myriapodologists and onychophorologists share the same surname. In those cases, it is necessary to disambiguate the authorship of taxa by adding the initials of the given names. Initials must be followed by a period. If more than one initial is used, there must be no space between the periods and the initials. Between the ultimate given name initial's period and the surname there must be a space.  
 There is an alphabetic list of surnames below, with the full author names followed by an = symbol and the standardized disambiguated author names (initials and surname).  
 
-_Last updated: 28.ii.2021_  
+_Last updated: 19.iii.2021_  
 
 **Brade-Birks**  
 Stanley Graham Brade-Birks (1887 – 28.01.1982) = S.G. Brade-Birks  
@@ -16,6 +16,10 @@ Carl Ludwig Koch (21.09.1778 – 23.08.1857) = C.L. Koch
 Ludwig Carl Christian Koch (08.11.1825 – 01.11.1908) = L. Koch  
 Lucien Everard Koch (1932 – ?) = L.E. Koch  
 
+**Liu**  
+Haipeng Liu = H. Liu  
+Weixin Liu = W. Liu  
+  
 **Nguyen**  
 Anh Duc Nguyen = A.D. Nguyen  
 Son Giang Nguyen = S.G. Nguyen  
