@@ -1,6 +1,6 @@
 The scope of the list is from phylum-rank names down to family-rank names (including subfamilies and tribes). The aim is to stabilize authorship (e.g., Author, year) of names in the higher classification of Onychophora and Myriapoda. Taxonomic ranks are included for providing context and guidance, but this list is not meant to support any hypothesis of classification.  
 
-_Last updated: 6.iii.2021_  
+_Last updated: 4.iv.2021_  
 
 Phylum Onychophora Grube, 1850  
   
@@ -24,6 +24,10 @@ Subphylum Myriapoda Latreille, 1796
 
 &nbsp;&nbsp;Family Glomeridae Leach, 1816  
 &nbsp;&nbsp;&nbsp;Subfamily Glomerinae Leach, 1816  
+
+&nbsp;&nbsp;Family Zephroniidae Gray in Jones, 1843  
+&nbsp;&nbsp;&nbsp;Subfamily Zephroniinae Gray in Jones, 1843  
+&nbsp;&nbsp;&nbsp;&nbsp;Tribe Zephroniini Gray in Jones, 1843  
 
 &nbsp;&nbsp;Family Julidae Leach, 1814  
 &nbsp;&nbsp;&nbsp;Subfamily Julinae Leach, 1814  
