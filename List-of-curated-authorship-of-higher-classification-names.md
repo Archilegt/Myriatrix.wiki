@@ -12,7 +12,7 @@ Subphylum Myriapoda Latreille, 1796
 &nbsp;&nbsp;Order Craterostigmomorpha Pocock, 1902  
 &nbsp;&nbsp;&nbsp;&nbsp;Family Craterostigmidae Pocock, 1902  
 &nbsp;&nbsp;Order Devonobiomorpha Shear & Bonamo, 1988  
-&nbsp;&nbsp;&nbsp;&nbsp;Devonobiidae Shear & Bonamo, 1988  
+&nbsp;&nbsp;&nbsp;&nbsp;Family Devonobiidae Shear & Bonamo, 1988  
 &nbsp;&nbsp;Order Scolopendromorpha Pocock, 1895  
 &nbsp;&nbsp;Order Geophilomorpha Pocock, 1896  
 &nbsp;&nbsp;&nbsp;&nbsp;Family Geophilidae Leach, 1816  
@@ -35,6 +35,8 @@ Subphylum Myriapoda Latreille, 1796
 &nbsp;&nbsp;Family Pachybolidae Cook, 1897  
 &nbsp;&nbsp;&nbsp;Subfamily Pachybolinae Cook, 1897  
 &nbsp;&nbsp;&nbsp;&nbsp;Tribe Pachybolini Cook, 1897  
+
+&nbsp;&nbsp;Suborder Rhinocricidea Pitz & Sierwald, 2010  
 
 &nbsp;Class Pauropoda Lubbock, 1868  
 &nbsp;&nbsp;Family Pauropodidae Lubbock, 1868  
