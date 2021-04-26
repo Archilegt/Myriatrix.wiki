@@ -1,7 +1,7 @@
 [Myriatrix biblio module](http://myriatrix.myspecies.info/biblio) has a field for capturing precise publication dates of articles. When a new bibliographic entry is being created and the "Publication Type" selected is "Journal Article", a field "Date Published" is shown in the tab "Publication". That field allows entering a date in the format "MM/YYYY" and "DD/MM/YYYY".  
 When dating old articles, multiple situations can occur. Sometimes the year needs correction, sometimes the specific month and day are "known" but not printed on the article's pages. There are several resources for dating articles, books and other publications. The aim of this wiki is to keep a running list of those resources. It will be of help to Myriatrix users wishing to populate the field "Date Published" with correct and precise information.
 
-_Last updated: 31.iii.2021_
+_Last updated: 26.iv.2021_
 
 **List of resources:**
 
@@ -54,7 +54,9 @@ For remarks on "Volume 14. Chilopoda and Diplopoda", see [Lyal (2011: 77)](https
 
 **Russian Entomological Journal**: Exact publication dates of Russian Entomological Journal issues can be found at https://kmkjournals.com/journals/REJ/REJ_Exact_Publ_Dates  
 
-**Senckenbergiana biologica**: A list showing all publications and publication dates from volume 73 (1994) to volume 88 (2008) (inverted chronologically, the most recent volume at the top), is available at the [Saturnia website](http://www.saturnia.de/senck-biol/sebio-cont.htm).
+**Senckenbergiana biologica**: A list showing all publications and publication dates from volume 73 (1994) to volume 88 (2008) (inverted chronologically, the most recent volume at the top), is available at the [Saturnia website](http://www.saturnia.de/senck-biol/sebio-cont.htm).  
+
+**The Canadian Entomologist**: Publication dates down to month are shown on the first page of each number. See example for volume 41, number 1 at [BHL](https://www.biodiversitylibrary.org/page/3073617). Month and year are also printed at the foot of the page where each article starts.  
 
 **Transactions of the Entomological Society of London**: Exact publication dates from 7th November 1834 to 30th January 1896 were recorded by Wheeler (1912). Since the beginning of the year 1896 each part has borne the month and day of publication, and with very few exceptions these may be taken as correct. The three cases of more important discrepancy (Vol. for 1900, Part 3; Vol. for 1903, Part 2; Vol. for 1907, Part 5) were also clarified by Wheeler (1912: 764, Appendix C). See: Wheeler, G. (1912): On the dates of the publications of the Entomological Society of London. _Transactions of the Royal Entomological Society of London_, 59 (4): 750-767. https://doi.org/10.1111/j.1365-2311.1912.tb02207.x  
 
