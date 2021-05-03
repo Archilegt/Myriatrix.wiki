@@ -1,7 +1,7 @@
 [Myriatrix biblio module](http://myriatrix.myspecies.info/biblio) has a field for capturing precise publication dates of articles. When a new bibliographic entry is being created and the "Publication Type" selected is "Journal Article", a field "Date Published" is shown in the tab "Publication". That field allows entering a date in the format "MM/YYYY" and "DD/MM/YYYY".  
 When dating old articles, multiple situations can occur. Sometimes the year needs correction, sometimes the specific month and day are "known" but not printed on the article's pages. There are several resources for dating articles, books and other publications. The aim of this wiki is to keep a running list of those resources. It will be of help to Myriatrix users wishing to populate the field "Date Published" with correct and precise information.
 
-_Last updated: 2.v.2021_
+_Last updated: 3.v.2021_
 
 **List of resources:**
 
@@ -66,6 +66,8 @@ For remarks on "Volume 14. Chilopoda and Diplopoda", see [Lyal (2011: 77)](https
 
 **Transactions of the Linnean Society of London**: Exact publication dates for Series I are recorded in: Raphael, S. (1970): The publication dates of the Transactions of the Linnean Society of London, Series I, 1791-1875. _Biological Journal of the Linnean Society_, 2 (1): 61-76. https://doi.org/10.1111/j.1095-8312.1970.tb01688.x  
 
-**Transactions of the Zoological Society of London**:  Exact publication dates are recorded in: Duncan, F.M. (1937): On the dates of publication of the Society’s ‘Proceedings,’ 1859–1926. With an appendix containing the dates of publication of 'Proceedings,' 1830–1858, compiled by the late F.H. Waterhouse, and of the ‘Transactions,’ 1833–1869, by the late Henry Peavot, originally published in P.Z.S. 1893, 1913. _Proceedings of the Zoological Society of London_, (section A), 107: 71–84. https://doi.org/10.1111/j.1469-7998.1937.tb08500.x  
+**Transactions of the Zoological Society of London**: Exact publication dates are recorded in: Duncan, F.M. (1937): On the dates of publication of the Society’s ‘Proceedings,’ 1859–1926. With an appendix containing the dates of publication of 'Proceedings,' 1830–1858, compiled by the late F.H. Waterhouse, and of the ‘Transactions,’ 1833–1869, by the late Henry Peavot, originally published in P.Z.S. 1893, 1913. _Proceedings of the Zoological Society of London_, (section A), 107: 71–84. https://doi.org/10.1111/j.1469-7998.1937.tb08500.x  
+
+**Zoologica: scientific contributions of the New York Zoological Society**: Exact publication dates for the parts of each volume are given in the table of contents of the respective volume, and on the cover page of each part. See examples of dates in the table of contents of volume 32, parts 1-4, at [BHL](https://www.biodiversitylibrary.org/page/50978764). See example of date on the cover page of volume 32, part 1, at [BHL](https://www.biodiversitylibrary.org/page/50978765).  
 
 **Zoologischer Anzeiger**: Exact publication dates of the numbers are recorded in the table of contents appearing on the first page of each number. Reprints of individual articles bear the exact publication date of the corresponding number. See example of exact date for vol. 34, number 5, at [BHL](https://www.biodiversitylibrary.org/page/30144132).
