@@ -44,6 +44,8 @@ For remarks on "Volume 14. Chilopoda and Diplopoda", see [Lyal (2011: 77)](https
 
 **Journal of the Linnean Society of London (Zoology)**: Exact publication dates of the numbers (including pagination) composing a volume are recorded on a dedicated page of said volume. See dating page for volume 24 at [BHL](https://www.biodiversitylibrary.org/page/31652422).  
 
+**Lunds universitets årsskrift, n. f., avd. 2**: The articles in the Lunds universitets årsskrift, n. f., bear two parallel numbering systems, one for the volumes of the årsskrift and one for the volumes of the “Kungl. Fysiografiska sällskapets handlingar, ny följd”. Exact printing dates of the numbers (articles) are recorded on the last page. Those printing dates are used as a proxy (earliest date) for publication dates.  
+
 **Occasional Papers of the Museum of Zoology, University of Michigan**: The Occasional Papers were issued separately to libraries and specialists, and, when a sufficient number of pages were printed to make a volume, a title page, table of contents, and index were supplied to libraries and individuals on the mailing list for the entire series. The articles are "numbers", and each bear an exact date on the first page. See example for number 97 at [BHL](https://www.biodiversitylibrary.org/page/13902269).  
 
 **Proceedings of the Biological Society of Washington**: Exact publication dates are printed on the first page of each article. See example for volume 71, article 38 at [BHL](https://www.biodiversitylibrary.org/page/34647906).
