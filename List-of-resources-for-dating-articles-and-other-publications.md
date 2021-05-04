@@ -1,7 +1,7 @@
 [Myriatrix biblio module](http://myriatrix.myspecies.info/biblio) has a field for capturing precise publication dates of articles. When a new bibliographic entry is being created and the "Publication Type" selected is "Journal Article", a field "Date Published" is shown in the tab "Publication". That field allows entering a date in the format "MM/YYYY" and "DD/MM/YYYY".  
 When dating old articles, multiple situations can occur. Sometimes the year needs correction, sometimes the specific month and day are "known" but not printed on the article's pages. There are several resources for dating articles, books and other publications. The aim of this wiki is to keep a running list of those resources. It will be of help to Myriatrix users wishing to populate the field "Date Published" with correct and precise information.
 
-_Last updated: 3.v.2021_
+_Last updated: 4.v.2021_
 
 **List of resources:**
 
@@ -19,6 +19,8 @@ See also: Mikhailov K.G. & S. I. Golovatch (2020): The exact publication date in
 **Biologia Centrali-Americana**: Publication dates (month, year) for BCA parts (including pagination and plates) can be found in: Lyal, C. H. C. (2011): The dating of the Biologia Centrali-Americana. _Zoological Bibliography or Opera Zoologica_, 1 (2): 67–100. https://www.biodiversitylibrary.org/page/54040742  
 For remarks on "Volume 14. Chilopoda and Diplopoda", see [Lyal (2011: 77)](https://www.biodiversitylibrary.org/page/54040752) and for the publication dates see [Lyal (2011: 79, table 14)](https://www.biodiversitylibrary.org/page/54040754).  
 "_Volume 14. Chilopoda and Diplopoda. Pocock, R. I., 1895-1910, pp. i + 1-217, pls. i-xv. Published in 9 Parts, as set out in Table 14. Part CCVII included the unnumbered Title page. While the whole volume was published under the title 'Chilopoda and Diplopoda', the text in Parts CXXVI-CXXVII was published under the title 'Chilopoda', and in Parts CLXXX-CCVII under the title 'Diplopoda'._"  
+
+**Bulletin du Muséum National d'Histoire Naturelle, Paris, 4e série, section A - Zoologie, biologie et écologie animales**: Each number has a final page stating the date when the printing of the number was concluded and the date when the previous number was distributed. See example of printing date for volume 3, number 3, on page 935 of the same, at [BHL](https://www.biodiversitylibrary.org/page/58270921). See example of distribution date for volume 3, number 3, on page 1228 of volume 3, number 4, at [BHL](https://www.biodiversitylibrary.org/page/58276127). The latter is to be used as publication date.  
 
 **Bulletin of the Museum of Comparative Zoology at Harvard College**: Publication date down to month is printed on each number and also given on the table of contents of the respective volume. See example for volume 62 at [BHL](https://www.biodiversitylibrary.org/page/30093533).  
 
