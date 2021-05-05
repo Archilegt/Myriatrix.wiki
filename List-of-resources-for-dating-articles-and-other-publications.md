@@ -1,7 +1,7 @@
 [Myriatrix biblio module](http://myriatrix.myspecies.info/biblio) has a field for capturing precise publication dates of articles. When a new bibliographic entry is being created and the "Publication Type" selected is "Journal Article", a field "Date Published" is shown in the tab "Publication". That field allows entering a date in the format "MM/YYYY" and "DD/MM/YYYY".  
 When dating old articles, multiple situations can occur. Sometimes the year needs correction, sometimes the specific month and day are "known" but not printed on the article's pages. There are several resources for dating articles, books and other publications. The aim of this wiki is to keep a running list of those resources. It will be of help to Myriatrix users wishing to populate the field "Date Published" with correct and precise information.
 
-_Last updated: 4.v.2021_
+_Last updated: 5.v.2021_
 
 **List of resources:**
 
@@ -48,7 +48,9 @@ For remarks on "Volume 14. Chilopoda and Diplopoda", see [Lyal (2011: 77)](https
 
 **Occasional Papers of the Museum of Zoology, University of Michigan**: The Occasional Papers were issued separately to libraries and specialists, and, when a sufficient number of pages were printed to make a volume, a title page, table of contents, and index were supplied to libraries and individuals on the mailing list for the entire series. The articles are "numbers", and each bear an exact date on the first page. See example for number 97 at [BHL](https://www.biodiversitylibrary.org/page/13902269).  
 
-**Proceedings of the Biological Society of Washington**: Exact publication dates are printed on the first page of each article. See example for volume 71, article 38 at [BHL](https://www.biodiversitylibrary.org/page/34647906).
+**Proceedings of the Biological Society of Washington**: Exact publication dates are printed on the first page of each article. See example for volume 71, article 38 at [BHL](https://www.biodiversitylibrary.org/page/34647906).  
+
+**Proceedings of the Entomological Society of Washington**: Exact publication dates (mailing dates) are printed on the back cover page of each issue. See example for volume 79, issue 3 (for July 1977, mailed August 5, 1977) at [BHL](https://www.biodiversitylibrary.org/page/16301728).  
 
 **Proceedings of the United States National Museum**: Exact publication dates are recorded in the table of contents of the respective volume. See an article dated as "January 27, 1960" at [BHL](https://www.biodiversitylibrary.org/page/7304211). For dates of early preprints see: Blackwelder, R. E. (1952): Preprints of Proc. U.S. National Museum, 1890-1897. _Systematic Zoology_, 1 (2): 86-89. https://doi.org/10.2307/2411369  
 
