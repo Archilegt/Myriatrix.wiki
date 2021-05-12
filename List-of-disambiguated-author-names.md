@@ -23,7 +23,7 @@ Weixin Liu = W. Liu
 **Muralewič**  
 Муралевич, Вячеслав Степанович  
 Muralewič, W. S.  
-https://ru.wikipedia.org/wiki/ Муралевич,_Вячеслав_Степанович  
+https://ru.wikipedia.org/wiki/Муралевич,_Вячеслав_Степанович  
   
 **Nguyen**  
 Anh Duc Nguyen = A.D. Nguyen  
