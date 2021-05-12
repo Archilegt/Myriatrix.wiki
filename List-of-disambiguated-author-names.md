@@ -20,7 +20,7 @@ Lucien Everard Koch (1932 – ?) = L.E. Koch
 Haipeng Liu = H. Liu  
 Weixin Liu = W. Liu  
 
-**Muralewič**
+**Muralewič**  
 Муралевич, Вячеслав Степанович  
 Muralewič, W. S.  
 https://ru.wikipedia.org/wiki/ Муралевич,_Вячеслав_Степанович  
