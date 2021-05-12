@@ -21,9 +21,9 @@ Haipeng Liu = H. Liu
 Weixin Liu = W. Liu  
 
 **Muralewič**  
-Муралевич, Вячеслав Степанович  
-Muralewič, W. S.  
-https://ru.wikipedia.org/wiki/Муралевич,_Вячеслав_Степанович  
+[Муралевич, Вячеслав Степанович](https://ru.wikipedia.org/wiki/Муралевич,_Вячеслав_Степанович)  
+[Muralewič, W. S., 1913](https://www.biodiversitylibrary.org/page/30126855)  
+Four spellings were in use in ChiloBase 2.0 as of 12.v.2021: "Muralevitch", "Muralevitsch", "Muralewicz", and "Muralewitsch".  
   
 **Nguyen**  
 Anh Duc Nguyen = A.D. Nguyen  
