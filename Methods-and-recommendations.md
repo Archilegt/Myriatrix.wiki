@@ -1,6 +1,6 @@
 Currently a dump list on methods and recommendations related to research on Myriapoda and Onychophora.  
 
-_Last update: 19.v.2021_  
+_Last updated: 19.v.2021_  
   
   
   
