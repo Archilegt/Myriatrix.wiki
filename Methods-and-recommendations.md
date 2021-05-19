@@ -16,7 +16,7 @@ Abdul Moeed & M. J. Meads (1987): Seasonality of arthropods caught in a Malaise 
 Collecting arboreal arthropods  
 A new technique was proposed in 2021, but only one scutigeromorph was collected, out of 8 888 arthropod specimens.  
 Viana‐Junior, A.B., Quijano‐Cuervo, L.G., Ferreira, J.C., do Nascimento Reis, R.R., dos Santos, I.A. and Martins, M.B. (2021), Collecting arboreal arthropods: a technique for sampling plant‐inhabiting arthropod communities in a tropical forest understory. _Entomol. Exp. Appl._, 169: 312-321. https://doi.org/10.1111/eea.13012  
-
-
+  
+  
 **Building taxonomic keys**  
 Walter, D. E. and Shaun Winterton (2006): Keys and the Crisis in Taxonomy: Extinction or Reinvention? _Annual Review of Entomology_, 52 (1): 193-208. https://doi.org/10.1146/annurev.ento.51.110104.151054
