@@ -1,6 +1,6 @@
 Currently a dump list on methods and recommendations related to research on Myriapoda and Onychophora.  
 
-_Last updated: 19.v.2021_  
+_Last updated: 20.v.2021_  
   
   
   
@@ -17,6 +17,12 @@ Collecting arboreal arthropods
 A new technique was proposed in 2021, but only one scutigeromorph was collected, out of 8 888 arthropod specimens.  
 Viana‐Junior, A.B., Quijano‐Cuervo, L.G., Ferreira, J.C., do Nascimento Reis, R.R., dos Santos, I.A. and Martins, M.B. (2021), Collecting arboreal arthropods: a technique for sampling plant‐inhabiting arthropod communities in a tropical forest understory. _Entomol. Exp. Appl._, 169: 312-321. https://doi.org/10.1111/eea.13012  
   
+  
+**Taxonomic identification**  
+Validating taxonomic identifications and correctly citing associated literature:  
+Meier, R. (2017): Citation of taxonomic publications: the why, when, what and what not. _Systematic Entomology_, 42: 301-304. https://doi.org/10.1111/syen.12215
+Packer, L., Monckton, S.K., Onuferko, T.M. and Ferrari, R.R. (2018): Validating taxonomic identifications in entomological research. _Insect Conservation and Diversity_, 11: 1-12. https://doi.org/10.1111/icad.12284
+Simon, C. (2018): Correct procedure for citing taxonomic works in non-taxonomic scientific papers. _African Zoology_, 53:3, i-ii. https://doi.org/10.1080/15627020.2018.1532138  
   
 **Building taxonomic keys**  
 Walter, D. E. and Shaun Winterton (2006): Keys and the Crisis in Taxonomy: Extinction or Reinvention? _Annual Review of Entomology_, 52 (1): 193-208. https://doi.org/10.1146/annurev.ento.51.110104.151054
