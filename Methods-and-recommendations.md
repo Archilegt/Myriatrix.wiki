@@ -1,6 +1,6 @@
 Currently a dump list on methods and recommendations related to research on Myriapoda and Onychophora.  
 
-_Last updated: 20.v.2021_  
+_Last updated: 2.vi.2021_  
   
   
   
@@ -15,8 +15,10 @@ Abdul Moeed & M. J. Meads (1987): Seasonality of arthropods caught in a Malaise 
   
 Collecting arboreal arthropods  
 A new technique was proposed in 2021, but only one scutigeromorph was collected, out of 8 888 arthropod specimens.  
-Viana‐Junior, A.B., Quijano‐Cuervo, L.G., Ferreira, J.C., do Nascimento Reis, R.R., dos Santos, I.A. and Martins, M.B. (2021), Collecting arboreal arthropods: a technique for sampling plant‐inhabiting arthropod communities in a tropical forest understory. _Entomol. Exp. Appl._, 169: 312-321. https://doi.org/10.1111/eea.13012  
+Viana‐Junior, A.B., Quijano‐Cuervo, L.G., Ferreira, J.C., do Nascimento Reis, R.R., dos Santos, I.A. and Martins, M.B. (2021): Collecting arboreal arthropods: a technique for sampling plant‐inhabiting arthropod communities in a tropical forest understory. _Entomol. Exp. Appl._, 169: 312-321. https://doi.org/10.1111/eea.13012  
   
+**Standardized terminology**  
+Bonato L, Edgecombe G, Lewis J, Minelli A, Pereira L, Shelley R, Zapparoli M (2010): A common terminology for the external anatomy of centipedes (Chilopoda). _ZooKeys_, 69: 17-51. https://doi.org/10.3897/zookeys.69.737  
   
 **Taxonomic identification**  
 Validating taxonomic identifications and correctly citing associated literature, with recommendations to authors, reviewers, and editors:  
