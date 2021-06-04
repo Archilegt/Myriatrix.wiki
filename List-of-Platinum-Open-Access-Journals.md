@@ -3,4 +3,4 @@ https://docs.google.com/spreadsheets/d/1ZNDKvdw0fc2bydH82g01e062Eq8atJg7q-hVaOnD
 
 The journals listed publish articles on a variety of **topics related to Myriapodology and Onychophorology**.
 
-_Last updated: 2.v.2021_
+_Last updated: 4.vi.2021_
