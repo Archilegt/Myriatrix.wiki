@@ -17,6 +17,9 @@ Collecting arboreal arthropods
 A new technique was proposed in 2021, but only one scutigeromorph was collected, out of 8 888 arthropod specimens.  
 Viana‐Junior, A.B., Quijano‐Cuervo, L.G., Ferreira, J.C., do Nascimento Reis, R.R., dos Santos, I.A. and Martins, M.B. (2021): Collecting arboreal arthropods: a technique for sampling plant‐inhabiting arthropod communities in a tropical forest understory. _Entomol. Exp. Appl._, 169: 312-321. https://doi.org/10.1111/eea.13012  
   
+**Preparation techniques** 
+Hüther mixture: An embedding medium developed by Hüther, W. (1993): Sammel- und Präparationsmethoden für Bodenarthropoden. Abhandlungen und Berichte des Naturkundemuseums Görlitz, 66 (6): 1-11.  
+  
 **Standardized terminology**  
 Bonato L, Edgecombe G, Lewis J, Minelli A, Pereira L, Shelley R, Zapparoli M (2010): A common terminology for the external anatomy of centipedes (Chilopoda). _ZooKeys_, 69: 17-51. https://doi.org/10.3897/zookeys.69.737  
   
