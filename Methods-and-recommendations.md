@@ -1,6 +1,6 @@
 Currently a dump list on methods and recommendations related to research on Myriapoda and Onychophora.  
 
-_Last updated: 2.vi.2021_  
+_Last updated: 8.vi.2021_  
   
   
   
@@ -17,7 +17,7 @@ Collecting arboreal arthropods
 A new technique was proposed in 2021, but only one scutigeromorph was collected, out of 8 888 arthropod specimens.  
 Viana‐Junior, A.B., Quijano‐Cuervo, L.G., Ferreira, J.C., do Nascimento Reis, R.R., dos Santos, I.A. and Martins, M.B. (2021): Collecting arboreal arthropods: a technique for sampling plant‐inhabiting arthropod communities in a tropical forest understory. _Entomol. Exp. Appl._, 169: 312-321. https://doi.org/10.1111/eea.13012  
   
-**Preparation techniques** 
+**Preparation techniques**  
 Hüther mixture: An embedding medium developed by Hüther, W. (1993): Sammel- und Präparationsmethoden für Bodenarthropoden. Abhandlungen und Berichte des Naturkundemuseums Görlitz, 66 (6): 1-11.  
   
 **Standardized terminology**  
