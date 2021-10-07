@@ -1,6 +1,6 @@
 Currently a dump list on methods and recommendations related to research on Myriapoda and Onychophora.  
 
-_Last updated: 5.vii.2021_  
+_Last updated: 7.x.2021_  
   
   
   
@@ -26,6 +26,9 @@ Hüther mixture: An embedding medium developed by Hüther, W. (1993): Sammel- un
   
 **Standardized terminology**  
 Bonato L, Edgecombe G, Lewis J, Minelli A, Pereira L, Shelley R, Zapparoli M (2010): A common terminology for the external anatomy of centipedes (Chilopoda). _ZooKeys_, 69: 17-51. https://doi.org/10.3897/zookeys.69.737  
+
+**Standardized measurement of functional traits**  
+Moretti, M., Dias, A.T.C., de Bello, F., Altermatt, F., Chown, S.L., Azcárate, F.M., Bell, J.R., Fournier, B., Hedde, M., Hortal, J., Ibanez, S., Öckinger, E., Sousa, J.P., Ellers, J. and Berg, M.P. (2016): Handbook of protocols for standardized measurement of terrestrial invertebrate functional traits. _Functional Ecology_, 31 (3): 558-567. https://doi.org/10.1111/1365-2435.12776  
   
 **Taxonomic identification**  
 Validating taxonomic identifications and correctly citing associated literature, with recommendations to authors, reviewers, and editors:  
