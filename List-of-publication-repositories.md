@@ -1,31 +1,35 @@
 This alphabetical list of online repositories is intended as an aid in the search for free online versions of publications on Onychophora and Myriapoda.  
-
-_Last updated: 4.iii.2021_  
-
+  
+_Last updated: 12.x.2021_  
+  
 **BHL - Biodiversity Heritage Library**  
 https://www.biodiversitylibrary.org/  
 The Biodiversity Heritage Library (BHL) is the world’s largest open access digital library for biodiversity literature and archives. BHL is revolutionizing global research by providing free, worldwide access to knowledge about life on Earth. The BHL portal provides free access to hundreds of thousands of volumes, comprising over 59 million pages, from the 15th-21st centuries.  
-
+  
 **Biblioteca Digital del Real Jardín Botánico de Madrid**  
 https://bibdigital.rjb.csic.es/  
 By 2021 it contains circa 7900 documents and 1.9 million pages. It includes publications more recent than those in the BHL.  
-
+  
 **BUGZ - Bibliography of New Zealand Terrestrial Invertebrates**  
 http://www.bugz.org.nz/WebForms/about.aspx  
 Full-text electronic archive of the Bibliography of New Zealand Terrestrial Invertebrates 1775-1993. It contains a literature database of 16,080 articles on the terrestrial invertebrates of New Zealand, published between 1775 and 1993 and provides full-text indexing of the more than 200,000 pages of text scanned from the articles of the BUGS bibliography.  
-
+  
+**Finna.fi - Cultural and scientific treasures from one address**  
+https://www.finna.fi/Content/about_finnafi  
+Finna.fi is a search service that collects material from hundreds of Finnish organisations under one roof. Using versatile search functions, you can easily access millions of items, free of charge. It includes bibliographic references of scientific papers, which can be exported in interoperable formats and imported into Myriatrix with minimal edits.  
+  
 **Gallica**  
 https://gallica.bnf.fr  
 Gallica is the digital library of the National Library of France and its partners. Online since 1997, it is enriched every week with thousands of new features and now offers access to several million documents.  
-
+  
 **HathiTrust Digital Library**  
 https://www.hathitrust.org/  
 HathiTrust is a partnership of academic and research institutions, offering a collection of millions of titles digitized from libraries around the world.  
-
+  
 **J-STAGE**  
 https://www.jstage.jst.go.jp/  
 J-STAGE is an electronic journal platform for science and technology information in Japan, developed and managed by the Japan Science and Technology Agency (JST). In 2002, JST launched the Journal@rchive project for electronically archiving older, historically important paper-based Japanese journals from their first issue to the latest. JST has archived at least 664 journals since 2009.  
-
+  
 **MPG.PuRe**  
 https://pure.mpg.de  
 The publication repository of the Max Planck Society. It contains bibliographic citations, abstracts, and full texts of the publications by the Society's researchers, including myriapodological articles published in the well-known journal Amazoniana.
