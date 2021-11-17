@@ -14,6 +14,10 @@ By 2021 it contains circa 7900 documents and 1.9 million pages. It includes publ
 http://bionames.org/  
 A database linking taxonomic names to their original descriptions, to taxa, and to phylogenies.  
   
+**BIOfid - Specialised Information Service Biodiversity Research**  
+https://biofid.de/en/search/  
+While not a repository on itself, this evolving tool provides both keyword and semantic search of corpora such as the Digital Collection Biology (https://sammlungen.ub.uni-frankfurt.de/biologie/nav/index/all) of the Goethe Universitätsbibliothek and title data from BHL and Zobodat.  
+  
 **BUGZ - Bibliography of New Zealand Terrestrial Invertebrates**  
 http://www.bugz.org.nz/WebForms/about.aspx  
 Full-text electronic archive of the Bibliography of New Zealand Terrestrial Invertebrates 1775-1993. It contains a literature database of 16,080 articles on the terrestrial invertebrates of New Zealand, published between 1775 and 1993 and provides full-text indexing of the more than 200,000 pages of text scanned from the articles of the BUGS bibliography.  
@@ -37,3 +41,6 @@ J-STAGE is an electronic journal platform for science and technology information
 **MPG.PuRe**  
 https://pure.mpg.de  
 The publication repository of the Max Planck Society. It contains bibliographic citations, abstracts, and full texts of the publications by the Society's researchers, including myriapodological articles published in the well-known journal Amazoniana.
+  
+**Zobodat - Zoological-Botanical Database**  
+A digital, biogeographical database including analysis, documentation and communication facilities. It includes a faceted literature search interface (https://www.zobodat.at/publikation_series.php) and full texts of publications in PDF.
