@@ -47,7 +47,7 @@ Walter, D. E. and Shaun Winterton (2006): Keys and the Crisis in Taxonomy: Extin
 **Illustrations**  
 SankeyMATIC - A Sankey diagram builder for everyone (http://sankeymatic.com/)  
   
-**Data cleaning** 
+**Data cleaning**  
 OpenRefine (previously Google Refine) is a powerful tool for working with messy data: cleaning it; transforming it from one format into another; and extending it with web services and external data.  
 https://openrefine.org/
 
