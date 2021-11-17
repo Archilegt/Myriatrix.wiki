@@ -43,4 +43,5 @@ https://pure.mpg.de
 The publication repository of the Max Planck Society. It contains bibliographic citations, abstracts, and full texts of the publications by the Society's researchers, including myriapodological articles published in the well-known journal Amazoniana.
   
 **Zobodat - Zoological-Botanical Database**  
-A digital, biogeographical database including analysis, documentation and communication facilities. It includes a faceted literature search interface (https://www.zobodat.at/publikation_series.php) and full texts of publications in PDF.
+https://www.zobodat.at  
+A digital, biogeographical database including analysis, documentation and communication facilities. It includes a simple full-text search on the home page, and a faceted literature search interface (https://www.zobodat.at/publikation_series.php). It is possible to export search results in bulk as a CSV file, and full texts of publications can be downloaded in PDF. Search results (full-text matches) as of 17.xi.2021: Onychophora (164), Myriapoda (1221), Euthycarcinoidea (2), Chilopoda (961), Diplopoda (1334), Pauropoda (246), and Symphyla (240).
