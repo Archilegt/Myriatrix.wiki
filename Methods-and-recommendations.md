@@ -1,6 +1,6 @@
 Currently a dump list on methods and recommendations related to research on Myriapoda and Onychophora.  
 
-_Last updated: 12.x.2021_  
+_Last updated: 17.xi.2021_  
   
   
   
@@ -46,3 +46,9 @@ Walter, D. E. and Shaun Winterton (2006): Keys and the Crisis in Taxonomy: Extin
   
 **Illustrations**  
 SankeyMATIC - A Sankey diagram builder for everyone (http://sankeymatic.com/)  
+  
+**Data cleaning** 
+OpenRefine (previously Google Refine) is a powerful tool for working with messy data: cleaning it; transforming it from one format into another; and extending it with web services and external data.  
+https://openrefine.org/
+
+ 
