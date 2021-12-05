@@ -1,6 +1,6 @@
 This alphabetical list of online repositories is intended as an aid in the search for free online versions of publications on Onychophora and Myriapoda.  
   
-_Last updated: 2.xi.2021_  
+_Last updated: 6.xii.2021_  
   
 **BHL - Biodiversity Heritage Library**  
 https://www.biodiversitylibrary.org/  
@@ -40,7 +40,10 @@ J-STAGE is an electronic journal platform for science and technology information
   
 **MPG.PuRe**  
 https://pure.mpg.de  
-The publication repository of the Max Planck Society. It contains bibliographic citations, abstracts, and full texts of the publications by the Society's researchers, including myriapodological articles published in the well-known journal Amazoniana.
+The publication repository of the Max Planck Society. It contains bibliographic citations, abstracts, and full texts of the publications by the Society's researchers, including myriapodological articles published in the well-known journal Amazoniana.  
+  
+**State Library of Victoria**  
+Copies of the _Proceedings of the Royal Society of Victoria_ 1854 to 2006 are freely available online at the State Library of Victoria website in their ‘Digitised Collections.’ http://digital.slv.vic.gov.au/R?func=collections&collection_id=2325 will take you to the holdings.  
   
 **Zobodat - Zoological-Botanical Database**  
 https://www.zobodat.at  
