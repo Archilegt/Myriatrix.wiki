@@ -1,6 +1,6 @@
 Currently a dump list on methods and recommendations related to research on Myriapoda and Onychophora.  
 
-_Last updated: 17.xi.2021_  
+_Last updated: 13.xii.2021_  
   
   
   
@@ -50,5 +50,10 @@ SankeyMATIC - A Sankey diagram builder for everyone (http://sankeymatic.com/)
 **Data cleaning**  
 OpenRefine (previously Google Refine) is a powerful tool for working with messy data: cleaning it; transforming it from one format into another; and extending it with web services and external data.  
 https://openrefine.org/
+  
+**Molecular methods and software**  
+Ribeiro CVR, Oliveira LP, Batista R, De Sousa M (2021): UCEasy: A software package for automating and simplifying the analysis of ultraconserved elements (UCEs). _Biodiversity Data Journal_, 9: e78132. https://doi.org/10.3897/BDJ.9.e78132  
+
+
 
  
