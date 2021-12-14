@@ -28,6 +28,9 @@ For remarks on "Volume 14. Chilopoda and Diplopoda", see [Lyal (2011: 77)](https
 
 **Bulletin of the University of Utah, Biological Series**: A parallel numbering system. Publication date of volume 6, No. 5 of the Biological Series corresponds to the example above for volume 31, No.12 of the Bulletin.  
 
+**Die Heimat**  
+Volume 33, issue 4, containing a work by Otto Schubart, appeared on April 1923 according to the front page of issue 4: https://digitalisate.sub.uni-hamburg.de/de/nc/detail.html?tx_dlf[id]=9818&tx_dlf[page]=73  
+  
 **Edinburgh Encyclopaedia**: See some publication dates, with year or month precision, in: Sherborn, C. D. (1937): Brewster's Edinburgh Encyclopaedia. Issued in 18 vols. from 18- to 1830. _Journal of the Society for the Bibliography of Natural History_, 1 (4): 112. https://doi.org/10.3366/jsbnh.1937.1.4.112  
 
 **Entomological News**: Exact dates at which the numbers were mailed at the post office for distribution are recorded at the beginning of each volume. See example at [BHL](https://www.biodiversitylibrary.org/page/2739467).  
