@@ -1,6 +1,6 @@
 This alphabetical list of online repositories is intended as an aid in the search for free online versions of publications on Onychophora and Myriapoda.  
   
-_Last updated: 6.xii.2021_  
+_Last updated: 14.xii.2021_  
   
 **BHL - Biodiversity Heritage Library**  
 https://www.biodiversitylibrary.org/  
@@ -41,6 +41,10 @@ J-STAGE is an electronic journal platform for science and technology information
 **MPG.PuRe**  
 https://pure.mpg.de  
 The publication repository of the Max Planck Society. It contains bibliographic citations, abstracts, and full texts of the publications by the Society's researchers, including myriapodological articles published in the well-known journal Amazoniana.  
+  
+**Staats- und Universitätsbibliothek Hamburg Carl von Ossietzky (SUB-UH)**  
+https://www.sub.uni-hamburg.de/en/service/english.html  
+German works not in BHL may be available there. Example: Schubart, O. (1923): Über die Diplopodenfauna Schleswig-Holsteins. _Die Heimat_, 33 (4): 72-75. https://digitalisate.sub.uni-hamburg.de/de/nc/detail.html?tx_dlf[id]=9818&tx_dlf[page]=84  
   
 **State Library of Victoria**  
 Copies of the _Proceedings of the Royal Society of Victoria_ 1854 to 2006 are freely available online at the State Library of Victoria website in their ‘Digitised Collections.’ http://digital.slv.vic.gov.au/R?func=collections&collection_id=2325 will take you to the holdings.  
