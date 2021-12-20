@@ -10,6 +10,7 @@ In general, for **old works**, we may have:
 There are several resources for dating articles, books and other publications. The aim of this wiki is to keep a running list of those resources. It will be of help to Myriatrix users wishing to populate the field "Date Published" with correct and precise information. General guidance on dating works can be found in the International Code of Zoological Nomenclature (ICZN, 1999). Article 3 rules over the publication date of two works, Linnaeus's _Systema Naturae_, 10th Edition and Clerck's _Aranei Svecici_, which is arbitrarily set to 1 January 1758. Article 21 rules over and offers Recommendations on determination of date and range of dates. Article 22 rules over and offers Recommendations on citation of date.  
   
 Dating recent articles by choosing between their electronic early view, their electronic final version, or the date of the printed version can also be a challenge.  
+  
 For **new works**, but especially for works that contain no new names or nomenclatural acts, we may have:  
 1) An online "early view" publication date, and/or  
 2) An online bound volume or bound issue publication date, and/or  
@@ -17,6 +18,7 @@ For **new works**, but especially for works that contain no new names or nomencl
 4) A printed publication date, different from the date printed on the volume or issue.  
   
 The e-dating challenge became routine for nomenclatural works after the International Commission on Zoological Nomenclature decided to allow electronic-only publication for nomenclatural purposes in 2012 (ICZN, 2012).  
+  
 For **new works containing new names or nomenclatural acts in Zoology**, we may have:  
 1) An online publication date, and correct ZooBank registration, and/or  
 2) An online publication date, and incorrect or no ZooBank registration, and/or  
@@ -32,7 +34,8 @@ ICZN (2012): Amendment of Articles 8, 9, 10, 21 and 78 of the International Code
 Krell, F.-T. (2013): Open-access journals are now open for discoveries of new plants and animals. _European Science Editing_, 39 (1): 11-12. http://europeanscienceediting.org.uk/articles/open-access-journals-are-now-open-for-discoveries-of-new-plants-and-animals/  
   
 _Last updated: 20.xii.2021_
-
+  
+  
 **List of resources:**
 
 **Annalen des Naturhistorischen Museums in Wien**: Bauernfeind & Kourgli (2013) showed that the Annalen "were at least sometimes issued as dated preprints and that the evidence available to establish the correct date of publication must be examined carefully. Examples are provided from the 1930s. No full study of the problem is known." See: Bauernfeind, E. & A. Kourgli (2013): Dating of papers published in the "Annalen des Naturhistorischen Museums in Wien", Austria, vols. 33/1919 – vol. 83/1979. _Zoological Bibliography_, 2 (4): 143–150. https://www.biodiversitylibrary.org/page/54037893
