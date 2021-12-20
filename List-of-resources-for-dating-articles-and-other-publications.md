@@ -1,5 +1,6 @@
 [Myriatrix biblio module](http://myriatrix.myspecies.info/biblio) has a field for capturing precise publication dates of articles. When a new bibliographic entry is being created and the "Publication Type" selected is "Journal Article", a field "Date Published" is shown in the tab "Publication". That field allows entering a date in the format "MM/YYYY" and "DD/MM/YYYY".  
 When dating old articles, multiple situations can occur. Sometimes the year needs correction, sometimes the specific month and day are "known" but not printed on the article's pages.  
+  
 In general, for **old works**, we may have:  
 1) A work issued in parts, each with its own date, and/or  
 2) An advanced publication date, a date in which a work was printed and distributed in sufficient copies as to be considered published, and/or  
