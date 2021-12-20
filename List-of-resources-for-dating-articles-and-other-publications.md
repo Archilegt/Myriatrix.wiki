@@ -1,7 +1,36 @@
 [Myriatrix biblio module](http://myriatrix.myspecies.info/biblio) has a field for capturing precise publication dates of articles. When a new bibliographic entry is being created and the "Publication Type" selected is "Journal Article", a field "Date Published" is shown in the tab "Publication". That field allows entering a date in the format "MM/YYYY" and "DD/MM/YYYY".  
-When dating old articles, multiple situations can occur. Sometimes the year needs correction, sometimes the specific month and day are "known" but not printed on the article's pages. There are several resources for dating articles, books and other publications. The aim of this wiki is to keep a running list of those resources. It will be of help to Myriatrix users wishing to populate the field "Date Published" with correct and precise information.
+When dating old articles, multiple situations can occur. Sometimes the year needs correction, sometimes the specific month and day are "known" but not printed on the article's pages.  
+In general, for **old works**, we may have:  
+1) A work issued in parts, each with its own date, and/or  
+2) An advanced publication date, a date in which a work was printed and distributed in sufficient copies as to be considered published, and/or  
+3) A bound volume or bound issue publication date, true to the date printed on the volume or issue, and/or  
+4) A bound volume or bound issue publication date, different from the date printed on the volume or issue.  
+  
+There are several resources for dating articles, books and other publications. The aim of this wiki is to keep a running list of those resources. It will be of help to Myriatrix users wishing to populate the field "Date Published" with correct and precise information. General guidance on dating works can be found in the International Code of Zoological Nomenclature (ICZN, 1999). Article 3 rules over the publication date of two works, Linnaeus's _Systema Naturae_, 10th Edition and Clerck's _Aranei Svecici_, which is arbitrarily set to 1 January 1758. Article 21 rules over and offers Recommendations on determination of date and range of dates. Article 22 rules over and offers Recommendations on citation of date.  
+  
+Dating recent articles by choosing between their electronic early view, their electronic final version, or the date of the printed version can also be a challenge.  
+For **new works**, but especially for works that contain no new names or nomenclatural acts, we may have:  
+1) An online "early view" publication date, and/or  
+2) An online bound volume or bound issue publication date, and/or  
+3) A printed publication date, true to the date printed on the volume or issue, and/or  
+4) A printed publication date, different from the date printed on the volume or issue.  
+  
+The e-dating challenge became routine for nomenclatural works after the International Commission on Zoological Nomenclature decided to allow electronic-only publication for nomenclatural purposes in 2012 (ICZN, 2012).  
+For **new works containing new names or nomenclatural acts in Zoology**, we may have:  
+1) An online publication date, and correct ZooBank registration, and/or  
+2) An online publication date, and incorrect or no ZooBank registration, and/or  
+3) A printed publication date, true to the date printed on the volume or issue, and/or  
+4) A printed publication date, different from the date printed on the volume or issue.  
+  
+Besides the Code Amendment itself, guidance on what constitutes an e-publication for nomenclatural purposes can be found in Krell (2013) and in Cranston _et al._ (2015).  
 
-_Last updated: 5.v.2021_
+**References:**  
+Cranston, P.S., Krell, F.-T., Walker, K. and Hewes, D. (2015): Wiley's Early View constitutes valid publication for date-sensitive nomenclature. _Systematic Entomology_, 40: 2-4. https://doi.org/10.1111/syen.12119  
+ICZN (1999): International Code of Zoological Nomenclature. 4th Edition. The International Trust for Zoological Nomenclature, London, 306 pp. https://www.iczn.org/the-code/the-code-online/  
+ICZN (2012): Amendment of Articles 8, 9, 10, 21 and 78 of the International Code of Zoological Nomenclature to expand and refine methods of publication. _ZooKeys_, 219: 1-10. https://doi.org/10.3897/zookeys.219.3944 [Also published in Zootaxa, https://www.mapress.com/zootaxa/2012/f/zt03450p007.pdf]  
+Krell, F.-T. (2013): Open-access journals are now open for discoveries of new plants and animals. _European Science Editing_, 39 (1): 11-12. http://europeanscienceediting.org.uk/articles/open-access-journals-are-now-open-for-discoveries-of-new-plants-and-animals/  
+  
+_Last updated: 20.xii.2021_
 
 **List of resources:**
 
