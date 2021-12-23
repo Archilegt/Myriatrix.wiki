@@ -33,83 +33,85 @@ ICZN (1999): International Code of Zoological Nomenclature. 4th Edition. The Int
 ICZN (2012): Amendment of Articles 8, 9, 10, 21 and 78 of the International Code of Zoological Nomenclature to expand and refine methods of publication. _ZooKeys_, 219: 1-10. https://doi.org/10.3897/zookeys.219.3944 [Also published in Zootaxa, https://www.mapress.com/zootaxa/2012/f/zt03450p007.pdf]  
 Krell, F.-T. (2013): Open-access journals are now open for discoveries of new plants and animals. _European Science Editing_, 39 (1): 11-12. http://europeanscienceediting.org.uk/articles/open-access-journals-are-now-open-for-discoveries-of-new-plants-and-animals/  
   
-_Last updated: 20.xii.2021_
+_Last updated: 23.xii.2021_
   
   
-**List of resources:**
-
+**List of resources:**  
+  
 **Annalen des Naturhistorischen Museums in Wien**: Bauernfeind & Kourgli (2013) showed that the Annalen "were at least sometimes issued as dated preprints and that the evidence available to establish the correct date of publication must be examined carefully. Examples are provided from the 1930s. No full study of the problem is known." See: Bauernfeind, E. & A. Kourgli (2013): Dating of papers published in the "Annalen des Naturhistorischen Museums in Wien", Austria, vols. 33/1919 – vol. 83/1979. _Zoological Bibliography_, 2 (4): 143–150. https://www.biodiversitylibrary.org/page/54037893
-
+  
 For additional (but summarized) information on the publication series of the Natural History Museum in Vienna, see: Gaal, S. & E. Vitek (1998): Die Publikationsreihen des Naturhistorischen Museums in Wien. _Annalen des Naturhistorischen Museums in Wien_, 100B: 11–14. http://verlag.nhm-wien.ac.at/pdfs/100B_011014_Gaal.pdf
-
+  
 **Annales de la Société Entomologique de France**: Some exact publication dates can be found in the reports of the society meetings, published in the _Bulletin de la Société Entomologique de France_. See example for the _Annales_ 67, fascicle 3 in the _Bulletin_ for 1898, p. 361, at [BHL](https://www.biodiversitylibrary.org/page/9927362). Additional dating resources for the _Annales_, compiled by Neal Evenhuis, can be found [here](http://hbs.bishopmuseum.org/dating/annsocentfr.html).
-
+  
 **Annals and Magazine of Natural History**: Exact publication dates for the Annals and related journals are recorded in: Evenhuis, N. L. (2003): Publication and dating of the journals forming the Annals and Magazine of Natural History and the Journal of Natural History. _Zootaxa_, 385: 1–68. https://doi.org/10.11646/zootaxa.385.1.1  
-
+  
 **Arthropoda Selecta**: Exact publication dates of Arthropoda Selecta issues can be found at https://kmkjournals.com/journals/AS/AS_Exact_Publ_Dates
 See also: Mikhailov K.G. & S. I. Golovatch (2020): The exact publication date in Arthropoda Selecta — what does this mean? _Arthropoda Selecta_, 29 (1): 151–153. https://doi.org/10.15298/arthsel.29.1.14  
-
+  
 **Biologia Centrali-Americana**: Publication dates (month, year) for BCA parts (including pagination and plates) can be found in: Lyal, C. H. C. (2011): The dating of the Biologia Centrali-Americana. _Zoological Bibliography or Opera Zoologica_, 1 (2): 67–100. https://www.biodiversitylibrary.org/page/54040742  
 For remarks on "Volume 14. Chilopoda and Diplopoda", see [Lyal (2011: 77)](https://www.biodiversitylibrary.org/page/54040752) and for the publication dates see [Lyal (2011: 79, table 14)](https://www.biodiversitylibrary.org/page/54040754).  
 "_Volume 14. Chilopoda and Diplopoda. Pocock, R. I., 1895-1910, pp. i + 1-217, pls. i-xv. Published in 9 Parts, as set out in Table 14. Part CCVII included the unnumbered Title page. While the whole volume was published under the title 'Chilopoda and Diplopoda', the text in Parts CXXVI-CXXVII was published under the title 'Chilopoda', and in Parts CLXXX-CCVII under the title 'Diplopoda'._"  
-
+  
 **Bulletin du Muséum National d'Histoire Naturelle, Paris, 4e série, section A - Zoologie, biologie et écologie animales**: Each number has a final page stating the date when the printing of the number was concluded and the date when the previous number was distributed (published). See example of printing date for volume 3, number 3, on page 935 of the same, at [BHL](https://www.biodiversitylibrary.org/page/58270921). See example of distribution date for volume 3, number 3, on page 1228 of volume 3, number 4, at [BHL](https://www.biodiversitylibrary.org/page/58276127).  
-
+  
 **Bulletin of the Museum of Comparative Zoology at Harvard College**: Publication date down to month is printed on each number and also given on the table of contents of the respective volume. See example for volume 62 at [BHL](https://www.biodiversitylibrary.org/page/30093533).  
-
+  
 **Bulletin of the University of Utah**: Exact publication dates are printed on each number. See example for volume 31, No.12 at the [Digital Library of the University of Utah](https://collections.lib.utah.edu/ark:/87278/s6qv4598).  
-
+  
 **Bulletin of the University of Utah, Biological Series**: A parallel numbering system. Publication date of volume 6, No. 5 of the Biological Series corresponds to the example above for volume 31, No.12 of the Bulletin.  
-
+  
 **Die Heimat**  
 Volume 33, issue 4, containing a work by Otto Schubart, appeared on April 1923 according to the front page of issue 4: https://digitalisate.sub.uni-hamburg.de/de/nc/detail.html?tx_dlf[id]=9818&tx_dlf[page]=73  
   
 **Edinburgh Encyclopaedia**: See some publication dates, with year or month precision, in: Sherborn, C. D. (1937): Brewster's Edinburgh Encyclopaedia. Issued in 18 vols. from 18- to 1830. _Journal of the Society for the Bibliography of Natural History_, 1 (4): 112. https://doi.org/10.3366/jsbnh.1937.1.4.112  
-
+  
 **Entomological News**: Exact dates at which the numbers were mailed at the post office for distribution are recorded at the beginning of each volume. See example at [BHL](https://www.biodiversitylibrary.org/page/2739467).  
-
+  
 **Godeffroy Museum Sales Catalogs**: Historical and bibliographical information on the Godeffroy Catalogs can be found in: Bieler, R & R. E. Petit (2012): Molluscan taxa in the publications of the Museum Godeffroy of Hamburg, with a discussion of the Godeffroy Sales Catalogs (1864–1884), the Journal des Museum Godeffroy (1873–1910), and a history of the museum. _Zootaxa_, 3511. Magnolia Press, New Zealand, 80 pp. ISBN 978-1-77557-022-6 (paperback). https://doi.org/10.11646/zootaxa.3511.1.1  
-
+  
 **Invertebrate Zoology**: Exact publication dates of Invertebrate Zoology issues can be found at https://kmkjournals.com/journals/Inv_Zool/IZ_Exact_Publ_Dates
-
+  
 **Journal des Museum Godeffroy**: Historical and bibliographical information on the Godeffroy Catalogs can be found in: Bieler, R & R. E. Petit (2012): Molluscan taxa in the publications of the Museum Godeffroy of Hamburg, with a discussion of the Godeffroy Sales Catalogs (1864–1884), the Journal des Museum Godeffroy (1873–1910), and a history of the museum. _Zootaxa_, 3511. Magnolia Press, New Zealand, 80 pp. ISBN 978-1-77557-022-6 (paperback). https://doi.org/10.11646/zootaxa.3511.1.1  
-
+  
 **Journal of Natural History**: Exact publication dates from 1967 until October 30, 2003 are recorded in: Evenhuis, N. L. (2003): Publication and dating of the journals forming the Annals and Magazine of Natural History and the Journal of Natural History. _Zootaxa_, 385: 1–68. https://doi.org/10.11646/zootaxa.385.1.1  
-
+  
 **Journal of Proceedings of the Entomological Society of London**: Exact publication dates from 7th November 1834 to 30th January 1896 were recorded by Wheeler (1912). The "Proceedings" were published together with the "Transactions", except for the "Proceedings" from 1840 to 1846 inclusive, which were published in separate sheets. Since the beginning of the year 1896 each part has borne the month and day of publication, and with very few exceptions these may be taken as correct. The three cases of more important discrepancy (Vol. for 1900, Part 3; Vol. for 1903, Part 2; Vol. for 1907, Part 5) were also clarified by Wheeler (1912: 764, Appendix C). See: Wheeler, G. (1912): On the dates of the publications of the Entomological Society of London. _Transactions of the Royal Entomological Society of London_, 59 (4): 750-767. https://doi.org/10.1111/j.1365-2311.1912.tb02207.x  
-
+  
 **Journal of the Linnean Society of London (Zoology)**: Exact publication dates of the numbers (including pagination) composing a volume are recorded on a dedicated page of said volume. See dating page for volume 24 at [BHL](https://www.biodiversitylibrary.org/page/31652422).  
-
+  
 **Lunds universitets årsskrift, n. f., avd. 2**: The articles in the Lunds universitets årsskrift, n. f., bear two parallel numbering systems, one for the volumes of the årsskrift and one for the volumes of the “Kungl. Fysiografiska sällskapets handlingar, ny följd”. Exact printing dates of the numbers (articles) are recorded on the last page. Those printing dates are used as a proxy (earliest date) for publication dates.  
-
+  
 **Occasional Papers of the Museum of Zoology, University of Michigan**: The Occasional Papers were issued separately to libraries and specialists, and, when a sufficient number of pages were printed to make a volume, a title page, table of contents, and index were supplied to libraries and individuals on the mailing list for the entire series. The articles are "numbers", and each bear an exact date on the first page. See example for number 97 at [BHL](https://www.biodiversitylibrary.org/page/13902269).  
-
+  
 **Proceedings of the Biological Society of Washington**: Exact publication dates are printed on the first page of each article. See example for volume 71, article 38 at [BHL](https://www.biodiversitylibrary.org/page/34647906).  
-
+  
 **Proceedings of the Entomological Society of Washington**: Exact publication dates (mailing dates) are printed on the back cover page of each issue. See example for volume 79, issue 3 (for July 1977, mailed August 5, 1977) at [BHL](https://www.biodiversitylibrary.org/page/16301728).  
-
+  
 **Proceedings of the United States National Museum**: Exact publication dates are recorded in the table of contents of the respective volume. See an article dated as "January 27, 1960" at [BHL](https://www.biodiversitylibrary.org/page/7304211). For dates of early preprints see: Blackwelder, R. E. (1952): Preprints of Proc. U.S. National Museum, 1890-1897. _Systematic Zoology_, 1 (2): 86-89. https://doi.org/10.2307/2411369  
-
+  
 **Proceedings of the Zoological Society of London**: Duncan, F.M. (1937): On the dates of publication of the Society’s ‘Proceedings,’ 1859–1926. With an appendix containing the dates of publication of 'Proceedings,' 1830–1858, compiled by the late F.H. Waterhouse, and of the ‘Transactions,’ 1833–1869, by the late Henry Peavot, originally published in P.Z.S. 1893, 1913. _Proceedings of the Zoological Society of London, (section A)_, 107: 71–84. https://doi.org/10.1111/j.1469-7998.1937.tb08500.x  
-
+  
 **Quarterly Journal of Microscopical Science, New Series**: The New Series had two parallel numbering systems. One numbering system corresponded to consecutively numbered volumes, containing four parts each. The other numbering system corresponded to "numbers", which were consecutive across all volumes and parts. The publication date (month and year) of the parts (= numbers) of a volume is given on the table of contents of the respective volume. See example for volume 45, part 3 (= number 179), at [BHL](https://www.biodiversitylibrary.org/page/14709325).  
-
+  
 **Revista do Museu Paulista**: For taxa published in the Revista and other publications of the Museu Paulista, the following paper is most useful: Camargo-Andrade, Carlos Amadeu de. (1936) [1937]: lndice das formas novas e noves nomes technicos vindos a lume na “Revista” e nas outras publicações do Museu Paulista desde sua fundação até junho de 1936. _Revista do Museu Paulista_, 21: 671-838. (Published 4.ix.1936) [https://www.biodiversitylibrary.org/page/48581434](https://www.biodiversitylibrary.org/page/48581434)  
-
+  
 **Revue suisse de Zoologie**: Exact publication dates of the numbers are recorded in the table of contents of the respective volume. See example for volume 10, numbers 1 and 2, at [BHL](https://www.biodiversitylibrary.org/page/9476966).  
-
+  
 **Russian Entomological Journal**: Exact publication dates of Russian Entomological Journal issues can be found at https://kmkjournals.com/journals/REJ/REJ_Exact_Publ_Dates  
-
+  
 **Senckenbergiana biologica**: A list showing all publications and publication dates from volume 73 (1994) to volume 88 (2008) (inverted chronologically, the most recent volume at the top), is available at the [Saturnia website](http://www.saturnia.de/senck-biol/sebio-cont.htm).  
-
+  
 **The Canadian Entomologist**: Publication dates down to month are shown on the first page of each number. See example for volume 41, number 1 at [BHL](https://www.biodiversitylibrary.org/page/3073617). Month and year are also printed at the foot of the page where each article starts.  
-
+  
+**The Entomologist's Record and Journal of Variation, New Series**: Publication dates down to day are shown at the top right corner of even pages. See example for volume 58, number 12 at [BHL](https://www.biodiversitylibrary.org/page/30077592). Numbers of volume 58 are regularly dated, as the 15th of each month.  
+  
 **Transactions of the Entomological Society of London**: Exact publication dates from 7th November 1834 to 30th January 1896 were recorded by Wheeler (1912). Since the beginning of the year 1896 each part has borne the month and day of publication, and with very few exceptions these may be taken as correct. The three cases of more important discrepancy (Vol. for 1900, Part 3; Vol. for 1903, Part 2; Vol. for 1907, Part 5) were also clarified by Wheeler (1912: 764, Appendix C). See: Wheeler, G. (1912): On the dates of the publications of the Entomological Society of London. _Transactions of the Royal Entomological Society of London_, 59 (4): 750-767. https://doi.org/10.1111/j.1365-2311.1912.tb02207.x  
-
+  
 **Transactions of the Linnean Society of London**: Exact publication dates for Series I are recorded in: Raphael, S. (1970): The publication dates of the Transactions of the Linnean Society of London, Series I, 1791-1875. _Biological Journal of the Linnean Society_, 2 (1): 61-76. https://doi.org/10.1111/j.1095-8312.1970.tb01688.x  
-
+  
 **Transactions of the Zoological Society of London**: Exact publication dates are recorded in: Duncan, F.M. (1937): On the dates of publication of the Society’s ‘Proceedings,’ 1859–1926. With an appendix containing the dates of publication of 'Proceedings,' 1830–1858, compiled by the late F.H. Waterhouse, and of the ‘Transactions,’ 1833–1869, by the late Henry Peavot, originally published in P.Z.S. 1893, 1913. _Proceedings of the Zoological Society of London_, (section A), 107: 71–84. https://doi.org/10.1111/j.1469-7998.1937.tb08500.x  
-
+  
 **Zoologica: scientific contributions of the New York Zoological Society**: Exact publication dates for the parts of each volume are given in the table of contents of the respective volume, and on the cover page of each part. See examples of dates in the table of contents of volume 32, parts 1-4, at [BHL](https://www.biodiversitylibrary.org/page/50978764). See example of date on the cover page of volume 32, part 1, at [BHL](https://www.biodiversitylibrary.org/page/50978765).  
-
+  
 **Zoologischer Anzeiger**: Exact publication dates of the numbers are recorded in the table of contents appearing on the first page of each number. Reprints of individual articles bear the exact publication date of the corresponding number. See example of exact date for vol. 34, number 5, at [BHL](https://www.biodiversitylibrary.org/page/30144132).
