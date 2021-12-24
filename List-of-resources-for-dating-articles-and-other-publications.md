@@ -33,7 +33,7 @@ ICZN (1999): International Code of Zoological Nomenclature. 4th Edition. The Int
 ICZN (2012): Amendment of Articles 8, 9, 10, 21 and 78 of the International Code of Zoological Nomenclature to expand and refine methods of publication. _ZooKeys_, 219: 1-10. https://doi.org/10.3897/zookeys.219.3944 [Also published in Zootaxa, https://www.mapress.com/zootaxa/2012/f/zt03450p007.pdf]  
 Krell, F.-T. (2013): Open-access journals are now open for discoveries of new plants and animals. _European Science Editing_, 39 (1): 11-12. http://europeanscienceediting.org.uk/articles/open-access-journals-are-now-open-for-discoveries-of-new-plants-and-animals/  
   
-_Last updated: 23.xii.2021_
+_Last updated: 24.xii.2021_
   
   
 **List of resources:**  
@@ -62,6 +62,10 @@ For remarks on "Volume 14. Chilopoda and Diplopoda", see [Lyal (2011: 77)](https
 **Bulletin of the University of Utah**: Exact publication dates are printed on each number. See example for volume 31, No.12 at the [Digital Library of the University of Utah](https://collections.lib.utah.edu/ark:/87278/s6qv4598).  
   
 **Bulletin of the University of Utah, Biological Series**: A parallel numbering system. Publication date of volume 6, No. 5 of the Biological Series corresponds to the example above for volume 31, No.12 of the Bulletin.  
+  
+**Cretaceous Research**: Uncertainty over when papers in Cretaceous Research were published were discussed by Ross (2021: 58): 
+"The Editor-in-Chief has explained that from volume 103 an article numbering system was introduced so that papers in volumes are no longer consecutively paginated (Eduardo Koutsoukos, pers. comm. 2020). The ‘available online’ date was when the in-press version of a paper was uploaded. The final version is published on-line when it is assigned a volume number and the volume is referred to as ‘In progress’. Once a volume is complete then it is printed and thus published in the traditional sense. Volumes 103–107 were completed and published in 2019 even though I referred to these papers as ‘on-line’ in Ross (2020) and volumes 105–107 have ‘2020’ at the top of the papers. Volumes 108–118 were completed in 2020, however volumes 117 and 118 have the year ‘2021’ at the top of the papers. Although some papers in Volume 119 were published on-line in 2020 the volume was not completed until January 2021..."
+Ross, A. J. (2021): Supplement to the Burmese (Myanmar) amber checklist and bibliography, 2020. _Palaeoentomology_, 4 (1): 57–76. https://doi.org/10.11646/palaeoentomology.4.1.11  
   
 **Die Heimat**  
 Volume 33, issue 4, containing a work by Otto Schubart, appeared on April 1923 according to the front page of issue 4: https://digitalisate.sub.uni-hamburg.de/de/nc/detail.html?tx_dlf[id]=9818&tx_dlf[page]=73  
