@@ -1,6 +1,6 @@
 Currently a dump list on methods and recommendations related to research on Myriapoda and Onychophora.  
 
-_Last updated: 29.xii.2021_  
+_Last updated: 30.xii.2021_  
   
   
   
@@ -55,6 +55,7 @@ https://openrefine.org/
 **Molecular methods and software**  
 Patzold F, Zilli A, Hundsdoerfer AK (2020): Advantages of an easy-to-use DNA extraction method for minimal-destructive analysis of collection specimens. PLOS ONE 15(7): e0235222. https://doi.org/10.1371/journal.pone.0235222  
 Ribeiro CVR, Oliveira LP, Batista R, De Sousa M (2021): UCEasy: A software package for automating and simplifying the analysis of ultraconserved elements (UCEs). _Biodiversity Data Journal_, 9: e78132. https://doi.org/10.3897/BDJ.9.e78132  
-
-
- 
+  
+**Species delimitation**  
+Haszprunar, G. (2011): Species delimitations – not ‘only descriptive’. _Org Divers Evol_, 11, 249. https://doi.org/10.1007/s13127-011-0047-1  
+Lim G. S., Balke M., Meier R. (2012): Determining Species Boundaries in a World Full of Rarity: Singletons, Species Delimitation Methods. _Systematic Biology_, 61 (1): 165–169. https://doi.org/10.1093/sysbio/syr030  
