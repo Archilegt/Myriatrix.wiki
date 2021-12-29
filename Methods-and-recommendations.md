@@ -46,6 +46,7 @@ Walter, D. E. and Shaun Winterton (2006): Keys and the Crisis in Taxonomy: Extin
   
 **Illustrations**  
 SankeyMATIC - A Sankey diagram builder for everyone (http://sankeymatic.com/)  
+Bik HM, Pitch Interactive. Phinch: An interactive, exploratory data visualization framework for—Omic datasets. bioRxiv. 2014. https://doi.org/10.1101/009944  
   
 **Data cleaning**  
 OpenRefine (previously Google Refine) is a powerful tool for working with messy data: cleaning it; transforming it from one format into another; and extending it with web services and external data.  
