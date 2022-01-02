@@ -37,6 +37,9 @@ Gallica is the digital library of the National Library of France and its partner
 https://www.hathitrust.org/  
 HathiTrust is a partnership of academic and research institutions, offering a collection of millions of titles digitized from libraries around the world.  
   
+**Herpetology Notes**  
+Volumes 1-7 can be found at https://www.seh-herpetology.org/journals/herpetology-notes/back-issues and volume 7 (again) onward can be found at https://www.biotaxa.org/hn/issue/archive   
+  
 **J-STAGE**  
 https://www.jstage.jst.go.jp/  
 J-STAGE is an electronic journal platform for science and technology information in Japan, developed and managed by the Japan Science and Technology Agency (JST). In 2002, JST launched the Journal@rchive project for electronically archiving older, historically important paper-based Japanese journals from their first issue to the latest. JST has archived at least 664 journals since 2009.  
