@@ -1,6 +1,6 @@
 This alphabetical list of online repositories is intended as an aid in the search for free online versions of publications on Onychophora and Myriapoda.  
   
-_Last updated: 14.xii.2021_  
+_Last updated: 2.i.2022_  
   
 **BHL - Biodiversity Heritage Library**  
 https://www.biodiversitylibrary.org/  
@@ -21,6 +21,9 @@ While not a repository on itself, this evolving tool provides both keyword and s
 **BUGZ - Bibliography of New Zealand Terrestrial Invertebrates**  
 http://www.bugz.org.nz/WebForms/about.aspx  
 Full-text electronic archive of the Bibliography of New Zealand Terrestrial Invertebrates 1775-1993. It contains a literature database of 16,080 articles on the terrestrial invertebrates of New Zealand, published between 1775 and 1993 and provides full-text indexing of the more than 200,000 pages of text scanned from the articles of the BUGS bibliography.  
+  
+**Entomologisk Tidskrift**  
+Between 1880 and 1976 Entomologisk Tidskrift was published by Stockholms Entomologiska Förening and since 1977 by Sveriges Entomologiska Förening. They are continuously working to make more old articles available. Their download page is at https://www.sef.nu/scannade-nummer-av-entomologisk-tidskrift/  
   
 **Finna.fi - Cultural and scientific treasures from one address**  
 https://www.finna.fi/Content/about_finnafi  
