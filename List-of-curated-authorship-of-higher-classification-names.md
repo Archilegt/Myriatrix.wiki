@@ -1,6 +1,6 @@
 The scope of the list is from phylum-rank names down to family-rank names (including subfamilies and tribes). The aim is to stabilize authorship (e.g., Author, year) of names in the higher classification of Onychophora and Myriapoda. Taxonomic ranks are included for providing context and guidance, but this list is not meant to support any hypothesis of classification.  
 
-_Last updated: 15.x.2021_  
+_Last updated: 4.i.2022_  
 
 Phylum Onychophora Grube, 1850  
   
@@ -15,6 +15,11 @@ Subphylum Myriapoda Latreille, 1796
 &nbsp;&nbsp;Order Devonobiomorpha Shear & Bonamo, 1988  
 &nbsp;&nbsp;&nbsp;&nbsp;Family Devonobiidae Shear & Bonamo, 1988  
 &nbsp;&nbsp;Order Scolopendromorpha Pocock, 1895  
+&nbsp;&nbsp;&nbsp;&nbsp;Family Cryptopidae Kohlrausch, 1881  
+&nbsp;&nbsp;&nbsp;&nbsp;Family Mimopidae Lewis, 2006  
+&nbsp;&nbsp;&nbsp;&nbsp;Family Plutoniumidae Bollman, 1893  
+&nbsp;&nbsp;&nbsp;&nbsp;Family Scolopendridae Leach, 1814  
+&nbsp;&nbsp;&nbsp;&nbsp;Family Scolopocryptopidae Pocock, 1896  
 &nbsp;&nbsp;Order Geophilomorpha Pocock, 1896  
 &nbsp;&nbsp;&nbsp;&nbsp;Family Geophilidae Leach, 1816  
 
