@@ -1,8 +1,14 @@
 A few myriapodologists and onychophorologists share the same surname. In those cases, it is necessary to disambiguate the authorship of taxa by adding the initials of the given names. Initials must be followed by a period. If more than one initial is used, there must be no space between the periods and the initials. Between the ultimate given name initial's period and the surname there must be a space. There is an alphabetic list of surnames below, with the full author names followed by an = symbol and the standardized disambiguated author names (initials and surname).  
 Another case is when an author has more than one name or name transliteration. The problems involved are many, and data must be compiled before informed standardizations can be proposed. Those names will also be compiled in this list.  
 
-_Last updated: 15.xii.2021_  
-
+_Last updated: 3.i.2022_  
+  
+**Armas**  
+Full name: Luis Florencio de Armas Chaviano  
+Surname, First name: de Armas Chaviano, Luis Florencio  
+Myriatrix literature recording name: Armas, Luis F. de  
+Taxonomic author name (Arachnida): Armas  
+  
 **Brade-Birks**  
 Stanley Graham Brade-Birks (1887 – 28.01.1982) = S.G. Brade-Birks  
 Hilda K. Brade-Birks. = H.K. Brade-Birks  
