@@ -33,7 +33,7 @@ ICZN (1999): International Code of Zoological Nomenclature. 4th Edition. The Int
 ICZN (2012): Amendment of Articles 8, 9, 10, 21 and 78 of the International Code of Zoological Nomenclature to expand and refine methods of publication. _ZooKeys_, 219: 1-10. https://doi.org/10.3897/zookeys.219.3944 [Also published in Zootaxa, https://www.mapress.com/zootaxa/2012/f/zt03450p007.pdf]  
 Krell, F.-T. (2013): Open-access journals are now open for discoveries of new plants and animals. _European Science Editing_, 39 (1): 11-12. http://europeanscienceediting.org.uk/articles/open-access-journals-are-now-open-for-discoveries-of-new-plants-and-animals/  
   
-_Last updated: 24.xii.2021_
+_Last updated: 4.i.2022_
   
   
 **List of resources:**  
@@ -58,6 +58,12 @@ For remarks on "Volume 14. Chilopoda and Diplopoda", see [Lyal (2011: 77)](https
 **Bulletin du Muséum National d'Histoire Naturelle, Paris, 4e série, section A - Zoologie, biologie et écologie animales**: Each number has a final page stating the date when the printing of the number was concluded and the date when the previous number was distributed (published). See example of printing date for volume 3, number 3, on page 935 of the same, at [BHL](https://www.biodiversitylibrary.org/page/58270921). See example of distribution date for volume 3, number 3, on page 1228 of volume 3, number 4, at [BHL](https://www.biodiversitylibrary.org/page/58276127).  
   
 **Bulletin of the Museum of Comparative Zoology at Harvard College**: Publication date down to month is printed on each number and also given on the table of contents of the respective volume. See example for volume 62 at [BHL](https://www.biodiversitylibrary.org/page/30093533).  
+  
+**Bulletin of the National Museum**: See "Bulletin of the Raffles Museum".  
+  
+**Bulletin of the Raffles Museum**: Low & Tan (2009) found that the dates of publication of several volumes of the Bulletin of the Raffles Museum and the Bulletin of the National Museum were earlier or later than previously accepted by Ng _et al._ (1994).  
+Ng, P. K. L., N. Sivasothi & L. K. Wang (1994): History, dates of publication and bibliography of the Bulletin of the Raffles Museum, Bulletin of the National Museum and The Raffles Bulletin of Zoology (1928–1993). _Raffles Bulletin of Zoology_, 42 (1): 1–105.  
+Low, M. E. Y. & S. H. Tan (2009): Dates of publication of the Bulletin of the Raffles Museum and Bulletin of the National Museum, predecessors to the Raffles Bulletin of Zoology. _Raffles Bulletin of Zoology Supplement_, 22: 283–294. https://lkcnhm.nus.edu.sg/app/uploads/2017/06/s22rbz283-294.pdf  
   
 **Bulletin of the University of Utah**: Exact publication dates are printed on each number. See example for volume 31, No.12 at the [Digital Library of the University of Utah](https://collections.lib.utah.edu/ark:/87278/s6qv4598).  
   
@@ -95,7 +101,9 @@ Ross, A. J. (2021): Supplement to the Burmese (Myanmar) amber checklist and bibl
   
 **Proceedings of the United States National Museum**: Exact publication dates are recorded in the table of contents of the respective volume. See an article dated as "January 27, 1960" at [BHL](https://www.biodiversitylibrary.org/page/7304211). For dates of early preprints see: Blackwelder, R. E. (1952): Preprints of Proc. U.S. National Museum, 1890-1897. _Systematic Zoology_, 1 (2): 86-89. https://doi.org/10.2307/2411369  
   
-**Proceedings of the Zoological Society of London**: Duncan, F.M. (1937): On the dates of publication of the Society’s ‘Proceedings,’ 1859–1926. With an appendix containing the dates of publication of 'Proceedings,' 1830–1858, compiled by the late F.H. Waterhouse, and of the ‘Transactions,’ 1833–1869, by the late Henry Peavot, originally published in P.Z.S. 1893, 1913. _Proceedings of the Zoological Society of London, (section A)_, 107: 71–84. https://doi.org/10.1111/j.1469-7998.1937.tb08500.x  
+**Proceedings of the Zoological Society of London**: The publication dates by Duncan (1937) were further assessed by Dickinson (2005).  
+Duncan, F.M. (1937): On the dates of publication of the Society’s ‘Proceedings,’ 1859–1926. With an appendix containing the dates of publication of 'Proceedings,' 1830–1858, compiled by the late F.H. Waterhouse, and of the ‘Transactions,’ 1833–1869, by the late Henry Peavot, originally published in P.Z.S. 1893, 1913. _Proceedings of the Zoological Society of London, (section A)_, 107: 71–84. https://doi.org/10.1111/j.1469-7998.1937.tb08500.x  
+Dickinson, E.C. (2005), The _Proceedings of the Zoological Society of London_, 1859–1900: an exploration of breaks between calendar years of publication. _Journal of Zoology_, 266: 427-430. https://doi.org/10.1017/S0952836905007077  
   
 **Quarterly Journal of Microscopical Science, New Series**: The New Series had two parallel numbering systems. One numbering system corresponded to consecutively numbered volumes, containing four parts each. The other numbering system corresponded to "numbers", which were consecutive across all volumes and parts. The publication date (month and year) of the parts (= numbers) of a volume is given on the table of contents of the respective volume. See example for volume 45, part 3 (= number 179), at [BHL](https://www.biodiversitylibrary.org/page/14709325).  
   
