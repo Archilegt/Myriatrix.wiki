@@ -65,6 +65,9 @@ For remarks on "Volume 14. Chilopoda and Diplopoda", see [Lyal (2011: 77)](https
 Ng, P. K. L., N. Sivasothi & L. K. Wang (1994): History, dates of publication and bibliography of the Bulletin of the Raffles Museum, Bulletin of the National Museum and The Raffles Bulletin of Zoology (1928–1993). _Raffles Bulletin of Zoology_, 42 (1): 1–105. https://lkcnhm.nus.edu.sg/app/uploads/2017/06/RBZ_421_FULL.pdf  
 Low, M. E. Y. & S. H. Tan (2009): Dates of publication of the Bulletin of the Raffles Museum and Bulletin of the National Museum, predecessors to the Raffles Bulletin of Zoology. _Raffles Bulletin of Zoology Supplement_, 22: 283–294. https://lkcnhm.nus.edu.sg/app/uploads/2017/06/s22rbz283-294.pdf  
   
+**Bulletin of the United States National Museum**: A comprehensive resource containing exact publication dates is wanting. Publication date of volume 46 is set to 30 November 1893 following Shelley & Backeljau (1995).  
+Shelley, R. M. & T. Backeljau (1995): Plutoniinae Bollman, 1893 (Arthropoda, Chilopoda) And Plutoniinae Cockerell, 1893 (Mollusca, Gastropoda): Proposed Removal Of Homonymy. The _Bulletin of Zoological Nomenclature_, 52 (2): 150–152. https://doi.org/10.5962/bhl.part.6752  
+  
 **Bulletin of the University of Utah**: Exact publication dates are printed on each number. See example for volume 31, No.12 at the [Digital Library of the University of Utah](https://collections.lib.utah.edu/ark:/87278/s6qv4598).  
   
 **Bulletin of the University of Utah, Biological Series**: A parallel numbering system. Publication date of volume 6, No. 5 of the Biological Series corresponds to the example above for volume 31, No.12 of the Bulletin.  
