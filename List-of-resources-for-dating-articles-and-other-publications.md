@@ -94,8 +94,8 @@ Ross, A. J. (2021): Supplement to the Burmese (Myanmar) amber checklist and bibl
   
 **Journal of the Linnean Society of London (Zoology)**: Exact publication dates of the numbers (including pagination) composing a volume are recorded on a dedicated page of said volume. See dating page for volume 24 at [BHL](https://www.biodiversitylibrary.org/page/31652422).  
   
-**Le Règne Animal, by Cuvier**: Much has been written on the publication dates of the first and subsequent editions of"Le Règne Animal distribué d'après son organisation, pour servir de base a l'histoire naturelle des animaux et d'introduction a l'anatomie comparée".  
-On the first edition:  
+**Le Règne Animal**: Much has been written on the publication dates of the first and subsequent editions of "Le Règne Animal distribué d'après son organisation, pour servir de base a l'histoire naturelle des animaux et d'introduction a l'anatomie comparée" published by Georges Cuvier.  
+On the first edition (Cuvier's edition):  
 Whitehead, P. J. P. (1967): The dating of the 1st edition of Cuvier's Le Règne Animal distribué d'après son organisation. _Journal of the Society for the Bibliography of Natural History_, 4 (6): 300-301. https://doi.org/10.3366/jsbnh.1967.4.6.300  
 Cowan, C. F. (1969): Cuvier's Règne animal, First Edition. _Journal of the Society for the Bibliography of Natural History_, 5 (3): 219. https://doi.org/10.3366/jsbnh.1969.5.3.219  
 Roux, C. (1976): On the dating of the first edition of Cuvier's Règne Animal. _Journal of the Society for the Bibliography of Natural History_, 8 (1): 31. https://doi.org/10.3366/jsbnh.1976.8.1.31  
