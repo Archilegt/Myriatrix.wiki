@@ -26,7 +26,7 @@ Chang, Xiaodong = X. Chang
 Étienne Louis Geoffroy (12.10.1725 – 12.08.1810) = É.L. Geoffroy  
 Jean-Jacques Geoffroy = J.J. Geoffroy  
 
-**International Commission on Zoological Nomenclature**
+**International Commission on Zoological Nomenclature**  
 Authorship of works published by the Commission is regulated by the Code. In Myriatrix, as of December 2021, the Codes and the Opinions published by the Commission are meant to be registered with "ICZN" in the author field.  
   
 **Koch**  
