@@ -1,6 +1,6 @@
 The scope of the list is from phylum-rank names down to family-rank names (including subfamilies and tribes). The aim is to stabilize authorship (e.g., Author, year) of names in the higher classification of Onychophora and Myriapoda. Taxonomic ranks are included for providing context and guidance, but this list is not meant to support any hypothesis of classification.  
 
-_Last updated: 6.i.2022_  
+_Last updated: 16.i.2022_  
 
 Phylum Onychophora Grube, 1850  
   
@@ -24,6 +24,8 @@ Subphylum Myriapoda Latreille, 1796
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Subfamily Scolopendrinae Leach, 1814  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Tribe Scolopendrini Leach, 1814  
 &nbsp;&nbsp;&nbsp;&nbsp;Family Scolopocryptopidae Pocock, 1896  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Subfamily Scolopocryptopinae Pocock, 1896  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Subfamily Newportiinae Pocock, 1896  
 &nbsp;&nbsp;Order Geophilomorpha Pocock, 1896  
 &nbsp;&nbsp;&nbsp;&nbsp;Family Geophilidae Leach, 1816  
 
