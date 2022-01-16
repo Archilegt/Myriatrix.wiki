@@ -21,7 +21,7 @@ Subphylum Myriapoda Latreille, 1796
 &nbsp;&nbsp;&nbsp;&nbsp;Family Mimopidae Lewis, 2006  
 &nbsp;&nbsp;&nbsp;&nbsp;Family Plutoniumidae Bollman, 1893  
 &nbsp;&nbsp;&nbsp;&nbsp;Family Scolopendridae Leach, 1814  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Subfamily Scolopendridae Leach, 1814  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Subfamily Scolopendrinae Leach, 1814  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Tribe Scolopendrini Leach, 1814  
 &nbsp;&nbsp;&nbsp;&nbsp;Family Scolopocryptopidae Pocock, 1896  
 &nbsp;&nbsp;Order Geophilomorpha Pocock, 1896  
