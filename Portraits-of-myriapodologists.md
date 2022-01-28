@@ -8,4 +8,4 @@ WOODWARD, B. Portraits of Myriapodologists. Nature 106, 48 (1920). https://doi.o
   
 **Verhoeff, Karl Wilhelm**  
 There is a picture of the young Verhoeff in Melzer _et al._ (2011: 13, Fig. 1A).  
-Roland R. Melzer, Stefan Friedrich, Marc Ritzerfeld, Jens Bohn & Jörg Spelda (2011): GLOMYRIS and TYMUNAC: Myriapoda and Acari databases of the GBIF-D node invertebrates II. _Spixiana_, 34 (1): 11-20. [https://www.zobodat.at/pdf/Spixiana_034_0011-0020.pdf](https://www.zobodat.at/pdf/Spixiana_034_0011-0020.pdf)  
+Melzer, R. R., Friedrich, S., Ritzerfeld, M., Bohn, J. & J. Spelda (2011): GLOMYRIS and TYMUNAC: Myriapoda and Acari databases of the GBIF-D node invertebrates II. _Spixiana_, 34 (1): 11-20. [https://www.zobodat.at/pdf/Spixiana_034_0011-0020.pdf](https://www.zobodat.at/pdf/Spixiana_034_0011-0020.pdf)  
