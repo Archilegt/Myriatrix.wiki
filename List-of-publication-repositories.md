@@ -50,7 +50,8 @@ The publication repository of the Max Planck Society. It contains bibliographic 
 
 **Norwegian Journal of Entomology**  
 http://www.entomologi.no/journals/nje/nje.htm  
-The Norwegian Journal of Entomology (ISSN 1501-8415) is the scientific publication of the Norwegian Entomological Society. The journal is issued twice a year and publishes original papers and reviews on taxonomy, faunistics, zoogeography, and general and applied ecology of insects and related terrestrial arthropods. The journal is published in English. The journal published:
+The Norwegian Journal of Entomology (ISSN 1501-8415) is the scientific publication of the Norwegian Entomological Society. The journal is issued twice a year and publishes original papers and reviews on taxonomy, faunistics, zoogeography, and general and applied ecology of insects and related terrestrial arthropods.  
+The journal published:  
 Meidell, B. (Ed.) (2006): Proceedings of the 13th International Congress of Myriapodology, Bergen, Norway - 25th-29th July 2005. _Norwegian Journal of Entomology_, 53 (2): 98-99. ISSN/ISBN: 1501-8415. http://www.entomologi.no/journals/nje/2006-2/NJE_53_02_2006.pdf
   
 **Staats- und Universitätsbibliothek Hamburg Carl von Ossietzky (SUB-UH)**  
