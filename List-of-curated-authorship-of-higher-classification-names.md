@@ -1,6 +1,6 @@
 The scope of the list is from phylum-rank names down to family-rank names (including subfamilies and tribes). The aim is to stabilize authorship (e.g., Author, year) of names in the higher classification of Onychophora and Myriapoda. Taxonomic ranks are included for providing context and guidance, but this list is not meant to support any hypothesis of classification.  
 
-_Last updated: 16.i.2022_  
+_Last updated: 12.ii.2022_  
 
 Phylum Onychophora Grube, 1850  
   
@@ -50,7 +50,10 @@ Subphylum Myriapoda Latreille, 1796
 
 &nbsp;&nbsp;Suborder Rhinocricidea Pitz & Sierwald, 2010  
   
-&nbsp;Order Polydesmida Pocock, 1887  
+&nbsp;Order Polydesmida Pocock, 1887 (original name Suborder Polydesmoidea Pocock, 1887; non Superfamily Polydesmoidea Leach, 1816)  
+&nbsp;&nbsp;Suborder Polydesmidea Pocock, 1887 (original name Suborder Polydesmoidea Pocock, 1887; non Superfamily Polydesmoidea Leach, 1816)  
+&nbsp;&nbsp;&nbsp;Superfamily Polydesmoidea Leach, 1816 (original name Family Polydesmides Leach, 1816; non Suborder Polydesmoidea Pocock, 1887)  
+&nbsp;&nbsp;&nbsp;&nbsp;Family Polydesmidae Leach, 1816 (original name Family Polydesmides Leach, 1816; non Suborder Polydesmoidea Pocock, 1887)  
 
 &nbsp;Class Pauropoda Lubbock, 1868  
 &nbsp;&nbsp;Family Pauropodidae Lubbock, 1868  
