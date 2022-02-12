@@ -50,10 +50,14 @@ Subphylum Myriapoda Latreille, 1796
 
 &nbsp;&nbsp;Suborder Rhinocricidea Pitz & Sierwald, 2010  
   
-&nbsp;Order Polydesmida Pocock, 1887 (original name Suborder Polydesmoidea Pocock, 1887; non Superfamily Polydesmoidea Leach, 1816)  
-&nbsp;&nbsp;Suborder Polydesmidea Pocock, 1887 (original name Suborder Polydesmoidea Pocock, 1887; non Superfamily Polydesmoidea Leach, 1816)  
-&nbsp;&nbsp;&nbsp;Superfamily Polydesmoidea Leach, 1816 (original name Family Polydesmides Leach, 1816; non Suborder Polydesmoidea Pocock, 1887)  
-&nbsp;&nbsp;&nbsp;&nbsp;Family Polydesmidae Leach, 1816 (original name Family Polydesmides Leach, 1816; non Suborder Polydesmoidea Pocock, 1887)  
+&nbsp;Order Polydesmida Pocock, 1887  
+&nbsp;(original name Suborder Polydesmoidea Pocock, 1887; non Superfamily Polydesmoidea Leach, 1816)  
+&nbsp;&nbsp;Suborder Polydesmidea Pocock, 1887  
+&nbsp;&nbsp;(original name Suborder Polydesmoidea Pocock, 1887; non Superfamily Polydesmoidea Leach, 1816)  
+&nbsp;&nbsp;&nbsp;Superfamily Polydesmoidea Leach, 1816  
+&nbsp;&nbsp;&nbsp;(original name Family Polydesmides Leach, 1816; non Suborder Polydesmoidea Pocock, 1887)  
+&nbsp;&nbsp;&nbsp;&nbsp;Family Polydesmidae Leach, 1816  
+&nbsp;&nbsp;&nbsp;&nbsp;(original name Family Polydesmides Leach, 1816; non Suborder Polydesmoidea Pocock, 1887)  
 
 &nbsp;Class Pauropoda Lubbock, 1868  
 &nbsp;&nbsp;Family Pauropodidae Lubbock, 1868  
