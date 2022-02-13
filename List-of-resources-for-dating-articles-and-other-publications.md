@@ -33,7 +33,7 @@ ICZN (1999): International Code of Zoological Nomenclature. 4th Edition. The Int
 ICZN (2012): Amendment of Articles 8, 9, 10, 21 and 78 of the International Code of Zoological Nomenclature to expand and refine methods of publication. _ZooKeys_, 219: 1-10. https://doi.org/10.3897/zookeys.219.3944 [Also published in Zootaxa, https://www.mapress.com/zootaxa/2012/f/zt03450p007.pdf]  
 Krell, F.-T. (2013): Open-access journals are now open for discoveries of new plants and animals. _European Science Editing_, 39 (1): 11-12. http://europeanscienceediting.org.uk/articles/open-access-journals-are-now-open-for-discoveries-of-new-plants-and-animals/  
   
-_Last updated: 5.i.2022_
+_Last updated: 13.ii.2022_
   
   
 **List of resources:**  
@@ -54,6 +54,9 @@ For remarks on "Volume 14. Chilopoda and Diplopoda", see [Lyal (2011: 77)](https
 "_Volume 14. Chilopoda and Diplopoda. Pocock, R. I., 1895-1910, pp. i + 1-217, pls. i-xv. Published in 9 Parts, as set out in Table 14. Part CCVII included the unnumbered Title page. While the whole volume was published under the title 'Chilopoda and Diplopoda', the text in Parts CXXVI-CXXVII was published under the title 'Chilopoda', and in Parts CLXXX-CCVII under the title 'Diplopoda'._"  
   
 **Biologia Serbica**: As of 2020, articles in the online edition containing new names were not regularly registered in ZooBank. Therefore works do not become available for the purposes of Zoological Nomenclature from the online publication date of an article, but from the printed edition, which bears its own publication date. For example, a Diplopoda article (https://doi.org/10.5281/zenodo.4147289) in volume 42, number 1 bears the online date of 27 October 2020, but the printed number 42 (1) bears the date November 2020.  
+  
+**Bulletin de la Société Philomathique a ses Correspondans**: Handwritten in eighteen copies up to number 15 (September 1792); printed from numbers 16/17 (October/November 1792). An abridged edition was printed in 1802 (119 p. + pl.); it constitutes the first part of t. I of the "Bulletin des sciences, par la Société philomathique de Paris" (see https://catalogue.bnf.fr/ark:/12148/cb32724815g). The handwritten copies do not constitute published work for the
+purposes of zoological nomenclature, as they are excluded by Article 8.4 of the Code. To be published, a work produced before 1986 must have been produced on paper, by a printing method then conventional (such as letterpress, offset printing) or by hectographing or mimeographing (ICZN, 1999).  
   
 **Bulletin du Muséum National d'Histoire Naturelle, Paris, 4e série, section A - Zoologie, biologie et écologie animales**: Each number has a final page stating the date when the printing of the number was concluded and the date when the previous number was distributed (published). See example of printing date for volume 3, number 3, on page 935 of the same, at [BHL](https://www.biodiversitylibrary.org/page/58270921). See example of distribution date for volume 3, number 3, on page 1228 of volume 3, number 4, at [BHL](https://www.biodiversitylibrary.org/page/58276127).  
   
