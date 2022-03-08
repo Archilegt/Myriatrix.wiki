@@ -31,6 +31,17 @@ Hüther mixture: An embedding medium developed by Hüther, W. (1993): Sammel- un
 **Standardized terminology**  
 Bonato L, Edgecombe G, Lewis J, Minelli A, Pereira L, Shelley R, Zapparoli M (2010): A common terminology for the external anatomy of centipedes (Chilopoda). _ZooKeys_, 69: 17-51. https://doi.org/10.3897/zookeys.69.737  
 
+Morphological descriptive nomenclature for Onychophora can follow Read (1988), Storch & Ruhberg (1993), and Oliveira _et al._ (2010).
+Read, V. M. S. J. (1988). The application of scanning electron microscopy to the systematics of the neotropical Peripatidae (Onychophora). _Zoological Journal of the Linnean Society_, 93, 187–223.  
+Storch, V., and H. Ruhberg. 1993. Onychophora. In F.W. Harrison and M.E. Rice (editors), _Microscopic anatomy of invertebrate_s, vol. 12, Onychophora, Chilopoda, and lesser Protostomata: 11–56. New York: Wiley.
+Oliveira, I. S., Wieloch, A. H., & Mayer, G. (2010). Revised taxonomy and redescription of two species of the Peripatidae (Onychophora) from Brazil: A step towards consistent terminology of morphological characters. _Zootaxa_, 2493, 16–34.  
+  
+**Color description**  
+Coloration description from photographs of living specimens can follow the standard names of the 267 Color Centroids of the NBS/ISCC Color System. See Centore (2016) and Kelly (1958), implemented by Costa & Giribet (2021).
+Centore, P. (2016). sRGB centroids for the ISCC-NBS colour system. https://www.munsellcolourscienceforpa inters.com/ColourSciencePapers/sRGBCentroidsForTheISCCNBSColourSystem.pdf  
+Kelly, K. L. (1958). Central notations for the revised ISCC-NBS color-name blocks. Journal of Research of the National Bureau of Standards, 61, 427–431.  
+Costa, C. S., & Giribet, G. (2021). Panamanian velvet worms in the genus Epiperipatus, with notes on their taxonomy and distribution and the description of a new species (Onychophora, Peripatidae). _Invertebrate Biology_, 140( 3), e12336. https://doi.org/10.1111/ivb.12336  
+  
 **Standardized measurement of functional traits**  
 Moretti, M., Dias, A.T.C., de Bello, F., Altermatt, F., Chown, S.L., Azcárate, F.M., Bell, J.R., Fournier, B., Hedde, M., Hortal, J., Ibanez, S., Öckinger, E., Sousa, J.P., Ellers, J. and Berg, M.P. (2016): Handbook of protocols for standardized measurement of terrestrial invertebrate functional traits. _Functional Ecology_, 31 (3): 558-567. https://doi.org/10.1111/1365-2435.12776  
   
@@ -44,9 +55,11 @@ Monckton, S.K., Johal, S. and Packer, L. (2020): Inadequate treatment of taxonom
 **Building taxonomic keys**  
 Walter, D. E. and Shaun Winterton (2006): Keys and the Crisis in Taxonomy: Extinction or Reinvention? _Annual Review of Entomology_, 52 (1): 193-208. https://doi.org/10.1146/annurev.ento.51.110104.151054  
   
-**Illustrations**  
+**Illustrations design and editing**  
 SankeyMATIC - A Sankey diagram builder for everyone (http://sankeymatic.com/)  
 Bik HM, Pitch Interactive. Phinch: An interactive, exploratory data visualization framework for—Omic datasets. bioRxiv. 2014. https://doi.org/10.1101/009944  
+GNU Image Manipulation Program - GIMP (https://www.gimp.org): GIMP is a cross-platform image editor available for GNU/Linux, macOS, Windows and more operating systems. It is free software, its source code can be changed and the changes distributed.  
+Inkscape: Draw Freely (https://inkscape.org): Inkscape is professional quality vector graphics software which runs on Linux, Mac OS X and Windows desktop computers.  
   
 **Data cleaning**  
 OpenRefine (previously Google Refine) is a powerful tool for working with messy data: cleaning it; transforming it from one format into another; and extending it with web services and external data.  
