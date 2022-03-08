@@ -22,6 +22,20 @@ While not a repository on itself, this evolving tool provides both keyword and s
 http://www.bugz.org.nz/WebForms/about.aspx  
 Full-text electronic archive of the Bibliography of New Zealand Terrestrial Invertebrates 1775-1993. It contains a literature database of 16,080 articles on the terrestrial invertebrates of New Zealand, published between 1775 and 1993 and provides full-text indexing of the more than 200,000 pages of text scanned from the articles of the BUGS bibliography.  
   
+**Entomologische Bibliothek - Senckenberg Deutsches Entomologisches Institut**  
+https://www.senckenberg.de/de/institute/sdei/informationszentrum-entomologie/entomologische-bibliothek/#content-0003_3  
+The digital library offers the following retro-digitized publications of the Senckenberg German Entomological Institute in full text:  
+* Arbeiten über morphologische und taxonomische Entomologie aus Berlin-Dahlem
+* Arbeiten über physiologische und angewandte Entomologie aus Berlin-Dahlem
+* Beiträge zur Insektenfauna der DDR
+* Deutsche entomologische National-Bibliothek : Rundschau im Gebiete der Insektenkunde mit besonderer Berücksichtigung der Literatur
+* Entomologische Beihefte aus Berlin-Dahlem
+* Entomologische Mitteilungen : (Organ der Wanderversammlungen Deutscher Entomologen)
+* Insekt des Jahres
+* Jahresbericht für das Deutsche Entomologische Institut
+* Katalog der in den Sammlungen des Deutschen Entomologischen Institutes aufbewahrten Typen
+* Supplementa Entomologica
+  
 **Entomologisk Tidskrift**  
 Between 1880 and 1976 Entomologisk Tidskrift was published by Stockholms Entomologiska Förening and since 1977 by Sveriges Entomologiska Förening. They are continuously working to make more old articles available. Their download page is at https://www.sef.nu/scannade-nummer-av-entomologisk-tidskrift/  
   
