@@ -33,7 +33,7 @@ ICZN (1999): International Code of Zoological Nomenclature. 4th Edition. The Int
 ICZN (2012): Amendment of Articles 8, 9, 10, 21 and 78 of the International Code of Zoological Nomenclature to expand and refine methods of publication. _ZooKeys_, 219: 1-10. https://doi.org/10.3897/zookeys.219.3944 [Also published in Zootaxa, https://www.mapress.com/zootaxa/2012/f/zt03450p007.pdf]  
 Krell, F.-T. (2013): Open-access journals are now open for discoveries of new plants and animals. _European Science Editing_, 39 (1): 11-12. http://europeanscienceediting.org.uk/articles/open-access-journals-are-now-open-for-discoveries-of-new-plants-and-animals/  
   
-_Last updated: 13.ii.2022_
+_Last updated: 8.iii.2022_
   
   
 **List of resources:**  
@@ -45,6 +45,10 @@ For additional (but summarized) information on the publication series of the Nat
 **Annales de la Société Entomologique de France**: Some exact publication dates can be found in the reports of the society meetings, published in the _Bulletin de la Société Entomologique de France_. See example for the _Annales_ 67, fascicle 3 in the _Bulletin_ for 1898, p. 361, at [BHL](https://www.biodiversitylibrary.org/page/9927362). Additional dating resources for the _Annales_, compiled by Neal Evenhuis, can be found [here](http://hbs.bishopmuseum.org/dating/annsocentfr.html).
   
 **Annals and Magazine of Natural History**: Exact publication dates for the Annals and related journals are recorded in: Evenhuis, N. L. (2003): Publication and dating of the journals forming the Annals and Magazine of Natural History and the Journal of Natural History. _Zootaxa_, 385: 1–68. https://doi.org/10.11646/zootaxa.385.1.1  
+  
+**Arbeiten über morphologische und taxonomische Entomologie aus Berlin-Dahlem**: Exact publication dates are printed on the contents page of every issue. Example for volume 5, number 1 at the [Entomologische Bibliothek - SDEI](http://sdei.senckenberg.de/~openaccess/01925.pdf).  
+  
+**Arbeiten über physiologische und angewandte Entomologie aus Berlin-Dahlem**: Exact publication dates are printed on the contents page of every issue. Example for volume 9, number 2 at the [Entomologische Bibliothek - SDEI](http://sdei.senckenberg.de/~openaccess/02564.pdf).  
   
 **Arthropoda Selecta**: Exact publication dates of Arthropoda Selecta issues can be found at https://kmkjournals.com/journals/AS/AS_Exact_Publ_Dates
 See also: Mikhailov K.G. & S. I. Golovatch (2020): The exact publication date in Arthropoda Selecta — what does this mean? _Arthropoda Selecta_, 29 (1): 151–153. https://doi.org/10.15298/arthsel.29.1.14  
