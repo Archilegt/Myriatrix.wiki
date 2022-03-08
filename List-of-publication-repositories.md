@@ -1,6 +1,6 @@
 This alphabetical list of online repositories is intended as an aid in the search for free online versions of publications on Onychophora and Myriapoda.  
   
-_Last updated: 28.i.2022_  
+_Last updated: 8.iii.2022_  
   
 **BHL - Biodiversity Heritage Library**  
 https://www.biodiversitylibrary.org/  
@@ -28,9 +28,9 @@ The digital library offers the following retro-digitized publications of the Sen
 * Arbeiten über morphologische und taxonomische Entomologie aus Berlin-Dahlem
 * Arbeiten über physiologische und angewandte Entomologie aus Berlin-Dahlem
 * Beiträge zur Insektenfauna der DDR
-* Deutsche entomologische National-Bibliothek : Rundschau im Gebiete der Insektenkunde mit besonderer Berücksichtigung der Literatur
+* Deutsche entomologische National-Bibliothek: Rundschau im Gebiete der Insektenkunde mit besonderer Berücksichtigung der Literatur
 * Entomologische Beihefte aus Berlin-Dahlem
-* Entomologische Mitteilungen : (Organ der Wanderversammlungen Deutscher Entomologen)
+* Entomologische Mitteilungen: (Organ der Wanderversammlungen Deutscher Entomologen)
 * Insekt des Jahres
 * Jahresbericht für das Deutsche Entomologische Institut
 * Katalog der in den Sammlungen des Deutschen Entomologischen Institutes aufbewahrten Typen
