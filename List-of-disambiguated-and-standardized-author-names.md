@@ -1,7 +1,8 @@
 A few myriapodologists and onychophorologists share the same surname. In those cases, it is necessary to disambiguate the authorship of taxa by adding the initials of the given names. Initials must be followed by a period. If more than one initial is used, there must be no space between the periods and the initials. Between the ultimate given name initial's period and the surname there must be a space. There is an alphabetic list of surnames below, with the full author names followed by an = symbol and the standardized disambiguated author names (initials and surname).  
 Another case is when an author has more than one name or name transliteration. The problems involved are many, and data must be compiled before informed standardizations can be proposed. Those names will also be compiled in this list.  
+Some work for a future task group could already be facilitated if the CIM members indicate how to standardize their names and name usages, including: real name (in Latin alphabet or not), transliterated name (in Latin characters, for names not originally written using the Latin alphabet), forenames, surnames, publication name, publication citation name, taxonomic authority name, label name (name on collecting and identification labels), unique identifiers (e.g., Wikidata ID, VIAF, ORCID, etc.).  
 
-_Last updated: 13.i.2022_  
+_Last updated: 15.iii.2022_  
   
 **Armas**  
 Full name: Luis Florencio de Armas Chaviano  
@@ -18,9 +19,21 @@ Early name spelling: Henry Wilfred Brölemann
 Subsequent name spelling: Henry Wilfred Brolemann  
 Myriatrix literature recording name: Brölemann, Henry Wilfred  
   
+**Chagas Júnior**  
+Full name: Amazonas Chagas Júnior  
+Surname, First name: Chagas Júnior, Amazonas  
+Myriatrix literature recording name: Chagas-Jr,, Amazonas.
+Remark: Author names Chagas-Jr. and Chagas-Júnior appear in scientific articles. Full "Chagas-Júnior" is used in MyriaLit. Preferred, standardized author name "Chagas-Jr." communicated by the author on 25.vi.2018.  
+  
 **Chang**  
 Chang, Hsueh-Wen = H.W. Chang  
 Chang, Xiaodong = X. Chang  
+  
+**Costa**  
+Full name: Cristiano Sampaio Costa  
+Surname, First name: Sampaio Costa, Cristiano  
+Remarks: Sampaio is from the mother, Costa is from the father. Both used hyphenated by the author in his first paper (Sampaio-Costa, 2009). For the following papers, the author chose using only Costa.  
+See also: https://en.wikipedia.org/wiki/Portuguese_name  
   
 **Geoffroy**  
 Étienne Louis Geoffroy (12.10.1725 – 12.08.1810) = É.L. Geoffroy  
@@ -37,6 +50,17 @@ Lucien Everard Koch (1932 – ?) = L.E. Koch
 **Liu**  
 Haipeng Liu = H. Liu  
 Weixin Liu = W. Liu  
+  
+**Martínez-Muñoz**  
+Real Name: Carlos Alberto Martínez Muñoz
+Forenames: Carlos Alberto
+Surnames: Martínez Muñoz
+Publication Name: Carlos A. Martínez-Muñoz
+Publication Citation Name: Martínez-Muñoz
+Taxonomic Authority Name: Martínez-Muñoz
+Label Name: C. Mtnez
+Wikidata ID: https://www.wikidata.org/wiki/Q104006568
+Remarks: Martínez is from the father, Muñoz is from the mother. Both consistently used hyphenated by the author across papers.
 
 **Muralewič**  
 [Муралевич, Вячеслав Степанович](https://ru.wikipedia.org/wiki/Муралевич,_Вячеслав_Степанович)  
@@ -54,6 +78,16 @@ Qiao, Sha = S. Qiao
 **Rodrigues**  
 Patricia E. S. Rodrigues = P. Rodrigues  
 Everton N. L. Rodrigues = E. Rodrigues  
+  
+**Spelda**  
+Real Name: Jörg Spelda
+Forename: Jörg
+Surnames: Spelda
+Publication Name: Joerg Spelda
+Publication Citation Name: Spelda
+Taxonomic Authority Name: Spelda
+Label Name: Spelda
+Remark: Communicated by the author on 6.iii.2022.
   
 **Verhoeff**  
 Early name spelling: Carl Wilhelm Verhoeff  
