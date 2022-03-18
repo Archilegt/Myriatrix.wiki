@@ -1,6 +1,6 @@
 This alphabetical list of online repositories is intended as an aid in the search for free online versions of publications on Onychophora and Myriapoda.  
   
-_Last updated: 8.iii.2022_  
+_Last updated: 18.iii.2022_  
   
 **BHL - Biodiversity Heritage Library**  
 https://www.biodiversitylibrary.org/  
@@ -61,7 +61,12 @@ J-STAGE is an electronic journal platform for science and technology information
 **MPG.PuRe**  
 https://pure.mpg.de  
 The publication repository of the Max Planck Society. It contains bibliographic citations, abstracts, and full texts of the publications by the Society's researchers, including myriapodological articles published in the well-known journal Amazoniana.  
-
+  
+**Münchener DigitalisierungsZentrum (MDZ) Digitale Bibliothek**  
+https://www.digitale-sammlungen.de/en  
+Works on myriapods are available at this repository, with seemingly permanent URLs. Pages within a work do not seem to have permanent URLs, but can be resolved with their web address. Example:  
+Koch, Karl Ludwig: Deutschlands Crustaceen, Myriapoden und Arachniden. 22 can be found at  https://mdz-nbn-resolving.de/urn:nbn:de:bvb:12-bsb10307841-6. The pages for species 6 _Julus bilineatus_ can be found at https://www.digitale-sammlungen.de/en/view/bsb10307841?page=24,25.  
+  
 **Norwegian Journal of Entomology**  
 http://www.entomologi.no/journals/nje/nje.htm  
 The Norwegian Journal of Entomology (ISSN 1501-8415) is the scientific publication of the Norwegian Entomological Society. The journal is issued twice a year and publishes original papers and reviews on taxonomy, faunistics, zoogeography, and general and applied ecology of insects and related terrestrial arthropods.  
