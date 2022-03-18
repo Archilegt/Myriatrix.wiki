@@ -65,7 +65,7 @@ The publication repository of the Max Planck Society. It contains bibliographic 
 **Münchener DigitalisierungsZentrum (MDZ) Digitale Bibliothek**  
 https://www.digitale-sammlungen.de/en  
 Works on myriapods are available at this repository, with seemingly permanent URLs. Pages within a work do not seem to have permanent URLs, but can be resolved with their web address. Example:  
-Koch, Karl Ludwig: Deutschlands Crustaceen, Myriapoden und Arachniden. 22 can be found at  https://mdz-nbn-resolving.de/urn:nbn:de:bvb:12-bsb10307841-6. The pages for species 6 _Julus bilineatus_ can be found at https://www.digitale-sammlungen.de/en/view/bsb10307841?page=24,25.  
+Koch, Karl Ludwig: Deutschlands Crustaceen, Myriapoden und Arachniden. 22 can be found at [https://mdz-nbn-resolving.de/urn:nbn:de:bvb:12-bsb10307841-6](https://mdz-nbn-resolving.de/urn:nbn:de:bvb:12-bsb10307841-6). The pages for species 6 _Julus bilineatus_ can be found at https://www.digitale-sammlungen.de/en/view/bsb10307841?page=24,25.  
   
 **Norwegian Journal of Entomology**  
 http://www.entomologi.no/journals/nje/nje.htm  
