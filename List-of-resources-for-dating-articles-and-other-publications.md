@@ -33,7 +33,7 @@ ICZN (1999): International Code of Zoological Nomenclature. 4th Edition. The Int
 ICZN (2012): Amendment of Articles 8, 9, 10, 21 and 78 of the International Code of Zoological Nomenclature to expand and refine methods of publication. _ZooKeys_, 219: 1-10. https://doi.org/10.3897/zookeys.219.3944 [Also published in Zootaxa, https://www.mapress.com/zootaxa/2012/f/zt03450p007.pdf]  
 Krell, F.-T. (2013): Open-access journals are now open for discoveries of new plants and animals. _European Science Editing_, 39 (1): 11-12. http://europeanscienceediting.org.uk/articles/open-access-journals-are-now-open-for-discoveries-of-new-plants-and-animals/  
   
-_Last updated: 8.iii.2022_
+_Last updated: 25.iii.2022_
   
   
 **List of resources:**  
@@ -52,6 +52,9 @@ For additional (but summarized) information on the publication series of the Nat
   
 **Arthropoda Selecta**: Exact publication dates of Arthropoda Selecta issues can be found at https://kmkjournals.com/journals/AS/AS_Exact_Publ_Dates
 See also: Mikhailov K.G. & S. I. Golovatch (2020): The exact publication date in Arthropoda Selecta — what does this mean? _Arthropoda Selecta_, 29 (1): 151–153. https://doi.org/10.15298/arthsel.29.1.14  
+  
+**Berliner entomologische Zeitschrift**  
+Dates for each issue within a volume are given on the title page of the volume. See dates for issues in volume 38 at [BHL](https://www.biodiversitylibrary.org/page/10150239). The date appearing on top of the first page of an article is not the publication date but the year to which each volume corresponds. Volume 38, issue 3 will have “1893” on the articles (e.g., [page 267](https://www.biodiversitylibrary.org/page/10150480)) but it was published in January 1894.  
   
 **Biologia Centrali-Americana**: Publication dates (month, year) for BCA parts (including pagination and plates) can be found in: Lyal, C. H. C. (2011): The dating of the Biologia Centrali-Americana. _Zoological Bibliography or Opera Zoologica_, 1 (2): 67–100. https://www.biodiversitylibrary.org/page/54040742  
 For remarks on "Volume 14. Chilopoda and Diplopoda", see [Lyal (2011: 77)](https://www.biodiversitylibrary.org/page/54040752) and for the publication dates see [Lyal (2011: 79, table 14)](https://www.biodiversitylibrary.org/page/54040754).  
