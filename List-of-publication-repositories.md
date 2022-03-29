@@ -1,6 +1,6 @@
 This alphabetical list of online repositories is intended as an aid in the search for free online versions of publications on Onychophora and Myriapoda.  
   
-_Last updated: 18.iii.2022_  
+_Last updated: 29.iii.2022_  
   
 **BHL - Biodiversity Heritage Library**  
 https://www.biodiversitylibrary.org/  
@@ -71,7 +71,11 @@ Koch, Karl Ludwig: Deutschlands Crustaceen, Myriapoden und Arachniden. 22 can be
 http://www.entomologi.no/journals/nje/nje.htm  
 The Norwegian Journal of Entomology (ISSN 1501-8415) is the scientific publication of the Norwegian Entomological Society. The journal is issued twice a year and publishes original papers and reviews on taxonomy, faunistics, zoogeography, and general and applied ecology of insects and related terrestrial arthropods.  
 The journal published:  
-Meidell, B. (Ed.) (2006): Proceedings of the 13th International Congress of Myriapodology, Bergen, Norway - 25th-29th July 2005. _Norwegian Journal of Entomology_, 53 (2): 98-99. ISSN/ISBN: 1501-8415. http://www.entomologi.no/journals/nje/2006-2/NJE_53_02_2006.pdf
+Meidell, B. (Ed.) (2006): Proceedings of the 13th International Congress of Myriapodology, Bergen, Norway - 25th-29th July 2005. _Norwegian Journal of Entomology_, 53 (2): 98-99. ISSN/ISBN: 1501-8415. http://www.entomologi.no/journals/nje/2006-2/NJE_53_02_2006.pdf  
+  
+**Project Runeberg**  
+http://runeberg.org  
+Project Runeberg is a volunteer effort to create free electronic editions of classic Nordic (Scandinavian) literature and make them openly available over the Internet. There can be found the Naturhistorisk Tidsskrift, 3. Raekke (http://runeberg.org/nahitids/), containing the myriapodological works by Frederik Meinert.  
   
 **Staats- und Universitätsbibliothek Hamburg Carl von Ossietzky (SUB-UH)**  
 https://www.sub.uni-hamburg.de/en/service/english.html  
