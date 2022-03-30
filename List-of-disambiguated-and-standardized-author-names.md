@@ -1,8 +1,9 @@
 A few myriapodologists and onychophorologists share the same surname. In those cases, it is necessary to disambiguate the authorship of taxa by adding the initials of the given names. Initials must be followed by a period. If more than one initial is used, there must be no space between the periods and the initials. Between the ultimate given name initial's period and the surname there must be a space. There is an alphabetic list of surnames below, with the full author names followed by an = symbol and the standardized disambiguated author names (initials and surname).  
 Another case is when an author has more than one name or name transliteration. The problems involved are many, and data must be compiled before informed standardizations can be proposed. Those names will also be compiled in this list.  
 Some work for a future task group could already be facilitated if the CIM members indicate how to standardize their names and name usages, including: real name (in Latin alphabet or not), transliterated name (in Latin characters, for names not originally written using the Latin alphabet), forenames, surnames, publication name, publication citation name, taxonomic authority name, label name (name on collecting and identification labels), unique identifiers (e.g., Wikidata ID, VIAF, ORCID, etc.).  
-
-_Last updated: 15.iii.2022_  
+The highest recording priority goes to authors who described taxa. Authors of other myriapodological works can also be listed, provided that their names are disambiguated.  
+  
+_Last updated: 30.iii.2022_  
   
 **Armas**  
 Full name: Luis Florencio de Armas Chaviano  
@@ -13,7 +14,8 @@ Taxonomic author name (Arachnida): Armas
 **Brade-Birks**  
 Stanley Graham Brade-Birks (1887 – 28.01.1982) = S.G. Brade-Birks  
 Hilda K. Brade-Birks. = H.K. Brade-Birks  
-
+Authors' surnames changed due to wedding, from the original Hilka Brade and Graham Birks to the compound Brade-Birks.  
+  
 **Brölemann**  
 Early name spelling: Henry Wilfred Brölemann  
 Subsequent name spelling: Henry Wilfred Brolemann  
@@ -29,11 +31,15 @@ Remark: Author names Chagas-Jr. and Chagas-Júnior appear in scientific articles
 Chang, Hsueh-Wen = H.W. Chang  
 Chang, Xiaodong = X. Chang  
   
+Others: Chang, Kenneth; Chang, Nai-Guang; Chang, Wei Luen.  
+  
 **Costa**  
 Full name: Cristiano Sampaio Costa  
 Surname, First name: Sampaio Costa, Cristiano  
 Remarks: Sampaio is from the mother, Costa is from the father. Both used hyphenated by the author in his first paper (Sampaio-Costa, 2009). For the following papers, the author chose using only Costa.  
 See also: https://en.wikipedia.org/wiki/Portuguese_name  
+  
+Others: Costa, A.; Costa, Denise Pinheiro da; Costa, O. G.; Costa, Rute A.; Costa(-)Neto, Eraldo Medeiros.  
   
 **Geoffroy**  
 Étienne Louis Geoffroy (12.10.1725 – 12.08.1810) = É.L. Geoffroy  
@@ -46,6 +52,8 @@ Authorship of works published by the Commission is regulated by the Code. In Myr
 Carl Ludwig Koch (21.09.1778 – 23.08.1857) = C.L. Koch  
 Ludwig Carl Christian Koch (08.11.1825 – 01.11.1908) = L. Koch  
 Lucien Everard Koch (1932 – ?) = L.E. Koch  
+
+Others: Koch, Markus; Koch, Anton.  
   
 **Liu**  
 Haipeng Liu = H. Liu  
@@ -93,3 +101,7 @@ Remark: Communicated by the author on 6.iii.2022.
 Early name spelling: Carl Wilhelm Verhoeff  
 Subsequent name spelling: Karl Wilhelm Verhoeff  
 Myriatrix literature recording name: Verhoeff, Karl Wilhelm  
+  
+**Voigtländer**  
+Real Name: Karin Voigtländer  
+Maiden Name: Karin Steinmetzger  
