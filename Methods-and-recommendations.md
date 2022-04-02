@@ -33,7 +33,7 @@ Bonato L, Edgecombe G, Lewis J, Minelli A, Pereira L, Shelley R, Zapparoli M (20
 
 Morphological descriptive nomenclature for Onychophora can follow Read (1988), Storch & Ruhberg (1993), and Oliveira _et al._ (2010).  
 Read, V. M. S. J. (1988). The application of scanning electron microscopy to the systematics of the neotropical Peripatidae (Onychophora). _Zoological Journal of the Linnean Society_, 93, 187–223.  
-Storch, V., and H. Ruhberg. 1993. Onychophora. In F.W. Harrison and M.E. Rice (editors), _Microscopic anatomy of invertebrate_s, vol. 12, Onychophora, Chilopoda, and lesser Protostomata: 11–56. New York: Wiley.  
+Storch, V., and H. Ruhberg. 1993. Onychophora. In F.W. Harrison and M.E. Rice (editors), _Microscopic anatomy of invertebrates_, vol. 12, Onychophora, Chilopoda, and lesser Protostomata: 11–56. New York: Wiley.  
 Oliveira, I. S., Wieloch, A. H., & Mayer, G. (2010). Revised taxonomy and redescription of two species of the Peripatidae (Onychophora) from Brazil: A step towards consistent terminology of morphological characters. _Zootaxa_, 2493, 16–34.  
   
 **Color description**  
