@@ -1,6 +1,6 @@
 Currently a dump list on methods and recommendations related to research on Myriapoda and Onychophora.  
 
-_Last updated: 8.iii.2022_  
+_Last updated: 2.iv.2022_  
   
   
   
@@ -15,7 +15,7 @@ Abdul Moeed & M. J. Meads (1987): Seasonality of arthropods caught in a Malaise 
 
 Pitfall traps  
 Efficient for sampling myriapods.  
-Stašiov, S., Čiliak, M., Wiezik, M., Svitok, M., Wieziková, A., & Diviaková, A. (2021). Pitfall trap design affects the capture efficiency of harvestmen (Opiliones) and millipedes (Diplopoda). _Ecology and Evolution_, 00, 1– 12. https://doi.org/10.1002/ece3.7820 [Early version of record]  
+Stašiov, S., Čiliak, M., Wiezik, M., Svitok, M., Wieziková, A., & Diviaková, A. (2021). Pitfall trap design affects the capture efficiency of harvestmen (Opiliones) and millipedes (Diplopoda). _Ecology and Evolution_, 11 (14): 9864– 9875. https://doi.org/10.1002/ece3.7820   
     
 Arboreal arthropod collector  
 A new active sampling technique combining the use of beating trays with a telescopic pole was proposed by Viana‐Junior _et al._ (2021). However, out of 8 888 arthropod specimens only one scutigeromorph was collected.  
