@@ -3,7 +3,7 @@ Another case is when an author has more than one name or name transliteration. T
 Some work for a future task group could already be facilitated if the CIM members indicate how to standardize their names and name usages, including: real name (in Latin alphabet or not), transliterated name (in Latin characters, for names not originally written using the Latin alphabet), forenames, surnames, publication name, publication citation name, taxonomic authority name, label name (name on collecting and identification labels), unique identifiers (e.g., Wikidata ID, VIAF, ORCID, etc.).  
 The highest recording priority goes to authors who described taxa. Authors of other myriapodological works can also be listed, provided that their names are disambiguated.  
   
-_Last updated: 30.iii.2022_  
+_Last updated: 2.iv.2022_  
   
 **Armas**  
 Full name: Luis Florencio de Armas Chaviano  
@@ -77,6 +77,7 @@ Four spellings were in use in ChiloBase 2.0 as of 12.v.2021: "Muralevitch", "Mur
   
 **Nguyen**  
 Anh Duc Nguyen = A.D. Nguyen  
+The author's name normally appears as "Anh D. Nguyen" in western style. Nguyen is the family name (surname). Checked with the author on 2.iv.2022.  
 Son Giang Nguyen = S.G. Nguyen  
 
 **Qiao**  
