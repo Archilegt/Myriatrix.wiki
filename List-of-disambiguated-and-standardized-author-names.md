@@ -60,16 +60,16 @@ Haipeng Liu = H. Liu
 Weixin Liu = W. Liu  
   
 **Martínez-Muñoz**  
-Real Name: Carlos Alberto Martínez Muñoz
-Forenames: Carlos Alberto
-Surnames: Martínez Muñoz
-Publication Name: Carlos A. Martínez-Muñoz
-Publication Citation Name: Martínez-Muñoz
-Taxonomic Authority Name: Martínez-Muñoz
-Label Name: C. Mtnez
-Wikidata ID: https://www.wikidata.org/wiki/Q104006568
-Remarks: Martínez is from the father, Muñoz is from the mother. Both consistently used hyphenated by the author across papers.
-
+Real Name: Carlos Alberto Martínez Muñoz  
+Forenames: Carlos Alberto  
+Surnames: Martínez Muñoz  
+Publication Name: Carlos A. Martínez-Muñoz  
+Publication Citation Name: Martínez-Muñoz  
+Taxonomic Authority Name: Martínez-Muñoz  
+Label Name: C. Mtnez  
+Wikidata ID: https://www.wikidata.org/wiki/Q104006568  
+Remarks: Martínez is from the father, Muñoz is from the mother. Both consistently used hyphenated by the author across published works.  
+  
 **Muralewič**  
 [Муралевич, Вячеслав Степанович](https://ru.wikipedia.org/wiki/Муралевич,_Вячеслав_Степанович)  
 [Muralewič, W. S., 1913](https://www.biodiversitylibrary.org/page/30126855)  
