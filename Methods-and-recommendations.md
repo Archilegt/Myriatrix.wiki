@@ -72,3 +72,8 @@ Ribeiro CVR, Oliveira LP, Batista R, De Sousa M (2021): UCEasy: A software packa
 **Species delimitation**  
 Haszprunar, G. (2011): Species delimitations – not ‘only descriptive’. _Org Divers Evol_, 11, 249. https://doi.org/10.1007/s13127-011-0047-1  
 Lim G. S., Balke M., Meier R. (2012): Determining Species Boundaries in a World Full of Rarity: Singletons, Species Delimitation Methods. _Systematic Biology_, 61 (1): 165–169. https://doi.org/10.1093/sysbio/syr030  
+  
+**Citing software and datasets**  
+Smith AM, Katz DS, Niemeyer KE, FORCE11 Software Citation Working Group (2016): Software Citation Principles. PeerJ Computer Science, 2:e86. https://doi.org/10.7717/peerj-cs.86  
+Katz DS, Chue Hong NP, Clark T et al. (2021): Recognizing the value of software: a software citation guide [version 2; peer review: 2 approved]. F1000Research, 9:1257. https://doi.org/10.12688/f1000research.26932.2  
+Citation File Format (CFF):  Citation File Format is a human- and machine-readable file format in YAML 1.2 which provides citation metadata for software. It is maintained openly on GitHub (https://github.com/citation-file-format/citation-file-format), and it is supported by GitHub, Zenodo and Zotero.  
