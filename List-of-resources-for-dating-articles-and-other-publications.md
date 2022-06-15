@@ -33,7 +33,7 @@ ICZN (1999): International Code of Zoological Nomenclature. 4th Edition. The Int
 ICZN (2012): Amendment of Articles 8, 9, 10, 21 and 78 of the International Code of Zoological Nomenclature to expand and refine methods of publication. _ZooKeys_, 219: 1-10. https://doi.org/10.3897/zookeys.219.3944 [Also published in Zootaxa, https://www.mapress.com/zootaxa/2012/f/zt03450p007.pdf]  
 Krell, F.-T. (2013): Open-access journals are now open for discoveries of new plants and animals. _European Science Editing_, 39 (1): 11-12. http://europeanscienceediting.org.uk/articles/open-access-journals-are-now-open-for-discoveries-of-new-plants-and-animals/  
   
-_Last updated: 25.iii.2022_
+_Last updated: 16.vi.2022_
   
   
 **List of resources:**  
@@ -102,6 +102,8 @@ Ross, A. J. (2021): Supplement to the Burmese (Myanmar) amber checklist and bibl
   
 **Journal of Proceedings of the Entomological Society of London**: Exact publication dates from 7th November 1834 to 30th January 1896 were recorded by Wheeler (1912). The "Proceedings" were published together with the "Transactions", except for the "Proceedings" from 1840 to 1846 inclusive, which were published in separate sheets. Since the beginning of the year 1896 each part has borne the month and day of publication, and with very few exceptions these may be taken as correct. The three cases of more important discrepancy (Vol. for 1900, Part 3; Vol. for 1903, Part 2; Vol. for 1907, Part 5) were also clarified by Wheeler (1912: 764, Appendix C). See: Wheeler, G. (1912): On the dates of the publications of the Entomological Society of London. _Transactions of the Royal Entomological Society of London_, 59 (4): 750-767. https://doi.org/10.1111/j.1365-2311.1912.tb02207.x  
   
+**Journal of the Academy of Natural Sciences of Philadelphia**: See Nolan, E. J. & W. J. Fox (1913): Dates of publication. Pp. vii– xiv. In: Nolan, E. J. (Ed.). _An index to the scientific contents of the Journal and Proceedings of the Academy of Natural Sciences of Philadelphia. Published in commemoration of the centenary of the Academy, March 21, 1912. The Academy of Natural Sciences, Philadelphia_. xiv + 1419 pp. https://www.biodiversitylibrary.org/bibliography/37897  
+  
 **Journal of the Linnean Society of London (Zoology)**: Exact publication dates of the numbers (including pagination) composing a volume are recorded on a dedicated page of said volume. See dating page for volume 24 at [BHL](https://www.biodiversitylibrary.org/page/31652422).  
   
 **Le Règne Animal**: Much has been written on the publication dates of the first and subsequent editions of "Le Règne Animal distribué d'après son organisation, pour servir de base a l'histoire naturelle des animaux et d'introduction a l'anatomie comparée" published by Georges Cuvier.  
@@ -117,6 +119,8 @@ Cowan, C. F. (1969): Notes on Griffith's Animal Kingdom of Cuvier (1824-1835). _
 **Lunds universitets årsskrift, n. f., avd. 2**: The articles in the Lunds universitets årsskrift, n. f., bear two parallel numbering systems, one for the volumes of the årsskrift and one for the volumes of the “Kungl. Fysiografiska sällskapets handlingar, ny följd”. Exact printing dates of the numbers (articles) are recorded on the last page. Those printing dates are used as a proxy (earliest date) for publication dates.  
   
 **Occasional Papers of the Museum of Zoology, University of Michigan**: The Occasional Papers were issued separately to libraries and specialists, and, when a sufficient number of pages were printed to make a volume, a title page, table of contents, and index were supplied to libraries and individuals on the mailing list for the entire series. The articles are "numbers", and each bear an exact date on the first page. See example for number 97 at [BHL](https://www.biodiversitylibrary.org/page/13902269).  
+  
+**Proceedings of the Academy of Natural Sciences of Philadelphia**: See Nolan, E. J. & W. J. Fox (1913): Dates of publication. Pp. vii– xiv. In: Nolan, E. J. (Ed.). _An index to the scientific contents of the Journal and Proceedings of the Academy of Natural Sciences of Philadelphia. Published in commemoration of the centenary of the Academy, March 21, 1912. The Academy of Natural Sciences, Philadelphia_. xiv + 1419 pp. https://www.biodiversitylibrary.org/bibliography/37897  
   
 **Proceedings of the Biological Society of Washington**: Exact publication dates are printed on the first page of each article. See example for volume 71, article 38 at [BHL](https://www.biodiversitylibrary.org/page/34647906).  
   
