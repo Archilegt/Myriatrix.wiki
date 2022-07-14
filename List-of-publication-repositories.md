@@ -4,7 +4,7 @@ _Last updated: 14.vii.2022_
   
 **ALO - Austrian Literature Online**  
 http://www.literature.at/default.alo  
-ALO is a digital library with more than 15.000 documents from the 11th Century up to the present. Books, journals, newspapers, manuscripts, theses and scientific essays are available in digitized form or as PDF. It originates from an initiative of the University Innsbruck Library, the University Library Graz and the Institut "Integrated studies" of the University of Linz.  The Proceedings of the 8th International Congress of Myriapodology (1992) can be found there (http://www.literature.at/alo?objid=10407).  
+ALO is a digital library with more than 15.000 documents from the 11th Century up to the present. Books, journals, newspapers, manuscripts, theses and scientific essays are available in digitized form or as PDF. ALO originates from an initiative of the University Innsbruck Library, the University Library Graz and the Integrated Studies Institute of the University of Linz. The Proceedings of the 8th International Congress of Myriapodology (1992) can be found there (http://www.literature.at/alo?objid=10407).  
   
 **BHL - Biodiversity Heritage Library**  
 https://www.biodiversitylibrary.org/  
