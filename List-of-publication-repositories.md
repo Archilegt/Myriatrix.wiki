@@ -1,6 +1,6 @@
 This alphabetical list of online repositories is intended as an aid in the search for free online versions of publications on Onychophora and Myriapoda.  
   
-_Last updated: 14.vii.2022_  
+_Last updated: 25.vii.2022_  
   
 **ALO - Austrian Literature Online**  
 http://www.literature.at/default.alo  
@@ -70,6 +70,10 @@ The publication repository of the Max Planck Society. It contains bibliographic 
 https://www.digitale-sammlungen.de/en  
 Works on myriapods are available at this repository, with seemingly permanent URLs. Pages within a work do not seem to have permanent URLs, but can be resolved with their web address. Example:  
 Koch, Karl Ludwig: Deutschlands Crustaceen, Myriapoden und Arachniden. 22 can be found at [https://mdz-nbn-resolving.de/urn:nbn:de:bvb:12-bsb10307841-6](https://mdz-nbn-resolving.de/urn:nbn:de:bvb:12-bsb10307841-6). The pages for species 6 _Julus bilineatus_ can be found at https://www.digitale-sammlungen.de/en/view/bsb10307841?page=24,25.  
+  
+**MUSCAT: imprimés et documents électroniques**  
+https://bibliotheques.mnhn.fr/medias/form.aspx?instance=EXPLOITATION&SC=CATALOGUE  
+A number of electronic books are present in the Muscat catalog from the "Direction des bibliothèques  et de la documentation" of the National Museum of Natural History, Paris. For example: "Saussure & Humbert (1872): Études sur les myriapodes" can be found at https://bibliotheques.mnhn.fr/medias/doc/EXPLOITATION/IFD/MNHN_105467_12/etudes-sur-les-myriapodes  
   
 **Norwegian Journal of Entomology**  
 http://www.entomologi.no/journals/nje/nje.htm  
