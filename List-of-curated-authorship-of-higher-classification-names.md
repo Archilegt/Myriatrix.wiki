@@ -1,6 +1,6 @@
 The scope of the list is from phylum-rank names down to family-rank names (including subfamilies and tribes). The aim is to stabilize authorship (e.g., Author, year) of names in the higher classification of Onychophora and Myriapoda. Taxonomic ranks are included for providing context and guidance, but this list is not meant to support any hypothesis of classification.  
 
-_Last updated: 16.vi.2022_  
+_Last updated: 1.viii.2022_  
 
 Phylum Onychophora Grube, 1850  
   
@@ -29,8 +29,15 @@ Subphylum Myriapoda Latreille, 1796
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Subfamily Scolopocryptopinae Pocock, 1896  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Subfamily Newportiinae Pocock, 1896  
 &nbsp;&nbsp;Order Geophilomorpha Pocock, 1896  
+[Adesmata]  
+&nbsp;&nbsp;&nbsp;Superfamily Geophiloidea Leach, 1816  
 &nbsp;&nbsp;&nbsp;&nbsp;Family Geophilidae Leach, 1816  
-
+&nbsp;&nbsp;&nbsp;&nbsp;Family Zelanophilidae Bonato, Drago & Murienne, 2014  
+&nbsp;&nbsp;&nbsp;Superfamily Himantarioidea Bollman, 1893  
+&nbsp;&nbsp;&nbsp;&nbsp;Family Himantariidae Bollman, 1893  
+[Placodesmata]  
+&nbsp;&nbsp;&nbsp;&nbsp;Family Mecistocephalidae Bollman, 1893  
+  
 &nbsp;Class Diplopoda  
 &nbsp;&nbsp;Family Polyxenidae  
 &nbsp;&nbsp;&nbsp;Subfamily Macroxeninae Condé in Condé et Nguyen Duy-Jacquemin, 2008  
