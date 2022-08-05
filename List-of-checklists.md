@@ -1,0 +1,15 @@
+This is a running list on checklists of Myriapoda and Onychophora at country or regional levels. It is meant to be organized by region, country, and year, with the most recent checklist immediately below the name of the region or country.
+_Last updated: 5.viii.2022_  
+  
+## **North America**  
+### **Canada**  
+31.12.2021. David W. Langor & Stephen D. Langor. The biota of Canada: checklist of the centipedes of Canada (Myriapoda: Chilopoda). _The Canadian Entomologist_, 154 (1), E8. https://doi.org/10.4039/tce.2021.58  
+2019. Langor DW, deWaard JR, Snyder BA. Myriapoda of Canada. In: Langor DW, Sheffield CS (Eds) The Biota of Canada – A Biodiversity Assessment. Part 1: The Terrestrial Arthropods. ZooKeys 819: 169-186. https://doi.org/10.3897/zookeys.819.29447  
+    
+## **Caribbean**  
+### **Cuba**  
+2014. Martínez-Muñoz, C. A. El despertar de los gigantes: Revisión taxonómica preliminar de los ciempiés escolopendromorfos (Chilopoda: Scolopendromorpha) de la República de Cuba. Boletín de la Sociedad Entomológica Aragonesa, 55: 185-192.
+1977. Matic, Z., Ş. Negrea & C. Fundora Martínez. Recherches sur les Chilopodes hypogés de Cuba. II. pp. 277-301. In: _Résultats des expéditions biospéologiques cubano-roumaines à Cuba_, II. Ed. Academiei. Bucureşti. 420 pp.  
+  
+### **Dominican Republic**  
+2018. Martínez-Muñoz, C. A., & Perez-Gelabert, D. E. Lista anotada de los ciempiés (Chilopoda) de la Hispaniola. _Novitates Caribaea_, 12: 74–101. https://doi.org/10.33800/nc.v0i12.86  
