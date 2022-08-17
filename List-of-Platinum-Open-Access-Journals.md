@@ -7,4 +7,4 @@ The landscape of platinum OA journals is so fragmented, that all the small bits 
 1) There are Herpetology journals in the list, because they do publish ecological interaction notes dealing with myriapods, e.g., predation on/by centipedes by/on snakes.  
 2) There is a Pharmacology journal in the list because we have colleagues who work on millipede defensive secretions or centipede venom, and their potential applications.  
   
-_Last updated: 8.ii.2021_
+_Last updated: 8.ii.2022_
