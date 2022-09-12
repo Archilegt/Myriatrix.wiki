@@ -25,6 +25,7 @@ Subphylum Myriapoda Latreille, 1796
 &nbsp;&nbsp;&nbsp;&nbsp;Family Scolopendridae Leach, 1814  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Subfamily Scolopendrinae Leach, 1814  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Tribe Scolopendrini Leach, 1814  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Subfamily Otostigminae Kraepelin, 1903  
 &nbsp;&nbsp;&nbsp;&nbsp;Family Scolopocryptopidae Pocock, 1896  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Subfamily Scolopocryptopinae Pocock, 1896  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Subfamily Newportiinae Pocock, 1896  
