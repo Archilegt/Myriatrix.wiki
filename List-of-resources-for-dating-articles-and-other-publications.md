@@ -92,6 +92,8 @@ Ross, A. J. (2021): Supplement to the Burmese (Myanmar) amber checklist and bibl
   
 **Entomological News**: Exact dates at which the numbers were mailed at the post office for distribution are recorded at the beginning of each volume. See example at [BHL](https://www.biodiversitylibrary.org/page/2739467).  
   
+**Exploration of the Red River of Louisiana**: This book has two editions, one in 1853 and one in 1854. The publication date of the first edition is set to 08/11/1853, its "presentation date" to the U.S. Senate. See book [page ii](https://www.biodiversitylibrary.org/page/42271829). Marcy, R. B. & G. B. McClellan (1853): Exploration of the Red River of Louisiana, in the year 1852: with reports on the natural history of the country. United States. 32d Congress, 2d Session. Senate. Executive, No. 54. Washington, Robert Armstrong, public printer. xvi + 320 pp + 2 maps in a separate cover. https://doi.org/10.5962/bhl.title.66388  
+  
 **Godeffroy Museum Sales Catalogs**: Historical and bibliographical information on the Godeffroy Catalogs can be found in: Bieler, R & R. E. Petit (2012): Molluscan taxa in the publications of the Museum Godeffroy of Hamburg, with a discussion of the Godeffroy Sales Catalogs (1864–1884), the Journal des Museum Godeffroy (1873–1910), and a history of the museum. _Zootaxa_, 3511. Magnolia Press, New Zealand, 80 pp. ISBN 978-1-77557-022-6 (paperback). https://doi.org/10.11646/zootaxa.3511.1.1  
   
 **Invertebrate Zoology**: Exact publication dates of Invertebrate Zoology issues can be found at https://kmkjournals.com/journals/Inv_Zool/IZ_Exact_Publ_Dates
