@@ -28,6 +28,7 @@ Subphylum Myriapoda Latreille, 1796
 &nbsp;&nbsp;&nbsp;&nbsp;Family Scolopocryptopidae Pocock, 1896  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Subfamily Scolopocryptopinae Pocock, 1896  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Subfamily Newportiinae Pocock, 1896  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Subfamily Kethopinae Shelley, 2002  
 &nbsp;&nbsp;Order Geophilomorpha Pocock, 1896  
 &nbsp;&nbsp;[Adesmata]  
 &nbsp;&nbsp;&nbsp;Superfamily Geophiloidea Leach, 1816  
