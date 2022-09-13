@@ -1,6 +1,6 @@
 Currently a dump list on methods and recommendations related to research on Myriapoda and Onychophora.  
 
-_Last updated: 7.vi.2022_  
+_Last updated: 13.ix.2022_  
   
   
   
@@ -35,7 +35,10 @@ Morphological descriptive nomenclature for Onychophora can follow Read (1988), S
 Read, V. M. S. J. (1988). The application of scanning electron microscopy to the systematics of the neotropical Peripatidae (Onychophora). _Zoological Journal of the Linnean Society_, 93, 187–223.  
 Storch, V., and H. Ruhberg. 1993. Onychophora. In F.W. Harrison and M.E. Rice (editors), _Microscopic anatomy of invertebrates_, vol. 12, Onychophora, Chilopoda, and lesser Protostomata: 11–56. New York: Wiley.  
 Oliveira, I. S., Wieloch, A. H., & Mayer, G. (2010). Revised taxonomy and redescription of two species of the Peripatidae (Onychophora) from Brazil: A step towards consistent terminology of morphological characters. _Zootaxa_, 2493, 16–34.  
-  
+
+Codes for the Representation of Names of Languages  
+https://www.loc.gov/standards/iso639-2/php/code_list.php  
+
 **Color description**  
 Coloration description from photographs of living specimens can follow the standard names of the 267 Color Centroids of the NBS/ISCC Color System. See Centore (2016) and Kelly (1958), implemented by Costa & Giribet (2021).
 Centore, P. (2016). sRGB centroids for the ISCC-NBS colour system. https://www.munsellcolourscienceforpa inters.com/ColourSciencePapers/sRGBCentroidsForTheISCCNBSColourSystem.pdf  
@@ -77,3 +80,7 @@ Lim G. S., Balke M., Meier R. (2012): Determining Species Boundaries in a World 
 Smith AM, Katz DS, Niemeyer KE, FORCE11 Software Citation Working Group (2016): Software Citation Principles. PeerJ Computer Science, 2:e86. https://doi.org/10.7717/peerj-cs.86  
 Katz DS, Chue Hong NP, Clark T et al. (2021): Recognizing the value of software: a software citation guide [version 2; peer review: 2 approved]. F1000Research, 9:1257. https://doi.org/10.12688/f1000research.26932.2  
 Citation File Format (CFF):  Citation File Format is a human- and machine-readable file format in YAML 1.2 which provides citation metadata for software. It is maintained openly on GitHub (https://github.com/citation-file-format/citation-file-format), and it is supported by GitHub, Zenodo and Zotero.  
+
+Semantic Versioning 2.0.0
+https://semver.org/#semantic-versioning-200  
+  
