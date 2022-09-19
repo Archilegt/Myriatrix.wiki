@@ -47,7 +47,7 @@ ISO 3166-1 alpha-2 codes are two-letter country codes defined in ISO 3166-1, par
 Coloration description from photographs of living specimens can follow the standard names of the 267 Color Centroids of the NBS/ISCC Color System. See Centore (2016) and Kelly (1958), implemented by Costa & Giribet (2021).
 Centore, P. (2016). sRGB centroids for the ISCC-NBS colour system. https://www.munsellcolourscienceforpa inters.com/ColourSciencePapers/sRGBCentroidsForTheISCCNBSColourSystem.pdf  
 Kelly, K. L. (1958). Central notations for the revised ISCC-NBS color-name blocks. Journal of Research of the National Bureau of Standards, 61, 427–431.  
-Costa, C. S., & Giribet, G. (2021). Panamanian velvet worms in the genus Epiperipatus, with notes on their taxonomy and distribution and the description of a new species (Onychophora, Peripatidae). _Invertebrate Biology_, 140( 3), e12336. https://doi.org/10.1111/ivb.12336  
+Costa, C. S., & Giribet, G. (2021). Panamanian velvet worms in the genus Epiperipatus, with notes on their taxonomy and distribution and the description of a new species (Onychophora, Peripatidae). _Invertebrate Biology_, 140 (3), e12336. https://doi.org/10.1111/ivb.12336  
   
 **Standardized measurement of functional traits**  
 Moretti, M., Dias, A.T.C., de Bello, F., Altermatt, F., Chown, S.L., Azcárate, F.M., Bell, J.R., Fournier, B., Hedde, M., Hortal, J., Ibanez, S., Öckinger, E., Sousa, J.P., Ellers, J. and Berg, M.P. (2016): Handbook of protocols for standardized measurement of terrestrial invertebrate functional traits. _Functional Ecology_, 31 (3): 558-567. https://doi.org/10.1111/1365-2435.12776  
