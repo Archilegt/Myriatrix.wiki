@@ -1,6 +1,6 @@
 Currently a dump list on methods and recommendations related to research on Myriapoda and Onychophora.  
 
-_Last updated: 13.ix.2022_  
+_Last updated: 19.ix.2022_  
   
   
   
@@ -39,6 +39,10 @@ Oliveira, I. S., Wieloch, A. H., & Mayer, G. (2010). Revised taxonomy and redesc
 Codes for the Representation of Names of Languages  
 https://www.loc.gov/standards/iso639-2/php/code_list.php  
 
+Country Codes  
+https://en.wikipedia.org/wiki/ISO_3166-1_alpha-2
+ISO 3166-1 alpha-2 codes are two-letter country codes defined in ISO 3166-1, part of the ISO 3166 standard published by the International Organization for Standardization (ISO), to represent countries, dependent territories, and special areas of geographical interest.  
+  
 **Color description**  
 Coloration description from photographs of living specimens can follow the standard names of the 267 Color Centroids of the NBS/ISCC Color System. See Centore (2016) and Kelly (1958), implemented by Costa & Giribet (2021).
 Centore, P. (2016). sRGB centroids for the ISCC-NBS colour system. https://www.munsellcolourscienceforpa inters.com/ColourSciencePapers/sRGBCentroidsForTheISCCNBSColourSystem.pdf  
@@ -57,6 +61,15 @@ Monckton, S.K., Johal, S. and Packer, L. (2020): Inadequate treatment of taxonom
   
 **Building taxonomic keys**  
 Walter, D. E. and Shaun Winterton (2006): Keys and the Crisis in Taxonomy: Extinction or Reinvention? _Annual Review of Entomology_, 52 (1): 193-208. https://doi.org/10.1146/annurev.ento.51.110104.151054  
+  
+**Geographical Thesauri**  
+Getty Thesaurus of Geographic Names  
+https://www.getty.edu/research/tools/vocabularies/tgn/index.html  
+TGN is a thesaurus. TGN is not comprehensive. TGN is not comprehensive. TGN is intended to aid cataloging, research, and discovery of information about visual works and related topics. The focus of TGN is on historical places, although enough information about the modern world is included to give context to historical places and to allow documenation and discovery of visual works. While most records in TGN include coordinates, these coordinates are approximate and are intended for reference ("finding purposes") only. The Getty Vocabularies are constructed to allow their use as Linked Open Data (LOD).  
+  
+**GeoNames**  
+https://www.geonames.org/  
+The GeoNames geographical database covers all countries and contains over eleven million placenames that are available for download free of charge.  
   
 **Illustrations design and editing**  
 SankeyMATIC - A Sankey diagram builder for everyone (http://sankeymatic.com/)  
