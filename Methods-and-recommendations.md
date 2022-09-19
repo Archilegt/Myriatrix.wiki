@@ -40,7 +40,7 @@ Codes for the Representation of Names of Languages
 https://www.loc.gov/standards/iso639-2/php/code_list.php  
 
 Country Codes  
-https://en.wikipedia.org/wiki/ISO_3166-1_alpha-2
+https://en.wikipedia.org/wiki/ISO_3166-1_alpha-2  
 ISO 3166-1 alpha-2 codes are two-letter country codes defined in ISO 3166-1, part of the ISO 3166 standard published by the International Organization for Standardization (ISO), to represent countries, dependent territories, and special areas of geographical interest.  
   
 **Color description**  
