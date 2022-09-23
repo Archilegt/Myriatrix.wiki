@@ -33,7 +33,7 @@ ICZN (1999): International Code of Zoological Nomenclature. 4th Edition. The Int
 ICZN (2012): Amendment of Articles 8, 9, 10, 21 and 78 of the International Code of Zoological Nomenclature to expand and refine methods of publication. _ZooKeys_, 219: 1-10. https://doi.org/10.3897/zookeys.219.3944 Also published in [Zootaxa](https://www.mapress.com/zootaxa/2012/f/zt03450p007.pdf).  
 Krell, F.-T. (2013): Open-access journals are now open for discoveries of new plants and animals. _European Science Editing_, 39 (1): 11-12. http://europeanscienceediting.org.uk/articles/open-access-journals-are-now-open-for-discoveries-of-new-plants-and-animals/  
   
-_Last updated: 12.ix.2022_
+_Last updated: 23.ix.2022_
   
   
 **List of resources:**  
@@ -85,6 +85,12 @@ Shelley, R. M. & T. Backeljau (1995): Plutoniinae Bollman, 1893 (Arthropoda, Chi
 **Cretaceous Research**: Uncertainty over when papers in Cretaceous Research were published were discussed by Ross (2021: 58): 
 "The Editor-in-Chief has explained that from volume 103 an article numbering system was introduced so that papers in volumes are no longer consecutively paginated (Eduardo Koutsoukos, pers. comm. 2020). The ‘available online’ date was when the in-press version of a paper was uploaded. The final version is published on-line when it is assigned a volume number and the volume is referred to as ‘In progress’. Once a volume is complete then it is printed and thus published in the traditional sense. Volumes 103–107 were completed and published in 2019 even though I referred to these papers as ‘on-line’ in Ross (2020) and volumes 105–107 have ‘2020’ at the top of the papers. Volumes 108–118 were completed in 2020, however volumes 117 and 118 have the year ‘2021’ at the top of the papers. Although some papers in Volume 119 were published on-line in 2020 the volume was not completed until January 2021..."  
 Ross, A. J. (2021): Supplement to the Burmese (Myanmar) amber checklist and bibliography, 2020. _Palaeoentomology_, 4 (1): 57–76. https://doi.org/10.11646/palaeoentomology.4.1.11  
+
+**Deutschlands Insecten ... (1829–1844)**  
+Nagel, P. & Grieder, L. (2019): Herrich-Schäffer’s Deutschlands Insecten ... (1829–1844), the associate publication of Koch’s Deutschlands Crustaceen ... (1835–1844), and Heft 110 (1823) of Panzer’s Faunae Insectorum Germanicae ...: bibliographic notes and dating. _Sherbornia_, 5 (1): 1–156. http://hbs.bishopmuseum.org/dating/sherbornia/issue5.html  
+  
+**Deutschlands Crustaceen ... (1835–1844)**  
+Nagel, P. & Grieder, L. (2019): Herrich-Schäffer’s Deutschlands Insecten ... (1829–1844), the associate publication of Koch’s Deutschlands Crustaceen ... (1835–1844), and Heft 110 (1823) of Panzer’s Faunae Insectorum Germanicae ...: bibliographic notes and dating. _Sherbornia_, 5 (1): 1–156. http://hbs.bishopmuseum.org/dating/sherbornia/issue5.html  
   
 **Die Heimat**: Volume 33, issue 4, containing a work by Otto Schubart, appeared on April 1923 according to the front page of issue 4: https://digitalisate.sub.uni-hamburg.de/de/nc/detail.html?tx_dlf[id]=9818&tx_dlf[page]=73  
   
@@ -93,6 +99,9 @@ Ross, A. J. (2021): Supplement to the Burmese (Myanmar) amber checklist and bibl
 **Entomological News**: Exact dates at which the numbers were mailed at the post office for distribution are recorded at the beginning of each volume. See example at [BHL](https://www.biodiversitylibrary.org/page/2739467).  
   
 **Exploration of the Red River of Louisiana**: This book has two editions, one in 1853 and one in 1854. The publication date of the first edition is set to 08/11/1853, its "presentation date" to the U.S. Senate. See book [page ii](https://www.biodiversitylibrary.org/page/42271829). Marcy, R. B. & G. B. McClellan (1853): Exploration of the Red River of Louisiana, in the year 1852: with reports on the natural history of the country. United States. 32d Congress, 2d Session. Senate. Executive, No. 54. Washington, Robert Armstrong, public printer. xvi + 320 pp + 2 maps in a separate cover. https://doi.org/10.5962/bhl.title.66388  
+  
+**Faunae Insectorum Germanicae ... (1823)**  
+Nagel, P. & Grieder, L. (2019): Herrich-Schäffer’s Deutschlands Insecten ... (1829–1844), the associate publication of Koch’s Deutschlands Crustaceen ... (1835–1844), and Heft 110 (1823) of Panzer’s Faunae Insectorum Germanicae ...: bibliographic notes and dating. _Sherbornia_, 5 (1): 1–156. http://hbs.bishopmuseum.org/dating/sherbornia/issue5.html  
   
 **Godeffroy Museum Sales Catalogs**: Historical and bibliographical information on the Godeffroy Catalogs can be found in: Bieler, R & R. E. Petit (2012): Molluscan taxa in the publications of the Museum Godeffroy of Hamburg, with a discussion of the Godeffroy Sales Catalogs (1864–1884), the Journal des Museum Godeffroy (1873–1910), and a history of the museum. _Zootaxa_, 3511. Magnolia Press, New Zealand, 80 pp. ISBN 978-1-77557-022-6 (paperback). https://doi.org/10.11646/zootaxa.3511.1.1  
   
