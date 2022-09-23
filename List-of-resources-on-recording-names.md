@@ -1,5 +1,5 @@
 A dump list on the history of name recording, the people behind the scenes, and current developments.  
-_Last updated: 3.xii.2021_  
+_Last updated: 23.ix.2022_  
   
 **Towards a global list of accepted species (2021)**  
 A topical collection of 6 articles by several authors, published in Organisms Diversity & Evolution.  
@@ -11,3 +11,5 @@ https://globalnames.org/bibliography/
 **Anchoring Biodiversity Information - Sherborn (2016)**  
 ZooKeys 550 - Edited by Ellinor Michel  
 https://zookeys.pensoft.net/issue/762/
+
+Index Animalium and the Index to Organism Names.  
