@@ -12,4 +12,4 @@ https://globalnames.org/bibliography/
 ZooKeys 550 - Edited by Ellinor Michel  
 https://zookeys.pensoft.net/issue/762/
 
-Index Animalium and the Index to Organism Names.  
+Include the Index Animalium and the Index to Organism Names.  
