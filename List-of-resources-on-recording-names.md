@@ -12,4 +12,8 @@ https://globalnames.org/bibliography/
 ZooKeys 550 - Edited by Ellinor Michel  
 https://zookeys.pensoft.net/issue/762/
 
-Include the Index Animalium and the Index to Organism Names.  
+Sherborn's Index Animalium  
+  
+Index to Organism Names  
+http://www.organismnames.com  
+A resource which builds upon Sherborn's Index Animalium.  
