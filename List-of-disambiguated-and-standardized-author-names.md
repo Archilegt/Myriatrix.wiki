@@ -24,7 +24,7 @@ Myriatrix literature recording name: Brölemann, Henry Wilfred
 **Chagas Júnior**  
 Full name: Amazonas Chagas Júnior  
 Surname, First name: Chagas Júnior, Amazonas  
-Myriatrix literature recording name: Chagas-Jr, Amazonas.
+Myriatrix literature recording name: Chagas-Jr., Amazonas  
 Remark: Author names Chagas-Jr. and Chagas-Júnior appear in scientific articles. Full "Chagas-Júnior" is used in MyriaLit. Preferred, standardized author name "Chagas-Jr." communicated by the author on 25.vi.2018.  
   
 **Chang**  
