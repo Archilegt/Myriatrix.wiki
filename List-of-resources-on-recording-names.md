@@ -11,7 +11,12 @@ https://globalnames.org/bibliography/
 **Anchoring Biodiversity Information - Sherborn (2016)**  
 ZooKeys 550 - Edited by Ellinor Michel  
 https://zookeys.pensoft.net/issue/762/
-
+  
+**The Zoological Record (ZR)**  
+1864-1869: The Record of Zoological Literature  
+1870-present: The Zoological Record  
+https://en.wikipedia.org/wiki/The_Zoological_Record  
+  
 Sherborn's Index Animalium  
   
 Index to Organism Names  
