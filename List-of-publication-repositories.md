@@ -1,6 +1,6 @@
 This alphabetical list of online repositories is intended as an aid in the search for free online versions of publications on Onychophora and Myriapoda.  
   
-_Last updated: 25.vii.2022_  
+_Last updated: 4.xi.2022_  
   
 **ALO - Austrian Literature Online**  
 http://www.literature.at/default.alo  
@@ -55,6 +55,10 @@ Gallica is the digital library of the National Library of France and its partner
 https://www.hathitrust.org/  
 HathiTrust is a partnership of academic and research institutions, offering a collection of millions of titles digitized from libraries around the world.  
   
+**Heidelberg historic literature – digitized**  
+https://www.ub.uni-heidelberg.de/Englisch/helios/digi/digilit.html  
+A literature portal by the University Library of Heidelberg University. Search, read, and download historical literature. Example: The volumes of the _Jahresbericht der Gesellschaft für nützliche Forschungen zu Trier_ can be found at: https://digi.ub.uni-heidelberg.de/diglit/jahresbericht_trier  
+
 **Herpetology Notes**  
 Volumes 1-7 can be found at https://www.seh-herpetology.org/journals/herpetology-notes/back-issues and volume 7 (again) onward can be found at https://www.biotaxa.org/hn/issue/archive   
   
