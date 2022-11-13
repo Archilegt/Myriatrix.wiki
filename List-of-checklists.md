@@ -24,14 +24,22 @@ _Last updated: 13.xi.2022_
 * **2015**. Likhitrakarn N., Golovatch S. I., Panha S. A checklist of the millipedes (Diplopoda) of Cambodia. _Zootaxa_, 3973 (1): 175-184. https://doi.org/10.11646/zootaxa.3973.1.7  
   
 ### **India**  
-* **2016**. Golovatch, S. I. and T. Wesener. A species checklist of the millipedes (Myriapoda, Diplopoda) of India. _Zootaxa_, 4129 (1): 1-75. https://doi.org/10.11646/zootaxa.4129.1.1  
+* **2016**. Golovatch, S. I. and T. Wesener. A species checklist of the millipedes (Myriapoda, Diplopoda) of India. _Zootaxa_, 4129 (1): 1-75. https://doi.org/10.11646/zootaxa.4129.1.1 [Book]  
   
 ### **Laos**  
 * **2014**. Likhitrakarn N., Golovatch S. I., Panha S. A checklist of the millipedes (Diplopoda) of Laos. _Zootaxa_, 3754 (4): 473-482. https://doi.org/10.11646/zootaxa.3754.4.8  
   
 ### **Myanmar**  
 * **2017**. Likhitrakarn N., Jirapatrasilp P., Golovatch S. I., Panha S. A checklist of the millipedes (Diplopoda) of Myanmar, with an updated list of Leonardo Fea’s collecting localities. _Zootaxa_, 4350 (1): 1-46. https://doi.org/10.11646/zootaxa.4350.1.1  
-
+  
+### **Singapore**  
+* **2013**. Decker P. Annotated Checklist of the Millipedes (Diplopoda) and Centipedes (Chilopoda) of Singapore. Raffles Museum of Biodiversity Research,
+National University Singapore, Singapore. 29 pp. Uploaded 12 Jun.2013. http://rmbr.nus.edu.sg/raffles_museum_pub/myriapods_checklist_singapore.pdf. [Book]  
+  
+### **Sri Lanka**  
+* **2016**. Dissanayake DSB, Thewarage LD, Wickramasinghe S. An annotated checklist of centipedes (Myriapoda: Chilopoda) of Sri Lanka. _NeBIO_, 7 (3): 71-77. https://www.researchgate.net/publication/306184743  
+* **2016**. Zoysa HKS de, Nguyen AD, Wickramasinghe S. Annotated checklist of millipedes (Myriapoda: Diplopoda) of Sri Lanka. _Zootaxa_, 4061 (5): 451-482. https://doi.org/10.11646/zootaxa.4061.5.1  
+  
 ### **Thailand**  
 * **2005**. Enghoff H. The millipedes of Thailand (Diplopoda). _Steenstrupia_, 29: 87-103. https://www.researchgate.net/publication/237344274  
   
