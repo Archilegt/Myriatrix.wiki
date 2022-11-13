@@ -1,4 +1,5 @@
-This is a running list on checklists of Myriapoda and Onychophora at country or regional levels. It is meant to be organized by region, country, and year, with the most recent checklist immediately below the name of the region or country.
+This is a running list on checklists of Myriapoda and Onychophora at country or regional levels. It is meant to be organized by region, country, and year, with the most recent checklist immediately below the name of the region or country.  
+Acknowledgements: Recent checklists of Diplopoda from Cambodia, India, Laos, Myanmar, Thailand, and Vietnam were brought to my attention by [Dr. Parin Jirapatrasilp](http://www.wikidata.org/entity/Q27881497).
 _Last updated: 13.xi.2022_  
   
 ## **North America**  
@@ -19,5 +20,20 @@ _Last updated: 13.xi.2022_
 * **2016**. Enghoff H., Hoffman, R. L., Howell, K. M. Checklist of the millipedes (Diplopoda) of Tanzania. _Journal of East African Natural History_, 105 (1): 51-113. https://doi.org/10.2982/028.105.0103  
   
 ## **Asia**  
+### **Cambodia**  
+* **2015**. Likhitrakarn N., Golovatch S. I., Panha S. A checklist of the millipedes (Diplopoda) of Cambodia. _Zootaxa_, 3973 (1): 175-184. https://doi.org/10.11646/zootaxa.3973.1.7  
+  
+### **India**  
+* **2016**. Golovatch, S. I. and T. Wesener. A species checklist of the millipedes (Myriapoda, Diplopoda) of India. _Zootaxa_, 4129 (1): 1-75. https://doi.org/10.11646/zootaxa.4129.1.1  
+  
+### **Laos**  
+* **2014**. Likhitrakarn N., Golovatch S. I., Panha S. A checklist of the millipedes (Diplopoda) of Laos. _Zootaxa_, 3754 (4): 473-482. https://doi.org/10.11646/zootaxa.3754.4.8  
+  
 ### **Myanmar**  
 * **2017**. Likhitrakarn N., Jirapatrasilp P., Golovatch S. I., Panha S. A checklist of the millipedes (Diplopoda) of Myanmar, with an updated list of Leonardo Fea’s collecting localities. _Zootaxa_, 4350 (1): 1-46. https://doi.org/10.11646/zootaxa.4350.1.1  
+
+### **Thailand**  
+* **2005**. Enghoff H. The millipedes of Thailand (Diplopoda). _Steenstrupia_, 29: 87-103. https://www.researchgate.net/publication/237344274  
+  
+### **Vietnam**  
+* **2004**. Enghoff H, Golovatch S. I., Nguyen A. D. A review of the millipede fauna of Vietnam. _Arthropoda Selecta_, 13 (1-2): 29-43. https://kmkjournals.com/upload/PDF/ArthropodaSelecta/13/13_1%20029_043%20Enghoff%20Golov.pdf  
