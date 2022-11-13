@@ -16,6 +16,9 @@ _Last updated: 13.xi.2022_
 * **2018**. Martínez-Muñoz, C. A., & Perez-Gelabert, D. E. Lista anotada de los ciempiés (Chilopoda) de la Hispaniola. _Novitates Caribaea_, 12: 74–101. https://doi.org/10.33800/nc.v0i12.86  
   
 ## **Africa**  
+### **Cameroon**  
+* **2020**. Mbenoun Masse PS and SD Makon. An updated checklist of the Centipedes (Myriapoda Chilopoda) of Cameroon, with new distribution records. _Biodiversity Journal_, 11 (3): 671-678. https://doi.org/10.31396/Biodiv.Jour.2020.11.3.671.678  
+  
 ### **Tanzania**  
 * **2016**. Enghoff H., Hoffman, R. L., Howell, K. M. Checklist of the millipedes (Diplopoda) of Tanzania. _Journal of East African Natural History_, 105 (1): 51-113. https://doi.org/10.2982/028.105.0103  
   
