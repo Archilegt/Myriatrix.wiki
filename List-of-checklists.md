@@ -1,5 +1,5 @@
 This is a running list on checklists of Myriapoda and Onychophora at country or regional levels. It is meant to be organized by region, country, and year, with the most recent checklist immediately below the name of the region or country.
-_Last updated: 28.x.2022_  
+_Last updated: 13.xi.2022_  
   
 ## **North America**  
 ### **Canada**  
@@ -17,3 +17,7 @@ _Last updated: 28.x.2022_
 ## **Africa**  
 ### **Tanzania**  
 2016. Enghoff H., Hoffman, R. L., Howell, K. M. Checklist of the millipedes (Diplopoda) of Tanzania. _Journal of East African Natural History_, 105 (1): 51-113. https://doi.org/10.2982/028.105.0103  
+  
+## **Asia**  
+### **Myanmar**  
+2017. Likhitrakarn N., Jirapatrasilp P., Golovatch S. I., Panha S. A checklist of the millipedes (Diplopoda) of Myanmar, with an updated list of Leonardo Fea’s collecting localities. _Zootaxa_, 4350 (1): 1-46. https://doi.org/10.11646/zootaxa.4350.1.1  
