@@ -3,21 +3,21 @@ _Last updated: 13.xi.2022_
   
 ## **North America**  
 ### **Canada**  
-2021. David W. Langor & Stephen D. Langor. The biota of Canada: checklist of the centipedes of Canada (Myriapoda: Chilopoda). _The Canadian Entomologist_, 154 (1), E8. https://doi.org/10.4039/tce.2021.58  
-2019. Langor DW, deWaard JR, Snyder BA. Myriapoda of Canada. In: Langor DW, Sheffield CS (Eds) The Biota of Canada – A Biodiversity Assessment. Part 1: The Terrestrial Arthropods. ZooKeys 819: 169-186. https://doi.org/10.3897/zookeys.819.29447  
+**2021**. David W. Langor & Stephen D. Langor. The biota of Canada: checklist of the centipedes of Canada (Myriapoda: Chilopoda). _The Canadian Entomologist_, 154 (1), E8. https://doi.org/10.4039/tce.2021.58  
+**2019**. Langor DW, deWaard JR, Snyder BA. Myriapoda of Canada. In: Langor DW, Sheffield CS (Eds) The Biota of Canada – A Biodiversity Assessment. Part 1: The Terrestrial Arthropods. ZooKeys 819: 169-186. https://doi.org/10.3897/zookeys.819.29447  
     
 ## **Caribbean**  
 ### **Cuba**  
-2014. Martínez-Muñoz, C. A. El despertar de los gigantes: Revisión taxonómica preliminar de los ciempiés escolopendromorfos (Chilopoda: Scolopendromorpha) de la República de Cuba. Boletín de la Sociedad Entomológica Aragonesa, 55: 185-192.
-1977. Matic, Z., Ş. Negrea & C. Fundora Martínez. Recherches sur les Chilopodes hypogés de Cuba. II. pp. 277-301. In: _Résultats des expéditions biospéologiques cubano-roumaines à Cuba_, II. Ed. Academiei. Bucureşti. 420 pp.  
+**2014**. Martínez-Muñoz, C. A. El despertar de los gigantes: Revisión taxonómica preliminar de los ciempiés escolopendromorfos (Chilopoda: Scolopendromorpha) de la República de Cuba. Boletín de la Sociedad Entomológica Aragonesa, 55: 185-192.
+**1977**. Matic, Z., Ş. Negrea & C. Fundora Martínez. Recherches sur les Chilopodes hypogés de Cuba. II. pp. 277-301. In: _Résultats des expéditions biospéologiques cubano-roumaines à Cuba_, II. Ed. Academiei. Bucureşti. 420 pp.  
   
 ### **Dominican Republic**  
-2018. Martínez-Muñoz, C. A., & Perez-Gelabert, D. E. Lista anotada de los ciempiés (Chilopoda) de la Hispaniola. _Novitates Caribaea_, 12: 74–101. https://doi.org/10.33800/nc.v0i12.86  
+**2018**. Martínez-Muñoz, C. A., & Perez-Gelabert, D. E. Lista anotada de los ciempiés (Chilopoda) de la Hispaniola. _Novitates Caribaea_, 12: 74–101. https://doi.org/10.33800/nc.v0i12.86  
   
 ## **Africa**  
 ### **Tanzania**  
-2016. Enghoff H., Hoffman, R. L., Howell, K. M. Checklist of the millipedes (Diplopoda) of Tanzania. _Journal of East African Natural History_, 105 (1): 51-113. https://doi.org/10.2982/028.105.0103  
+**2016**. Enghoff H., Hoffman, R. L., Howell, K. M. Checklist of the millipedes (Diplopoda) of Tanzania. _Journal of East African Natural History_, 105 (1): 51-113. https://doi.org/10.2982/028.105.0103  
   
 ## **Asia**  
 ### **Myanmar**  
-2017. Likhitrakarn N., Jirapatrasilp P., Golovatch S. I., Panha S. A checklist of the millipedes (Diplopoda) of Myanmar, with an updated list of Leonardo Fea’s collecting localities. _Zootaxa_, 4350 (1): 1-46. https://doi.org/10.11646/zootaxa.4350.1.1  
+**2017**. Likhitrakarn N., Jirapatrasilp P., Golovatch S. I., Panha S. A checklist of the millipedes (Diplopoda) of Myanmar, with an updated list of Leonardo Fea’s collecting localities. _Zootaxa_, 4350 (1): 1-46. https://doi.org/10.11646/zootaxa.4350.1.1  
