@@ -1,5 +1,6 @@
 This is a running list on checklists of Myriapoda and Onychophora at country or regional levels. It is meant to be organized by region, country, and year, with the most recent checklist immediately below the name of the region or country.  
-Acknowledgements: Recent checklists of Diplopoda from Cambodia, India, Laos, Myanmar, Thailand, and Vietnam were brought to my attention by [Dr. Parin Jirapatrasilp](http://www.wikidata.org/entity/Q27881497).
+Acknowledgements:  
+Recent checklists of Diplopoda from Cambodia, India, Laos, Myanmar, Thailand, and Vietnam were brought to my attention by [Dr. Parin Jirapatrasilp](http://www.wikidata.org/entity/Q27881497).  
 _Last updated: 13.xi.2022_  
   
 ## **North America**  
