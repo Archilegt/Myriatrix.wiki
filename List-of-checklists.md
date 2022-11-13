@@ -3,7 +3,7 @@ _Last updated: 13.xi.2022_
   
 ## **North America**  
 ### **Canada**  
-31.12.2021. David W. Langor & Stephen D. Langor. The biota of Canada: checklist of the centipedes of Canada (Myriapoda: Chilopoda). _The Canadian Entomologist_, 154 (1), E8. https://doi.org/10.4039/tce.2021.58  
+2021. David W. Langor & Stephen D. Langor. The biota of Canada: checklist of the centipedes of Canada (Myriapoda: Chilopoda). _The Canadian Entomologist_, 154 (1), E8. https://doi.org/10.4039/tce.2021.58  
 2019. Langor DW, deWaard JR, Snyder BA. Myriapoda of Canada. In: Langor DW, Sheffield CS (Eds) The Biota of Canada – A Biodiversity Assessment. Part 1: The Terrestrial Arthropods. ZooKeys 819: 169-186. https://doi.org/10.3897/zookeys.819.29447  
     
 ## **Caribbean**  
