@@ -1,6 +1,6 @@
 The scope of the list is from phylum-rank names down to family-rank names (including subfamilies and tribes). The aim is to stabilize authorship (e.g., Author, year) of names in the higher classification of Onychophora and Myriapoda. Taxonomic ranks are included for providing context and guidance, but this list is not meant to support any hypothesis of classification.  
 
-_Last updated: 12.ix.2022_  
+_Last updated: 20.xi.2022_  
 
 Phylum Onychophora Grube, 1850  
   
@@ -54,7 +54,10 @@ Subphylum Myriapoda Latreille, 1796
 
 &nbsp;&nbsp;Family Julidae Leach, 1814  
 &nbsp;&nbsp;&nbsp;Subfamily Julinae Leach, 1814  
-
+  
+&nbsp;Order Spirobolida Cook, 1895  
+&nbsp;(original name Suborder Spiroboloidea Cook, 1895)  
+  
 &nbsp;&nbsp;Family Pachybolidae Cook, 1897  
 &nbsp;&nbsp;&nbsp;Subfamily Pachybolinae Cook, 1897  
 &nbsp;&nbsp;&nbsp;&nbsp;Tribe Pachybolini Cook, 1897  
