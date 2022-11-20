@@ -33,7 +33,7 @@ ICZN (1999): International Code of Zoological Nomenclature. 4th Edition. The Int
 ICZN (2012): Amendment of Articles 8, 9, 10, 21 and 78 of the International Code of Zoological Nomenclature to expand and refine methods of publication. _ZooKeys_, 219: 1-10. https://doi.org/10.3897/zookeys.219.3944 Also published in [Zootaxa](https://www.mapress.com/zootaxa/2012/f/zt03450p007.pdf).  
 Krell, F.-T. (2013): Open-access journals are now open for discoveries of new plants and animals. _European Science Editing_, 39 (1): 11-12. http://europeanscienceediting.org.uk/articles/open-access-journals-are-now-open-for-discoveries-of-new-plants-and-animals/  
   
-_Last updated: 23.ix.2022_
+_Last updated: 20.xi.2022_
   
   
 **List of resources:**  
@@ -46,15 +46,18 @@ For additional (but summarized) information on the publication series of the Nat
   
 **Annals and Magazine of Natural History**: Exact publication dates for the Annals and related journals are recorded in: Evenhuis, N. L. (2003): Publication and dating of the journals forming the Annals and Magazine of Natural History and the Journal of Natural History. _Zootaxa_, 385: 1–68. https://doi.org/10.11646/zootaxa.385.1.1  
   
+**Annals of the New York Academy of Sciences**: The 16-page signatures are dated down to month at the bottom of the first page of the signature. See for example volume 9, signature 1, which is dated as published in October 1895 (https://www.biodiversitylibrary.org/page/35260543).  
+  
 **Arbeiten über morphologische und taxonomische Entomologie aus Berlin-Dahlem**: Exact publication dates are printed on the contents page of every issue. Example for volume 5, number 1 at the [Entomologische Bibliothek - SDEI](http://sdei.senckenberg.de/~openaccess/01925.pdf).  
   
 **Arbeiten über physiologische und angewandte Entomologie aus Berlin-Dahlem**: Exact publication dates are printed on the contents page of every issue. Example for volume 9, number 2 at the [Entomologische Bibliothek - SDEI](http://sdei.senckenberg.de/~openaccess/02564.pdf).  
   
+**Archiv für Naturgeschichte, Abteilung A**: The issues are dated down to month on the cover page. See cover page of volume 80, issue 4, published in June 1914, at the BHL (https://www.biodiversitylibrary.org/page/46057672).  
+  
 **Arthropoda Selecta**: Exact publication dates of Arthropoda Selecta issues can be found at https://kmkjournals.com/journals/AS/AS_Exact_Publ_Dates
 See also: Mikhailov K.G. & S. I. Golovatch (2020): The exact publication date in Arthropoda Selecta — what does this mean? _Arthropoda Selecta_, 29 (1): 151–153. https://doi.org/10.15298/arthsel.29.1.14  
   
-**Berliner entomologische Zeitschrift**  
-Dates for each issue within a volume are given on the title page of the volume. See dates for issues in volume 38 at [BHL](https://www.biodiversitylibrary.org/page/10150239). The date appearing on top of the first page of an article is not the publication date but the year to which each volume corresponds. Volume 38, issue 3 will have “1893” on the articles (e.g., [page 267](https://www.biodiversitylibrary.org/page/10150480)) but it was published in January 1894.  
+**Berliner entomologische Zeitschrift**: Dates for each issue within a volume are given on the title page of the volume. See dates for issues in volume 38 at [BHL](https://www.biodiversitylibrary.org/page/10150239). The date appearing on top of the first page of an article is not the publication date but the year to which each volume corresponds. Volume 38, issue 3 will have “1893” on the articles (e.g., [page 267](https://www.biodiversitylibrary.org/page/10150480)) but it was published in January 1894.  
   
 **Biologia Centrali-Americana**: Publication dates (month, year) for BCA parts (including pagination and plates) can be found in: Lyal, C. H. C. (2011): The dating of the Biologia Centrali-Americana. _Zoological Bibliography or Opera Zoologica_, 1 (2): 67–100. https://www.biodiversitylibrary.org/page/54040742  
 For remarks on "Volume 14. Chilopoda and Diplopoda", see [Lyal (2011: 77)](https://www.biodiversitylibrary.org/page/54040752) and for the publication dates see [Lyal (2011: 79, table 14)](https://www.biodiversitylibrary.org/page/54040754).  
@@ -152,6 +155,8 @@ Dickinson, E.C. (2005), The _Proceedings of the Zoological Society of London_, 1
 **Russian Entomological Journal**: Exact publication dates of Russian Entomological Journal issues can be found at https://kmkjournals.com/journals/REJ/REJ_Exact_Publ_Dates  
   
 **Senckenbergiana biologica**: A list showing all publications and publication dates from volume 73 (1994) to volume 88 (2008) (inverted chronologically, the most recent volume at the top), is available at the [Saturnia website](http://www.saturnia.de/senck-biol/sebio-cont.htm).  
+  
+**The American Naturalist**: The numbers are dated down to month on the cover page and also at the top of the internal pages. See cover page for volume 29, number 348, published in December 1895, at the BHL (https://www.biodiversitylibrary.org/page/41521301).  
   
 **The Canadian Entomologist**: Publication dates down to month are shown on the first page of each number. See example for volume 41, number 1 at [BHL](https://www.biodiversitylibrary.org/page/3073617). Month and year are also printed at the foot of the page where each article starts.  
   
