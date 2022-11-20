@@ -55,8 +55,8 @@ Subphylum Myriapoda Latreille, 1796
 &nbsp;&nbsp;Family Julidae Leach, 1814  
 &nbsp;&nbsp;&nbsp;Subfamily Julinae Leach, 1814  
   
-&nbsp;Order Spirobolida Cook, 1895  
-&nbsp;(original name Suborder Spiroboloidea Cook, 1895)  
+&nbsp;Order Spirobolida Cook in Cook & Collins, 1895  
+&nbsp;(original name Suborder Spiroboloidea Cook in Cook & Collins, 1895)  
   
 &nbsp;&nbsp;Family Pachybolidae Cook, 1897  
 &nbsp;&nbsp;&nbsp;Subfamily Pachybolinae Cook, 1897  
