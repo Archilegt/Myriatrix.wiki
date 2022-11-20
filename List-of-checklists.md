@@ -1,7 +1,7 @@
 This is a running list on checklists of Myriapoda and Onychophora at country or regional levels. It is meant to be organized by region, country, and year, with the most recent checklist immediately below the name of the region or country.  
 Acknowledgements:  
 Recent checklists of Diplopoda from Cambodia, India, Laos, Myanmar, Thailand, and Vietnam were brought to my attention by [Dr. Parin Jirapatrasilp](http://www.wikidata.org/entity/Q27881497).  
-_Last updated: 13.xi.2022_  
+_Last updated: 20.xi.2022_  
   
 ## **North America**  
 ### **Canada**  
@@ -48,4 +48,9 @@ National University Singapore, Singapore. 29 pp. Uploaded 12 Jun.2013. http://rm
 * **2005**. Enghoff H. The millipedes of Thailand (Diplopoda). _Steenstrupia_, 29: 87-103. https://www.researchgate.net/publication/237344274  
   
 ### **Vietnam**  
-* **2004**. Enghoff H, Golovatch S. I., Nguyen A. D. A review of the millipede fauna of Vietnam. _Arthropoda Selecta_, 13 (1-2): 29-43. https://kmkjournals.com/upload/PDF/ArthropodaSelecta/13/13_1%20029_043%20Enghoff%20Golov.pdf  
+* **2004**. Enghoff H, Golovatch SI, Nguyen AD. A review of the millipede fauna of Vietnam. _Arthropoda Selecta_, 13 (1-2): 29-43. https://kmkjournals.com/upload/PDF/ArthropodaSelecta/13/13_1%20029_043%20Enghoff%20Golov.pdf  
+  
+## **Asia/Europe**  
+### **Georgia**  
+* **2020**. Kokhia MS, Golovatch SI. Diversity and distribution of the millipedes (Diplopoda) of Georgia, Caucasus. In: Korsós Z, Dányi L (Eds) Proceedings of the 18th International Congress of Myriapodology, Budapest, Hungary. _ZooKeys_, 930: 199-219. https://doi.org/10.3897/zookeys.930.47490  
+* **2018**. Kokhia MS, Golovatch SI. A checklist of the millipedes of Georgia, Caucasus (Diplopoda). In: Stoev P, Edgecombe GD (Eds) Proceedings of the 17th International Congress of Myriapodology, Krabi, Thailand. _ZooKeys_, 741: 35-48. https://doi.org/10.3897/zookeys.741.20042  
