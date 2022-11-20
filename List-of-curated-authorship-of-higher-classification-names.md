@@ -2,11 +2,11 @@ The scope of the list is from phylum-rank names down to family-rank names (inclu
 
 _Last updated: 20.xi.2022_  
 
-Phylum Onychophora Grube, 1850  
+# Phylum Onychophora Grube, 1850  
   
   
-Subphylum Myriapoda Latreille, 1796  
-&nbsp;Class Chilopoda Latreille, 1816  
+# Subphylum Myriapoda Latreille, 1796  
+## &nbsp;Class Chilopoda Latreille, 1816  
 &nbsp;Subclass Notostigmophora Verhoeff, 1901  
 &nbsp;&nbsp;Order Scutigeromorpha Pocock, 1895  
 &nbsp;&nbsp;&nbsp;&nbsp;Family Scutigeridae Leach, 1814  
@@ -40,7 +40,7 @@ Subphylum Myriapoda Latreille, 1796
 &nbsp;&nbsp;[Placodesmata]  
 &nbsp;&nbsp;&nbsp;&nbsp;Family Mecistocephalidae Bollman, 1893  
   
-&nbsp;Class Diplopoda  
+## &nbsp;Class Diplopoda  
 &nbsp;&nbsp;Family Polyxenidae  
 &nbsp;&nbsp;&nbsp;Subfamily Macroxeninae Condé in Condé et Nguyen Duy-Jacquemin, 2008  
 &nbsp;&nbsp;&nbsp;Subfamily Monographinae Condé in Condé et Nguyen Duy-Jacquemin, 2008  
@@ -57,6 +57,7 @@ Subphylum Myriapoda Latreille, 1796
   
 &nbsp;Order Spirobolida Cook in Cook & Collins, 1895  
 &nbsp;(original name Suborder Spiroboloidea Cook in Cook & Collins, 1895)  
+&nbsp;&nbsp;Suborder Spirobolidea Cook in Cook & Collins, 1895  
   
 &nbsp;&nbsp;Family Pachybolidae Cook, 1897  
 &nbsp;&nbsp;&nbsp;Subfamily Pachybolinae Cook, 1897  
@@ -73,6 +74,6 @@ Subphylum Myriapoda Latreille, 1796
 &nbsp;&nbsp;&nbsp;&nbsp;Family Polydesmidae Leach, 1816  
 &nbsp;&nbsp;&nbsp;&nbsp;(original name Family Polydesmides Leach, 1816; non Suborder Polydesmoidea Pocock, 1887)  
 
-&nbsp;Class Pauropoda Lubbock, 1868  
+## &nbsp;Class Pauropoda Lubbock, 1868  
 &nbsp;&nbsp;Family Pauropodidae Lubbock, 1868  
 &nbsp;&nbsp;&nbsp;Subfamily Pauropodinae Lubbock, 1868  
