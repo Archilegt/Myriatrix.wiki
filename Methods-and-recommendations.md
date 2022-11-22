@@ -4,7 +4,7 @@ _Last updated: 22.xi.2022_
   
   
   
-**Collecting methods**  
+## **Collecting methods**  
 Both efficient and non-efficient collecting methods will be referred below.  
   
 Malaise traps  
@@ -25,10 +25,10 @@ Branch trap for canopy arthropods
 A new interception + fall trap designed for sampling arthropods on thick tree branches was proposed by Koponen _et al._ (1997). It was successful at sampling several invertebrate groups, including Diplopoda and Chilopoda.  
 Koponen, S., Rinne, V., and Clayhills, T. (1997): Arthropods on oak branches in SW Finland, collected by a new trap type. _Entomologica Fennica_, 8 (3): 177–183. https://doi.org/10.33338/ef.83940  
   
-**Preparation techniques**  
+## **Preparation techniques**  
 Hüther mixture: An embedding medium developed by Hüther, W. (1993): Sammel- und Präparationsmethoden für Bodenarthropoden. _Abhandlungen und Berichte des Naturkundemuseums Görlitz_, 66 (6): 1-11.  
   
-**Standardized terminology**  
+## **Standardized terminology**  
 Bonato L, Edgecombe G, Lewis J, Minelli A, Pereira L, Shelley R, Zapparoli M (2010): A common terminology for the external anatomy of centipedes (Chilopoda). _ZooKeys_, 69: 17-51. https://doi.org/10.3897/zookeys.69.737  
 
 Morphological descriptive nomenclature for Onychophora can follow Read (1988), Storch & Ruhberg (1993), and Oliveira _et al._ (2010).  
@@ -55,7 +55,7 @@ Costa, C. S., & Giribet, G. (2021). Panamanian velvet worms in the genus Epiperi
 **Standardized measurement of functional traits**  
 Moretti, M., Dias, A.T.C., de Bello, F., Altermatt, F., Chown, S.L., Azcárate, F.M., Bell, J.R., Fournier, B., Hedde, M., Hortal, J., Ibanez, S., Öckinger, E., Sousa, J.P., Ellers, J. and Berg, M.P. (2016): Handbook of protocols for standardized measurement of terrestrial invertebrate functional traits. _Functional Ecology_, 31 (3): 558-567. https://doi.org/10.1111/1365-2435.12776  
   
-**Taxonomic identification**  
+## **Taxonomic identification**  
 Validating taxonomic identifications and correctly citing associated literature, with recommendations to authors, reviewers, and editors:  
 Meier, R. (2017): Citation of taxonomic publications: the why, when, what and what not. _Systematic Entomology_, 42: 301-304. https://doi.org/10.1111/syen.12215  
 Packer, L., Monckton, S.K., Onuferko, T.M. and Ferrari, R.R. (2018): Validating taxonomic identifications in entomological research. _Insect Conservation and Diversity_, 11: 1-12. https://doi.org/10.1111/icad.12284  
@@ -65,8 +65,8 @@ Monckton, S.K., Johal, S. and Packer, L. (2020): Inadequate treatment of taxonom
 **Building taxonomic keys**  
 Walter, D. E. and Shaun Winterton (2006): Keys and the Crisis in Taxonomy: Extinction or Reinvention? _Annual Review of Entomology_, 52 (1): 193-208. https://doi.org/10.1146/annurev.ento.51.110104.151054  
   
-**Geographical Thesauri**  
-Getty Thesaurus of Geographic Names  
+## **Geographical Thesauri**  
+**Getty Thesaurus of Geographic Names**  
 https://www.getty.edu/research/tools/vocabularies/tgn/index.html  
 TGN is a thesaurus. TGN is not comprehensive. TGN is not comprehensive. TGN is intended to aid cataloging, research, and discovery of information about visual works and related topics. The focus of TGN is on historical places, although enough information about the modern world is included to give context to historical places and to allow documenation and discovery of visual works. While most records in TGN include coordinates, these coordinates are approximate and are intended for reference ("finding purposes") only. The Getty Vocabularies are constructed to allow their use as Linked Open Data (LOD).  
   
@@ -74,9 +74,10 @@ TGN is a thesaurus. TGN is not comprehensive. TGN is not comprehensive. TGN is i
 https://www.geonames.org/  
 The GeoNames geographical database covers all countries and contains over eleven million placenames that are available for download free of charge.  
   
-**Illustrations, design, and editing**  
-Phylopic
-Free silhouette images of animals, plants, and other life forms. Anyone may contribute. Website by T. Michael Keesey. http://phylopic.org/  
+## **Illustrations, design, and editing**  
+**Phylopic** - Free silhouette images of animals, plants, and other life forms.  
+Anyone may contribute. Available for reuse under a Public Domain or Creative Commons license. Website by T. Michael Keesey.  
+http://phylopic.org/  
 See:  
 Onychophora: http://phylopic.org/name/f2152a9e-07dc-451f-850c-11d42602be39  
 Myriapoda: http://phylopic.org/name/5ed41805-2d55-4107-9edb-cc6099ba906d  
@@ -87,23 +88,23 @@ Bik HM, Pitch Interactive. Phinch: An interactive, exploratory data visualizatio
 GNU Image Manipulation Program - GIMP (https://www.gimp.org): GIMP is a cross-platform image editor available for GNU/Linux, macOS, Windows and more operating systems. It is free software, its source code can be changed and the changes distributed.  
 Inkscape: Draw Freely (https://inkscape.org): Inkscape is professional quality vector graphics software which runs on Linux, Mac OS X and Windows desktop computers.  
   
-**Data cleaning**  
+## **Data cleaning**  
 OpenRefine (previously Google Refine) is a powerful tool for working with messy data: cleaning it; transforming it from one format into another; and extending it with web services and external data.  
 https://openrefine.org/
   
-**Molecular methods and software**  
+## **Molecular methods and software**  
 Patzold F, Zilli A, Hundsdoerfer AK (2020): Advantages of an easy-to-use DNA extraction method for minimal-destructive analysis of collection specimens. PLOS ONE 15(7): e0235222. https://doi.org/10.1371/journal.pone.0235222  
 Ribeiro CVR, Oliveira LP, Batista R, De Sousa M (2021): UCEasy: A software package for automating and simplifying the analysis of ultraconserved elements (UCEs). _Biodiversity Data Journal_, 9: e78132. https://doi.org/10.3897/BDJ.9.e78132  
   
-**Species delimitation**  
+## **Species delimitation**  
 Haszprunar, G. (2011): Species delimitations – not ‘only descriptive’. _Org Divers Evol_, 11, 249. https://doi.org/10.1007/s13127-011-0047-1  
 Lim G. S., Balke M., Meier R. (2012): Determining Species Boundaries in a World Full of Rarity: Singletons, Species Delimitation Methods. _Systematic Biology_, 61 (1): 165–169. https://doi.org/10.1093/sysbio/syr030  
   
-**Citing software and datasets**  
+## **Citing software and datasets**  
 Smith AM, Katz DS, Niemeyer KE, FORCE11 Software Citation Working Group (2016): Software Citation Principles. PeerJ Computer Science, 2:e86. https://doi.org/10.7717/peerj-cs.86  
 Katz DS, Chue Hong NP, Clark T et al. (2021): Recognizing the value of software: a software citation guide [version 2; peer review: 2 approved]. F1000Research, 9:1257. https://doi.org/10.12688/f1000research.26932.2  
 Citation File Format (CFF):  Citation File Format is a human- and machine-readable file format in YAML 1.2 which provides citation metadata for software. It is maintained openly on GitHub (https://github.com/citation-file-format/citation-file-format), and it is supported by GitHub, Zenodo and Zotero.  
 
-Semantic Versioning 2.0.0
+## Semantic Versioning 2.0.0
 https://semver.org/#semantic-versioning-200  
   
