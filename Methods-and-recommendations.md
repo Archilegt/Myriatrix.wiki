@@ -1,6 +1,6 @@
 Currently a dump list on methods and recommendations related to research on Myriapoda and Onychophora.  
 
-_Last updated: 8.xi.2022_  
+_Last updated: 22.xi.2022_  
   
   
   
@@ -74,7 +74,14 @@ TGN is a thesaurus. TGN is not comprehensive. TGN is not comprehensive. TGN is i
 https://www.geonames.org/  
 The GeoNames geographical database covers all countries and contains over eleven million placenames that are available for download free of charge.  
   
-**Illustrations design and editing**  
+**Illustrations, design, and editing**  
+Phylopic
+Free silhouette images of animals, plants, and other life forms. Anyone may contribute. Website by T. Michael Keesey. http://phylopic.org/  
+See:  
+Onychophora: http://phylopic.org/name/f2152a9e-07dc-451f-850c-11d42602be39  
+Myriapoda: http://phylopic.org/name/5ed41805-2d55-4107-9edb-cc6099ba906d  
+No Euthycarcinoidea as of 22.xi.2022.  
+  
 SankeyMATIC - A Sankey diagram builder for everyone (http://sankeymatic.com/)  
 Bik HM, Pitch Interactive. Phinch: An interactive, exploratory data visualization framework for—Omic datasets. bioRxiv. 2014. https://doi.org/10.1101/009944  
 GNU Image Manipulation Program - GIMP (https://www.gimp.org): GIMP is a cross-platform image editor available for GNU/Linux, macOS, Windows and more operating systems. It is free software, its source code can be changed and the changes distributed.  
