@@ -83,13 +83,13 @@ Onychophora: http://phylopic.org/name/f2152a9e-07dc-451f-850c-11d42602be39
 Myriapoda: http://phylopic.org/name/5ed41805-2d55-4107-9edb-cc6099ba906d  
 No Euthycarcinoidea as of 22.xi.2022.  
   
-SankeyMATIC - A Sankey diagram builder for everyone (http://sankeymatic.com/)  
+**SankeyMATIC** - A Sankey diagram builder for everyone (http://sankeymatic.com/)  
 Bik HM, Pitch Interactive. Phinch: An interactive, exploratory data visualization framework for—Omic datasets. bioRxiv. 2014. https://doi.org/10.1101/009944  
   
-GNU Image Manipulation Program - GIMP (https://www.gimp.org)  
+**GNU Image Manipulation Program - GIMP** (https://www.gimp.org)  
 GIMP is a cross-platform image editor available for GNU/Linux, macOS, Windows and more operating systems. It is free software, its source code can be changed and the changes distributed.  
   
-Inkscape: Draw Freely (https://inkscape.org)  
+**Inkscape**: Draw Freely (https://inkscape.org)  
 Inkscape is professional quality vector graphics software which runs on Linux, Mac OS X and Windows desktop computers.  
   
 ## **Data cleaning**  
