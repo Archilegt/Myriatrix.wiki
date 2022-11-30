@@ -1,6 +1,6 @@
 Currently a dump list on methods and recommendations related to research on Myriapoda and Onychophora.  
 
-_Last updated: 22.xi.2022_  
+_Last updated: 30.xi.2022_  
   
   
   
@@ -88,6 +88,7 @@ Bik HM, Pitch Interactive. Phinch: An interactive, exploratory data visualizatio
   
 **GNU Image Manipulation Program - GIMP** (https://www.gimp.org)  
 GIMP is a cross-platform image editor available for GNU/Linux, macOS, Windows and more operating systems. It is free software, its source code can be changed and the changes distributed.  
+Example of use: Editing scanning electron microscope images for publication. Image cropping, correction of tones, background editing. Used by myriapodologist William Shear.  
   
 **Inkscape**: Draw Freely (https://inkscape.org)  
 Inkscape is professional quality vector graphics software which runs on Linux, Mac OS X and Windows desktop computers.  
