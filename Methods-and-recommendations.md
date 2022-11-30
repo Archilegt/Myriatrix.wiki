@@ -85,8 +85,12 @@ No Euthycarcinoidea as of 22.xi.2022.
   
 SankeyMATIC - A Sankey diagram builder for everyone (http://sankeymatic.com/)  
 Bik HM, Pitch Interactive. Phinch: An interactive, exploratory data visualization framework for—Omic datasets. bioRxiv. 2014. https://doi.org/10.1101/009944  
-GNU Image Manipulation Program - GIMP (https://www.gimp.org): GIMP is a cross-platform image editor available for GNU/Linux, macOS, Windows and more operating systems. It is free software, its source code can be changed and the changes distributed.  
-Inkscape: Draw Freely (https://inkscape.org): Inkscape is professional quality vector graphics software which runs on Linux, Mac OS X and Windows desktop computers.  
+  
+GNU Image Manipulation Program - GIMP (https://www.gimp.org)  
+GIMP is a cross-platform image editor available for GNU/Linux, macOS, Windows and more operating systems. It is free software, its source code can be changed and the changes distributed.  
+  
+Inkscape: Draw Freely (https://inkscape.org)  
+Inkscape is professional quality vector graphics software which runs on Linux, Mac OS X and Windows desktop computers.  
   
 ## **Data cleaning**  
 OpenRefine (previously Google Refine) is a powerful tool for working with messy data: cleaning it; transforming it from one format into another; and extending it with web services and external data.  
