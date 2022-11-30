@@ -26,7 +26,8 @@ A new interception + fall trap designed for sampling arthropods on thick tree br
 Koponen, S., Rinne, V., and Clayhills, T. (1997): Arthropods on oak branches in SW Finland, collected by a new trap type. _Entomologica Fennica_, 8 (3): 177–183. https://doi.org/10.33338/ef.83940  
   
 ## **Preparation techniques**  
-Hüther mixture: An embedding medium developed by Hüther, W. (1993): Sammel- und Präparationsmethoden für Bodenarthropoden. _Abhandlungen und Berichte des Naturkundemuseums Görlitz_, 66 (6): 1-11.  
+* Hüther mixture: An embedding medium developed by Hüther, W. (1993): Sammel- und Präparationsmethoden für Bodenarthropoden. _Abhandlungen und Berichte des Naturkundemuseums Görlitz_, 66 (6): 1-11.  
+* SEM specimen holder, see Pohl H. (2010): A scanning electron microscopy specimen holder for viewing different angles of a single specimen. _Microscopy Research and Technique_, 73 (12): 1073-1076. https://doi.org/10.1002/jemt.20835  
   
 ## **Standardized terminology**  
 Bonato L, Edgecombe G, Lewis J, Minelli A, Pereira L, Shelley R, Zapparoli M (2010): A common terminology for the external anatomy of centipedes (Chilopoda). _ZooKeys_, 69: 17-51. https://doi.org/10.3897/zookeys.69.737  
