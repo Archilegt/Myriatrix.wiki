@@ -1,6 +1,6 @@
 The scope of the list is from phylum-rank names down to family-rank names (including subfamilies and tribes). The aim is to stabilize authorship (e.g., Author, year) of names in the higher classification of Onychophora and Myriapoda. Taxonomic ranks are included for providing context and guidance, but this list is not meant to support any hypothesis of classification.  
 
-_Last updated: 20.xi.2022_  
+_Last updated: 11.xii.2022_  
 
 # Phylum Onychophora Grube, 1850  
   
@@ -42,6 +42,9 @@ _Last updated: 20.xi.2022_
 &nbsp;&nbsp;&nbsp;&nbsp;Family Himantariidae Bollman, 1893  
 &nbsp;&nbsp;[Placodesmata]  
 &nbsp;&nbsp;&nbsp;&nbsp;Family Mecistocephalidae Bollman, 1893  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Subfamily Mecistocephalinae Bollman, 1893  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Subfamily Dicellophilinae Cook, 1896  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Subfamily Arrupinae Chamberlin, 1912  
   
 ## &nbsp;Class Diplopoda  
 &nbsp;&nbsp;Family Polyxenidae  
