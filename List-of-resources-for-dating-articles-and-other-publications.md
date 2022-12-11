@@ -36,8 +36,9 @@ Krell, F.-T. (2013): Open-access journals are now open for discoveries of new pl
 _Last updated: 11.xii.2022_
   
   
-**List of resources:**  
+# **List of resources:**  
   
+## A-M
 **Annalen des Naturhistorischen Museums in Wien**: Bauernfeind & Kourgli (2013) showed that the Annalen "were at least sometimes issued as dated preprints and that the evidence available to establish the correct date of publication must be examined carefully. Examples are provided from the 1930s. No full study of the problem is known." See: Bauernfeind, E. & A. Kourgli (2013): Dating of papers published in the "Annalen des Naturhistorischen Museums in Wien", Austria, vols. 33/1919 – vol. 83/1979. _Zoological Bibliography_, 2 (4): 143–150. https://www.biodiversitylibrary.org/page/54037893
   
 For additional (but summarized) information on the publication series of the Natural History Museum in Vienna, see: Gaal, S. & E. Vitek (1998): Die Publikationsreihen des Naturhistorischen Museums in Wien. _Annalen des Naturhistorischen Museums in Wien_, 100B: 11–14. http://verlag.nhm-wien.ac.at/pdfs/100B_011014_Gaal.pdf
@@ -132,6 +133,7 @@ Cowan, C. F. (1969): Notes on Griffith's Animal Kingdom of Cuvier (1824-1835). _
   
 **Lunds universitets årsskrift, n. f., avd. 2**: The articles in the Lunds universitets årsskrift, n. f., bear two parallel numbering systems, one for the volumes of the årsskrift and one for the volumes of the “Kungl. Fysiografiska sällskapets handlingar, ny följd”. Exact printing dates of the numbers (articles) are recorded on the last page. Those printing dates are used as a proxy (earliest date) for publication dates.  
   
+## N-Z
 **Occasional Papers of the Museum of Zoology, University of Michigan**: The Occasional Papers were issued separately to libraries and specialists, and, when a sufficient number of pages were printed to make a volume, a title page, table of contents, and index were supplied to libraries and individuals on the mailing list for the entire series. The articles are "numbers", and each bear an exact date on the first page. See example for number 97 at [BHL](https://www.biodiversitylibrary.org/page/13902269).  
   
 **Pomona College Journal of Entomology**: The numbers of each volume bear a date down to month on the cover page. See example for volume 4, number 1 at [BHL](https://www.biodiversitylibrary.org/page/8204626). The first text page of the volume also bears a month/year date. See example for volume 4, number 1, page 649 at [BHL](https://www.biodiversitylibrary.org/page/8204628).  
