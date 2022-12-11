@@ -33,7 +33,7 @@ ICZN (1999): International Code of Zoological Nomenclature. 4th Edition. The Int
 ICZN (2012): Amendment of Articles 8, 9, 10, 21 and 78 of the International Code of Zoological Nomenclature to expand and refine methods of publication. _ZooKeys_, 219: 1-10. https://doi.org/10.3897/zookeys.219.3944 Also published in [Zootaxa](https://www.mapress.com/zootaxa/2012/f/zt03450p007.pdf).  
 Krell, F.-T. (2013): Open-access journals are now open for discoveries of new plants and animals. _European Science Editing_, 39 (1): 11-12. http://europeanscienceediting.org.uk/articles/open-access-journals-are-now-open-for-discoveries-of-new-plants-and-animals/  
   
-_Last updated: 20.xi.2022_
+_Last updated: 11.xii.2022_
   
   
 **List of resources:**  
@@ -133,6 +133,8 @@ Cowan, C. F. (1969): Notes on Griffith's Animal Kingdom of Cuvier (1824-1835). _
 **Lunds universitets årsskrift, n. f., avd. 2**: The articles in the Lunds universitets årsskrift, n. f., bear two parallel numbering systems, one for the volumes of the årsskrift and one for the volumes of the “Kungl. Fysiografiska sällskapets handlingar, ny följd”. Exact printing dates of the numbers (articles) are recorded on the last page. Those printing dates are used as a proxy (earliest date) for publication dates.  
   
 **Occasional Papers of the Museum of Zoology, University of Michigan**: The Occasional Papers were issued separately to libraries and specialists, and, when a sufficient number of pages were printed to make a volume, a title page, table of contents, and index were supplied to libraries and individuals on the mailing list for the entire series. The articles are "numbers", and each bear an exact date on the first page. See example for number 97 at [BHL](https://www.biodiversitylibrary.org/page/13902269).  
+  
+**Pomona College Journal of Entomology**: The numbers of each volume bear a date down to month on the cover page. See example for volume 4, number 1 at [BHL](https://www.biodiversitylibrary.org/page/8204626). The first text page of the volume also bears a month/year date. See example for volume 4, number 1, page 649 at [BHL](https://www.biodiversitylibrary.org/page/8204628).  
   
 **Proceedings of the Academy of Natural Sciences of Philadelphia**: See Nolan, E. J. & W. J. Fox (1913): Dates of publication. Pp. vii– xiv. In: Nolan, E. J. (Ed.). _An index to the scientific contents of the Journal and Proceedings of the Academy of Natural Sciences of Philadelphia. Published in commemoration of the centenary of the Academy, March 21, 1912_. The Academy of Natural Sciences, Philadelphia. xiv + 1419 pp. https://www.biodiversitylibrary.org/bibliography/37897  
   
