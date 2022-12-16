@@ -54,3 +54,7 @@ National University Singapore, Singapore. 29 pp. Uploaded 12 Jun.2013. http://rm
 ### **Georgia**  
 * **2020**. Kokhia MS, Golovatch SI. Diversity and distribution of the millipedes (Diplopoda) of Georgia, Caucasus. In: Korsós Z, Dányi L (Eds) Proceedings of the 18th International Congress of Myriapodology, Budapest, Hungary. _ZooKeys_, 930: 199-219. https://doi.org/10.3897/zookeys.930.47490  
 * **2018**. Kokhia MS, Golovatch SI. A checklist of the millipedes of Georgia, Caucasus (Diplopoda). In: Stoev P, Edgecombe GD (Eds) Proceedings of the 17th International Congress of Myriapodology, Krabi, Thailand. _ZooKeys_, 741: 35-48. https://doi.org/10.3897/zookeys.741.20042  
+  
+## **Europe**  
+### **Bulgaria**  
+* **2017**. Bachvarova D, Vagalinski B, Doichinov A, Stoev P. New records of millipedes and centipedes from Bulgaria, with an annotated checklist of the Bulgarian myriapods. _Zootaxa_, 4263 (3):507-526. https://doi.org/10.11646/zootaxa.4263.3.4
