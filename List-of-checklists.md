@@ -57,4 +57,9 @@ National University Singapore, Singapore. 29 pp. Uploaded 12 Jun.2013. http://rm
   
 ## **Europe**  
 ### **Bulgaria**  
-* **2017**. Bachvarova D, Vagalinski B, Doichinov A, Stoev P. New records of millipedes and centipedes from Bulgaria, with an annotated checklist of the Bulgarian myriapods. _Zootaxa_, 4263 (3):507-526. https://doi.org/10.11646/zootaxa.4263.3.4
+* **2017**. Bachvarova D, Vagalinski B, Doichinov A, Stoev P. New records of millipedes and centipedes from Bulgaria, with an annotated checklist of the Bulgarian myriapods. _Zootaxa_, 4263 (3):507-526. https://doi.org/10.11646/zootaxa.4263.3.4  
+  
+### **The Nordics: Denmark, Norway, Sweden, Finland**  
+* **2013**. Andersson, G., Djursvoll, P., and Scheller, U. En uppdatering av “Katalog över Nordens mångfotingar”. [An update of “Catalogue of myriapoda in the Nordic countries”]. _Entomologisk Tidskrift_, 134 (3): 149-152. https://www.sef.nu/download/entomologisk_tidskrift/et_vol_134,_2013/ET2013%20149-152.pdf  
+* **2008**. Andersson, G., Djursvoll, P. and Scheller, U. Katalog över Nordens mångfotingar [Catalogue of myriapoda in the Nordic countries]. _Entomologisk Tidskrift_, 129 (3): 173-190. https://www.sef.nu/download/entomologisk_tidskrift/et_2008/ET2008%20sid173_190.pdf  
+* **2005**. Andersson, G., Meidell, B. A., Scheller, U., Winqvist, J.-Å., Osterkamp Madsen, M., Djursvoll, P., Budd, G., and Gärdenfors, U. Nationalnyckeln till Sveriges flora och fauna. Mångfotingar. Myriapoda. ArtDatabanken, SLU, Uppsala. 351 pp.
