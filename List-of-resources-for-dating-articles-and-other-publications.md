@@ -33,7 +33,7 @@ ICZN (1999): International Code of Zoological Nomenclature. 4th Edition. The Int
 ICZN (2012): Amendment of Articles 8, 9, 10, 21 and 78 of the International Code of Zoological Nomenclature to expand and refine methods of publication. _ZooKeys_, 219: 1-10. https://doi.org/10.3897/zookeys.219.3944 Also published in [Zootaxa](https://www.mapress.com/zootaxa/2012/f/zt03450p007.pdf).  
 Krell, F.-T. (2013): Open-access journals are now open for discoveries of new plants and animals. _European Science Editing_, 39 (1): 11-12. http://europeanscienceediting.org.uk/articles/open-access-journals-are-now-open-for-discoveries-of-new-plants-and-animals/  
   
-_Last updated: 11.xii.2022_
+_Last updated: 20.xii.2022_
   
   
 # **List of resources:**  
@@ -119,7 +119,7 @@ Nagel, P. & Grieder, L. (2019): Herrich-Schäffer’s Deutschlands Insecten ... 
   
 **Journal of the Academy of Natural Sciences of Philadelphia**: See Nolan, E. J. & W. J. Fox (1913): Dates of publication. Pp. vii– xiv. In: Nolan, E. J. (Ed.). _An index to the scientific contents of the Journal and Proceedings of the Academy of Natural Sciences of Philadelphia. Published in commemoration of the centenary of the Academy, March 21, 1912_. The Academy of Natural Sciences, Philadelphia. xiv + 1419 pp. https://www.biodiversitylibrary.org/bibliography/37897  
   
-**Journal of the Linnean Society of London (Zoology)**: Exact publication dates of the numbers (including pagination) composing a volume are recorded on a dedicated page of said volume. See dating page for volume 24 at [BHL](https://www.biodiversitylibrary.org/page/31652422).  
+**Journal of the Proceedings of the Linnean Society (Zoology)**: Not to be confused with the Proceedings of the Linnean Society of London, from which it stemmed. Continued by The Journal of the Linnean Society (Zoology). See Kappel (1896: [v](https://www.biodiversitylibrary.org/page/31590265)-vi) for publication dates from 1.iii.1856 to 5.xii.1865.  
   
 **Le Règne Animal**: Much has been written on the publication dates of the first and subsequent editions of "Le Règne Animal distribué d'après son organisation, pour servir de base a l'histoire naturelle des animaux et d'introduction a l'anatomie comparée" published by Georges Cuvier.  
 On the first edition (Cuvier's edition):  
@@ -144,6 +144,10 @@ Cowan, C. F. (1969): Notes on Griffith's Animal Kingdom of Cuvier (1824-1835). _
   
 **Proceedings of the Entomological Society of Washington**: Exact publication dates (mailing dates) are printed on the back cover page of each issue. See example for volume 79, issue 3 (for July 1977, mailed August 5, 1977) at [BHL](https://www.biodiversitylibrary.org/page/16301728).  
   
+**Proceedings of the Linnean Society of London**: See Jackson (1888: [v](https://www.biodiversitylibrary.org/page/60812664), vii) for publication dates from 9.iii.1839 to 10.x.1886. See Kappel (1896: [v](https://www.biodiversitylibrary.org/page/31590265), vii-viii) for publication dates from 9.iii.1839 to viii.1891.  
+Jackson, B. D. (1888): General index to the first twenty volumes of the Journal (Botany), and the botanical portion of the Proceedings, November 1838 to June 1886, of the Linnean Society. Taylor & Francis, London, vii + 428 pp. https://www.biodiversitylibrary.org/item/291945  
+Kappel, A. W. (1896): General index to the first twenty volumes of the Journal (Zoology), and the zoological portion of the Proceedings, November 1838 to 1890, of the Linnean Society. Taylor & Francis, London, viii + 437. https://www.biodiversitylibrary.org/item/98560  
+  
 **Proceedings of the United States National Museum**: Exact publication dates are recorded in the table of contents of the respective volume. See an article dated as "January 27, 1960" at [BHL](https://www.biodiversitylibrary.org/page/7304211). For dates of early preprints see: Blackwelder, R. E. (1952): Preprints of Proc. U.S. National Museum, 1890-1897. _Systematic Zoology_, 1 (2): 86-89. https://doi.org/10.2307/2411369  
   
 **Proceedings of the Zoological Society of London**: The publication dates by Duncan (1937) were further assessed by Dickinson (2005).  
@@ -165,6 +169,8 @@ Dickinson, E.C. (2005), The _Proceedings of the Zoological Society of London_, 1
 **The Canadian Entomologist**: Publication dates down to month are shown on the first page of each number. See example for volume 41, number 1 at [BHL](https://www.biodiversitylibrary.org/page/3073617). Month and year are also printed at the foot of the page where each article starts.  
   
 **The Entomologist's Record and Journal of Variation, New Series**: Publication dates down to day are shown at the top right corner of even pages. See example for volume 58, number 12 at [BHL](https://www.biodiversitylibrary.org/page/30077592). Numbers of volume 58 are regularly dated, as the 15th of each month.  
+  
+**The Journal of the Linnean Society (Zoology)**: Preceded by the Journal of the Proceedings of the Linnean Society (Zoology). See Kappel (1896: [vi](https://www.biodiversitylibrary.org/page/31590266)-vii) for publication dates from 30.iv.1866 to 31.vii.1890. Later exact publication dates of the numbers (including pagination) composing a volume are recorded on a dedicated page of said volume. See dating page for volume 24 (1891-1894) at [BHL](https://www.biodiversitylibrary.org/page/31652422).  
   
 **Transactions of the Entomological Society of London**: Exact publication dates from 7th November 1834 to 30th January 1896 were recorded by Wheeler (1912). Since the beginning of the year 1896 each part has borne the month and day of publication, and with very few exceptions these may be taken as correct. The three cases of more important discrepancy (Vol. for 1900, Part 3; Vol. for 1903, Part 2; Vol. for 1907, Part 5) were also clarified by Wheeler (1912: 764, Appendix C). See: Wheeler, G. (1912): On the dates of the publications of the Entomological Society of London. _Transactions of the Royal Entomological Society of London_, 59 (4): 750-767. https://doi.org/10.1111/j.1365-2311.1912.tb02207.x  
   
