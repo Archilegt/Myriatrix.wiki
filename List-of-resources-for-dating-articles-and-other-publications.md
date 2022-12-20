@@ -119,7 +119,7 @@ Nagel, P. & Grieder, L. (2019): Herrich-Schäffer’s Deutschlands Insecten ... 
   
 **Journal of the Academy of Natural Sciences of Philadelphia**: See Nolan, E. J. & W. J. Fox (1913): Dates of publication. Pp. vii– xiv. In: Nolan, E. J. (Ed.). _An index to the scientific contents of the Journal and Proceedings of the Academy of Natural Sciences of Philadelphia. Published in commemoration of the centenary of the Academy, March 21, 1912_. The Academy of Natural Sciences, Philadelphia. xiv + 1419 pp. https://www.biodiversitylibrary.org/bibliography/37897  
   
-**Journal of the Proceedings of the Linnean Society (Zoology)**: Not to be confused with the Proceedings of the Linnean Society of London, from which it stemmed. Continued by The Journal of the Linnean Society (Zoology). See Kappel (1896: [v](https://www.biodiversitylibrary.org/page/31590265)-vi) for publication dates from 1.iii.1856 to 5.xii.1865.  
+**Journal of the Proceedings of the Linnean Society (Zoology)**: Not to be confused with the Proceedings of the Linnean Society of London, from which it stemmed. Succeeded by The Journal of the Linnean Society (Zoology). See Kappel (1896: [v](https://www.biodiversitylibrary.org/page/31590265)-vi) for publication dates from 1.iii.1856 to 5.xii.1865.  
   
 **Le Règne Animal**: Much has been written on the publication dates of the first and subsequent editions of "Le Règne Animal distribué d'après son organisation, pour servir de base a l'histoire naturelle des animaux et d'introduction a l'anatomie comparée" published by Georges Cuvier.  
 On the first edition (Cuvier's edition):  
