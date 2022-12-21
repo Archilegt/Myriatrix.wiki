@@ -33,7 +33,7 @@ ICZN (1999): International Code of Zoological Nomenclature. 4th Edition. The Int
 ICZN (2012): Amendment of Articles 8, 9, 10, 21 and 78 of the International Code of Zoological Nomenclature to expand and refine methods of publication. _ZooKeys_, 219: 1-10. https://doi.org/10.3897/zookeys.219.3944 Also published in [Zootaxa](https://www.mapress.com/zootaxa/2012/f/zt03450p007.pdf).  
 Krell, F.-T. (2013): Open-access journals are now open for discoveries of new plants and animals. _European Science Editing_, 39 (1): 11-12. http://europeanscienceediting.org.uk/articles/open-access-journals-are-now-open-for-discoveries-of-new-plants-and-animals/  
   
-_Last updated: 20.xii.2022_
+_Last updated: 21.xii.2022_
   
   
 # **List of resources:**  
@@ -164,7 +164,7 @@ Dickinson, E.C. (2005), The _Proceedings of the Zoological Society of London_, 1
   
 **Senckenbergiana biologica**: A list showing all publications and publication dates from volume 73 (1994) to volume 88 (2008) (inverted chronologically, the most recent volume at the top), is available at the [Saturnia website](http://www.saturnia.de/senck-biol/sebio-cont.htm).  
   
-**The American Naturalist**: The numbers are dated down to month on the cover page and also at the top of the internal pages. See cover page for volume 29, number 348, published in December 1895, at the BHL (https://www.biodiversitylibrary.org/page/41521301).  
+**The American Naturalist**: The numbers around 1869-1870 are dated down to month on the cover page. See cover page for volume 3, number 2, published in April 1969, at the [BHL](https://www.biodiversitylibrary.org/page/41206787). The numbers around 1895 are dated down to month on the cover page and also at the top of the internal pages. See cover page for volume 29, number 348, published in December 1895, at the BHL (https://www.biodiversitylibrary.org/page/41521301).  
   
 **The Canadian Entomologist**: Publication dates down to month are shown on the first page of each number. See example for volume 41, number 1 at [BHL](https://www.biodiversitylibrary.org/page/3073617). Month and year are also printed at the foot of the page where each article starts.  
   
