@@ -1,6 +1,6 @@
 Currently a dump list on methods and recommendations related to research on Myriapoda and Onychophora.  
 
-_Last updated: 30.xi.2022_  
+_Last updated: 26.xii.2022_  
   
   
   
@@ -28,6 +28,7 @@ Koponen, S., Rinne, V., and Clayhills, T. (1997): Arthropods on oak branches in 
 ## **Preparation techniques**  
 * Hüther mixture: An embedding medium developed by Hüther, W. (1993): Sammel- und Präparationsmethoden für Bodenarthropoden. _Abhandlungen und Berichte des Naturkundemuseums Görlitz_, 66 (6): 1-11.  
 * SEM specimen holder, see Pohl H. (2010): A scanning electron microscopy specimen holder for viewing different angles of a single specimen. _Microscopy Research and Technique_, 73 (12): 1073-1076. https://doi.org/10.1002/jemt.20835  
+* Directions for preserving Myriapoda for Cabinets, see [p. 409](https://www.biodiversitylibrary.org/page/37187666) in Leach, W. E. (1814): Crustaceology. Brewster’s Edinburgh Encyclopaedia, 7 (2): 383-437. https://www.biodiversitylibrary.org/page/37187639  
   
 ## **Standardized terminology**  
 Bonato L, Edgecombe G, Lewis J, Minelli A, Pereira L, Shelley R, Zapparoli M (2010): A common terminology for the external anatomy of centipedes (Chilopoda). _ZooKeys_, 69: 17-51. https://doi.org/10.3897/zookeys.69.737  
