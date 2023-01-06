@@ -9,6 +9,9 @@ Last updated: _6.i.2023_
 * **Finland**  
 The Finnish Biodiversity Information Facility (FinBIF) maintains the online portal Laji.fi, which includes a [taxonomic backbone on Myriapoda](https://laji.fi/en/taxon/MX.211495?showTree=true).  
   
+* **Iceland**  
+The Icelandic Institute of Natural History (IINH) maintains an online list of Biota, which includes a [taxonomic backbone on Myriapoda](https://www.ni.is/is/leit-i-biota?kingdom_group_keyword=%22D%C3%BDr+%28Animalia%29%22&taxon_tag_keyword=%22P%C3%B6ddur%22&phylum_group.keyword=%22Fj%C3%B6lf%C3%A6tlur+%28Myriapoda%29%22).  
+  
 * **Norway**  
 The Ministry of Climate and the Environment funds the independent agency Artsdatabanken, which includes a [taxonomic backbone on Myriapoda](https://artsdatabanken.no/taxon/Myriapoda/128959).  
   
