@@ -7,4 +7,7 @@ Last updated: _6.i.2023_
   
 
 * **Finland**  
-The Finnish Biodiversity Information Facility (FinBIF) maintains the online portal Laji.fi, which includes a [taxonomic backbone on Myriapoda](https://laji.fi/en/taxon/MX.211495?showTree=true).
+The Finnish Biodiversity Information Facility (FinBIF) maintains the online portal Laji.fi, which includes a [taxonomic backbone on Myriapoda](https://laji.fi/en/taxon/MX.211495?showTree=true).  
+  
+* **Sweden**  
+The SLU Swedish Species Information Centre maintains the web service Artfakta, which includes a [taxonomic backbone on Myriapoda](https://artfakta.se/artbestamning/taxon/myriapoda-4000067).
