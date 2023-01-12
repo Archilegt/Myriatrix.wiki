@@ -1,6 +1,6 @@
 The scope of the list is from phylum-rank names down to family-rank names (including subfamilies and tribes). The aim is to stabilize authorship (e.g., Author, year) of names in the higher classification of Onychophora and Myriapoda. Taxonomic ranks are included for providing context and guidance, but this list is not meant to support any hypothesis of classification.  
 
-_Last updated: 11.xii.2022_  
+_Last updated: 12.i.2023_  
 
 # Phylum Onychophora Grube, 1850  
   
@@ -8,7 +8,7 @@ _Last updated: 11.xii.2022_
   
   
   
-# Subphylum Myriapoda Latreille, 1796  
+# Subphylum Myriapoda Latreille, 1797  
 ## &nbsp;Class Chilopoda Latreille, 1816  
 &nbsp;Subclass Notostigmophora Verhoeff, 1901  
 &nbsp;&nbsp;Order Scutigeromorpha Pocock, 1895  
