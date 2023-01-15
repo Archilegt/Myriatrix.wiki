@@ -1,6 +1,6 @@
 The scope of the list is from phylum-rank names down to family-rank names (including subfamilies and tribes). The aim is to stabilize authorship (e.g., Author, year) of names in the higher classification of Onychophora and Myriapoda. Taxonomic ranks are included for providing context and guidance, but this list is not meant to support any hypothesis of classification.  
 
-_Last updated: 12.i.2023_  
+_Last updated: 15.i.2023_  
 
 # Phylum Onychophora Grube, 1850  
   
@@ -79,6 +79,9 @@ _Last updated: 12.i.2023_
 &nbsp;&nbsp;&nbsp;(original name Family Polydesmides Leach, 1816; non Suborder Polydesmoidea Pocock, 1887)  
 &nbsp;&nbsp;&nbsp;&nbsp;Family Polydesmidae Leach, 1816  
 &nbsp;&nbsp;&nbsp;&nbsp;(original name Family Polydesmides Leach, 1816; non Suborder Polydesmoidea Pocock, 1887)  
+  
+&nbsp;Order Chordeumatida  
+&nbsp;&nbsp;&nbsp;&nbsp;Family Vandeleumatidae Mauriès, 1971  
 
 ## &nbsp;Class Pauropoda Lubbock, 1868  
 &nbsp;&nbsp;Family Pauropodidae Lubbock, 1868  
