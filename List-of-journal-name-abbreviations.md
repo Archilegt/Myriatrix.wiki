@@ -8,3 +8,4 @@ Several journal name abbreviations and their corresponding journal names can be 
   
 Bulletin de la Société d'histoire naturelle de Toulouse ([ISSN: 0758-4113](https://portal.issn.org/resource/ISSN/0758-4113))  
 https://www.shnt.fr/bulletin.html  
+Bull. Soc. Hist. Nat. Toulouse  
