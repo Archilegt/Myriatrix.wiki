@@ -1,5 +1,10 @@
 A running list for journal name abbreviations and their corresponding journal names.  
   
-_Last updated: 22.i.2022_  
+_Last updated: 16.i.2023_  
   
-Several journal name abbreviations and their corresponding journal names can be found at https://shark-references.com/post/49
+Several journal name abbreviations and their corresponding journal names can be found at https://shark-references.com/post/49  
+
+  
+  
+Bulletin de la Société d'histoire naturelle de Toulouse ([ISSN: 0758-4113](https://portal.issn.org/resource/ISSN/0758-4113))  
+https://www.shnt.fr/bulletin.html  
