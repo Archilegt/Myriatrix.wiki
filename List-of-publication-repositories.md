@@ -1,6 +1,6 @@
 This alphabetical list of online repositories is intended as an aid in the search for free online versions of publications on Onychophora and Myriapoda.  
   
-_Last updated: 16.i.2023_  
+_Last updated: 17.i.2023_  
   
 **ALO - Austrian Literature Online**  
 http://www.literature.at/default.alo  
@@ -25,6 +25,10 @@ While not a repository on itself, this evolving tool provides both keyword and s
 **BUGZ - Bibliography of New Zealand Terrestrial Invertebrates**  
 http://www.bugz.org.nz/WebForms/about.aspx  
 Full-text electronic archive of the Bibliography of New Zealand Terrestrial Invertebrates 1775-1993. It contains a literature database of 16,080 articles on the terrestrial invertebrates of New Zealand, published between 1775 and 1993 and provides full-text indexing of the more than 200,000 pages of text scanned from the articles of the BUGS bibliography.  
+  
+**Digital Repository of Scientific Institutes (RCIN)**  
+https://rcin.org.pl/dlibra  
+The Digital Repository of Scientific Institutes (RCIN) was established in 2010 as a result of a bottom-up initiative of Polish institutes. It contains Myriapoda literature, including installments with preserved cover pages and important bibliographical information, for example: "DR H. G. BRONN’S Klassen und Ordnungen des TIER-REICHS wissenschaftlich dargestellt in Wort und Bild. Fünfter Band Arthropoda II. Abteilung: Myriapoda Bearbeitet von Dr. K. W.Verhoeff in Pasing 100. Lieferung. Seite 539 bis 666" (https://rcin.org.pl/Content/87874/s3962_1925_100-101.pdf).  
   
 **Entomologische Bibliothek - Senckenberg Deutsches Entomologisches Institut**  
 https://www.senckenberg.de/de/institute/sdei/informationszentrum-entomologie/entomologische-bibliothek/#content-0003_3  
