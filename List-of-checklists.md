@@ -1,7 +1,7 @@
 This is a running list on checklists of Myriapoda and Onychophora at country or regional levels. It is meant to be organized by region, country, and year, with the most recent checklist immediately below the name of the region or country.  
 Acknowledgements:  
 Recent checklists of Diplopoda from Cambodia, India, Laos, Myanmar, Thailand, and Vietnam were brought to my attention by [Dr. Parin Jirapatrasilp](http://www.wikidata.org/entity/Q27881497).  
-_Last updated: 17.xii.2022_  
+_Last updated: 20.i.2023_  
   
 ## **North America**  
 ### **Canada**  
@@ -62,4 +62,9 @@ National University Singapore, Singapore. 29 pp. Uploaded 12 Jun.2013. http://rm
 ### **The Nordics: Denmark, Norway, Sweden, Finland**  
 * **2013**. Andersson, G., Djursvoll, P., and Scheller, U. En uppdatering av “Katalog över Nordens mångfotingar”. [An update of “Catalogue of myriapoda in the Nordic countries”]. _Entomologisk Tidskrift_, 134 (3): 149-152. https://www.sef.nu/download/entomologisk_tidskrift/et_vol_134,_2013/ET2013%20149-152.pdf  
 * **2008**. Andersson, G., Djursvoll, P. and Scheller, U. Katalog över Nordens mångfotingar [Catalogue of myriapoda in the Nordic countries]. _Entomologisk Tidskrift_, 129 (3): 173-190. https://www.sef.nu/download/entomologisk_tidskrift/et_2008/ET2008%20sid173_190.pdf  
-* **2005**. Andersson, G., Meidell, B. A., Scheller, U., Winqvist, J.-Å., Osterkamp Madsen, M., Djursvoll, P., Budd, G., and Gärdenfors, U. Nationalnyckeln till Sveriges flora och fauna. Mångfotingar. Myriapoda. ArtDatabanken, SLU, Uppsala. 351 pp.
+* **2005**. Andersson, G., Meidell, B. A., Scheller, U., Winqvist, J.-Å., Osterkamp Madsen, M., Djursvoll, P., Budd, G., and Gärdenfors, U. Nationalnyckeln till Sveriges flora och fauna. Mångfotingar. Myriapoda. ArtDatabanken, SLU, Uppsala. 351 pp.  
+  
+## **Pacific Ocean**  
+### **French Polynesia**  
+* **1935**. Silvestri, F. A further report on Marquesan Myriopoda. _Bernice P. Bishop Museum Bulletin_, 142 (1): 3-11. [Pacific Entomological Survey Publication 8: Marquesan Insects–III] https://www.biodiversitylibrary.org/page/44562466 [Also at: http://hbs.bishopmuseum.org/pubs-online/pdf/bull142-3.pdf]  
+* **1934**. Silvestri, F. Myriopoda from the Society Islands. _Bernice P. Bishop Museum Bulletin_, 113 (28): 131-134. [Pacific Entomological survey Publication 6: Society Islands Insects] http://hbs.bishopmuseum.org/pubs-online/pdf/bull113-131.pdf  
