@@ -1,6 +1,6 @@
 This alphabetical list of online repositories is intended as an aid in the search for free online versions of publications on Onychophora and Myriapoda.  
   
-_Last updated: 17.i.2023_  
+_Last updated: 20.i.2023_  
   
 **ALO - Austrian Literature Online**  
 http://www.literature.at/default.alo  
@@ -22,6 +22,10 @@ A database linking taxonomic names to their original descriptions, to taxa, and 
 https://biofid.de/en/search/  
 While not a repository on itself, this evolving tool provides both keyword and semantic search of corpora such as the Digital Collection Biology (https://sammlungen.ub.uni-frankfurt.de/biologie/nav/index/all) of the Goethe Universitätsbibliothek and title data from BHL and Zobodat.  
   
+**Bishop Museum Publications**  
+hbs.bishopmuseum.org/pubs-online/index.html  
+Bishop Museum [Bulletins](http://hbs.bishopmuseum.org/pubs-online/bpbm-bulletins.html), [Memoirs](http://hbs.bishopmuseum.org/pubs-online/bpbm-memoirs.html), [Special Publications](http://hbs.bishopmuseum.org/pubs-online/bpbm-sp.html), [Occasional Papers](http://hbs.bishopmuseum.org/pubs-online/bmop.html), [Pacific Insects](http://hbs.bishopmuseum.org/pi/), [Pacific Insects Monographs](http://hbs.bishopmuseum.org/pim/), [Insects of Micronesia](http://hbs.bishopmuseum.org/pubs-online/iom.html), and the [Pacific Entomological Survey](http://hbs.bishopmuseum.org/pubs-online/pes.html) are conveniently presented and annotated, including notes on publication of volumes and articles. Some PDFs are available for download, including articles from known myriapodologists such as Silvestri and Rémy. The site is usually inaccessible from outside the USA but can be accessed through a VPN with a suitable location.  
+
 **BUGZ - Bibliography of New Zealand Terrestrial Invertebrates**  
 http://www.bugz.org.nz/WebForms/about.aspx  
 Full-text electronic archive of the Bibliography of New Zealand Terrestrial Invertebrates 1775-1993. It contains a literature database of 16,080 articles on the terrestrial invertebrates of New Zealand, published between 1775 and 1993 and provides full-text indexing of the more than 200,000 pages of text scanned from the articles of the BUGS bibliography.  
