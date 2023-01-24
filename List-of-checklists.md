@@ -16,6 +16,12 @@ _Last updated: 20.i.2023_
 ### **Dominican Republic**  
 * **2018**. Martínez-Muñoz, C. A., & Perez-Gelabert, D. E. Lista anotada de los ciempiés (Chilopoda) de la Hispaniola. _Novitates Caribaea_, 12: 74–101. https://doi.org/10.33800/nc.v0i12.86  
   
+## **South America**  
+### **Colombia**  
+* **2014**. Chagas-Jr. A, Chaparro E, Galvis Jiménez S, Triana Triana HD, Flórez D. E, Sícoli Seoane JC. The centipedes (Arthropoda, Myriapoda, Chilopoda) from Colombia: Part I.  Scutigeromorpha  and  Scolopendromorpha. _Zootaxa_, 3779 (2): 133–156. https://doi.org/10.11646/zootaxa.3779.2.2  
+### **Ecuador**  
+* **1992**. Shear WA, Peck SB. Centipeds (Chilopoda) and Symphyla of the Galápagos Islands, Ecuador. _Canadian Journal of Zoology_, 70 (11): 2260-2274. [Contribution No. 458 from the Charles Darwin Foundation] https://doi.org/10.1139/z92-303  
+  
 ## **Africa**  
 ### **Cameroon**  
 * **2020**. Mbenoun Masse PS and SD Makon. An updated checklist of the Centipedes (Myriapoda Chilopoda) of Cameroon, with new distribution records. _Biodiversity Journal_, 11 (3): 671-678. https://doi.org/10.31396/Biodiv.Jour.2020.11.3.671.678  
