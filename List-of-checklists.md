@@ -29,6 +29,9 @@ _Last updated: 24.i.2023_
 ### **Tanzania**  
 * **2016**. Enghoff H., Hoffman, R. L., Howell, K. M. Checklist of the millipedes (Diplopoda) of Tanzania. _Journal of East African Natural History_, 105 (1): 51-113. https://doi.org/10.2982/028.105.0103  
   
+## **Indian Ocean**  
+* **2010**. Bonato L, Minelli A. The geophilomorph centipedes of the Seychelles (Chilopoda: Geophilomorpha). _Phelsuma_, 18: 9-38. https://www.researchgate.net/publication/267233512  
+  
 ## **Asia**  
 ### **Cambodia**  
 * **2015**. Likhitrakarn N., Golovatch S. I., Panha S. A checklist of the millipedes (Diplopoda) of Cambodia. _Zootaxa_, 3973 (1): 175-184. https://doi.org/10.11646/zootaxa.3973.1.7  
