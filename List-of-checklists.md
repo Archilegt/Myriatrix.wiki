@@ -19,6 +19,7 @@ _Last updated: 24.i.2023_
 ## **South America**  
 ### **Colombia**  
 * **2014**. Chagas-Jr. A, Chaparro E, Galvis Jiménez S, Triana Triana HD, Flórez D. E, Sícoli Seoane JC. The centipedes (Arthropoda, Myriapoda, Chilopoda) from Colombia: Part I.  Scutigeromorpha  and  Scolopendromorpha. _Zootaxa_, 3779 (2): 133–156. https://doi.org/10.11646/zootaxa.3779.2.2  
+  
 ### **Ecuador**  
 * **1992**. Shear WA, Peck SB. Centipeds (Chilopoda) and Symphyla of the Galápagos Islands, Ecuador. _Canadian Journal of Zoology_, 70 (11): 2260-2274. [Contribution No. 458 from the Charles Darwin Foundation] https://doi.org/10.1139/z92-303  
   
@@ -30,6 +31,13 @@ _Last updated: 24.i.2023_
 * **2016**. Enghoff H., Hoffman, R. L., Howell, K. M. Checklist of the millipedes (Diplopoda) of Tanzania. _Journal of East African Natural History_, 105 (1): 51-113. https://doi.org/10.2982/028.105.0103  
   
 ## **Indian Ocean**  
+### **Christmas Island**  
+* **2014**. Waldock JM, Lewis JGE. Recent collections of centipedes from Christmas Island (Myriapoda: Chilopoda). _The Raffles Bulletin of Zoology Supplement_, 30: 71–80. https://lkcnhm.nus.edu.sg/wp-content/uploads/sites/10/app/uploads/2017/06/S30_C11_71_80.pdf  
+  
+### **Mauritius**  
+* **2002**. Lewis JGE. The scolopendromorph centipedes of Mauritius and Rodrigues and their adjacent islets (Chilopoda: Scolopendromorpha). _Journal of Natural History_, 36 (1): 79–106. https://doi.org/10.1080/00222930110098508  
+  
+### **Seychelles**  
 * **2010**. Bonato L, Minelli A. The geophilomorph centipedes of the Seychelles (Chilopoda: Geophilomorpha). _Phelsuma_, 18: 9-38. https://www.researchgate.net/publication/267233512  
   
 ## **Asia**  
