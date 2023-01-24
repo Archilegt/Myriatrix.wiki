@@ -82,8 +82,11 @@ National University Singapore, Singapore. 29 pp. Uploaded 12 Jun.2013. http://rm
 * **2008**. Andersson, G., Djursvoll, P. and Scheller, U. Katalog över Nordens mångfotingar [Catalogue of myriapoda in the Nordic countries]. _Entomologisk Tidskrift_, 129 (3): 173-190. https://www.sef.nu/download/entomologisk_tidskrift/et_2008/ET2008%20sid173_190.pdf  
 * **2005**. Andersson, G., Meidell, B. A., Scheller, U., Winqvist, J.-Å., Osterkamp Madsen, M., Djursvoll, P., Budd, G., and Gärdenfors, U. Nationalnyckeln till Sveriges flora och fauna. Mångfotingar. Myriapoda. ArtDatabanken, SLU, Uppsala. 351 pp.  
   
-## **Pacific Ocean**  
+## **Oceania**  
+### **New Guinea**  
+* **2016**. Schileyko AA, Stoev PE. Scolopendromorpha of New Guinea and adjacent islands (Myriapoda, Chilopoda). _Zootaxa_, 4147 (3): 247-280. http://doi.org/10.11646/zootaxa.4147.3.3  
+  
 ### **French Polynesia**  
-* **2017**. Ramage T. Checklist of the terrestrial and freshwater arthropods of French Polynesia (Chelicerata; Myriapoda; Crustacea; Hexapoda). _Zoosystema_, 39 (2):213-225. https://doi.org/10.5252/z2017n2a3  
+* **2017**. Ramage T. Checklist of the terrestrial and freshwater arthropods of French Polynesia (Chelicerata; Myriapoda; Crustacea; Hexapoda). _Zoosystema_, 39 (2): 213-225. https://doi.org/10.5252/z2017n2a3  
 * **1935**. Silvestri, F. A further report on Marquesan Myriopoda. _Bernice P. Bishop Museum Bulletin_, 142 (1): 3-11. [Pacific Entomological Survey Publication 8: Marquesan Insects–III] https://www.biodiversitylibrary.org/page/44562466 [Also at: http://hbs.bishopmuseum.org/pubs-online/pdf/bull142-3.pdf]  
 * **1934**. Silvestri, F. Myriopoda from the Society Islands. _Bernice P. Bishop Museum Bulletin_, 113 (28): 131-134. [Pacific Entomological survey Publication 6: Society Islands Insects] http://hbs.bishopmuseum.org/pubs-online/pdf/bull113-131.pdf  
