@@ -1,7 +1,7 @@
 This is a running list on checklists of Myriapoda and Onychophora at country or regional levels. It is meant to be organized by region, country, and year, with the most recent checklist immediately below the name of the region or country.  
 Acknowledgements:  
 Recent checklists of Diplopoda from Cambodia, India, Laos, Myanmar, Thailand, and Vietnam were brought to my attention by [Dr. Parin Jirapatrasilp](http://www.wikidata.org/entity/Q27881497).  
-_Last updated: 20.i.2023_  
+_Last updated: 24.i.2023_  
   
 ## **North America**  
 ### **Canada**  
@@ -54,6 +54,7 @@ National University Singapore, Singapore. 29 pp. Uploaded 12 Jun.2013. http://rm
 * **2005**. Enghoff H. The millipedes of Thailand (Diplopoda). _Steenstrupia_, 29: 87-103. https://www.researchgate.net/publication/237344274  
   
 ### **Vietnam**  
+* **2013**. Tran BTT, LE SX, Nguyen AD. An annotated checklist of centipedes (Chilopoda) of Vietnam. _Zootaxa_, 3722 (2): 219-244. https://doi.org/10.11646/zootaxa.3722.2.6  
 * **2004**. Enghoff H, Golovatch SI, Nguyen AD. A review of the millipede fauna of Vietnam. _Arthropoda Selecta_, 13 (1-2): 29-43. https://kmkjournals.com/upload/PDF/ArthropodaSelecta/13/13_1%20029_043%20Enghoff%20Golov.pdf  
   
 ## **Asia/Europe**  
