@@ -84,5 +84,6 @@ National University Singapore, Singapore. 29 pp. Uploaded 12 Jun.2013. http://rm
   
 ## **Pacific Ocean**  
 ### **French Polynesia**  
+* **2017**. Ramage T. Checklist of the terrestrial and freshwater arthropods of French Polynesia (Chelicerata; Myriapoda; Crustacea; Hexapoda). _Zoosystema_, 39 (2):213-225. https://doi.org/10.5252/z2017n2a3  
 * **1935**. Silvestri, F. A further report on Marquesan Myriopoda. _Bernice P. Bishop Museum Bulletin_, 142 (1): 3-11. [Pacific Entomological Survey Publication 8: Marquesan Insects–III] https://www.biodiversitylibrary.org/page/44562466 [Also at: http://hbs.bishopmuseum.org/pubs-online/pdf/bull142-3.pdf]  
 * **1934**. Silvestri, F. Myriopoda from the Society Islands. _Bernice P. Bishop Museum Bulletin_, 113 (28): 131-134. [Pacific Entomological survey Publication 6: Society Islands Insects] http://hbs.bishopmuseum.org/pubs-online/pdf/bull113-131.pdf  
