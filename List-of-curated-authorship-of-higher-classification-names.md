@@ -1,6 +1,6 @@
 The scope of the list is from phylum-rank names down to family-rank names (including subfamilies and tribes). The aim is to stabilize authorship (e.g., Author, year) of names in the higher classification of Onychophora and Myriapoda. Taxonomic ranks are included for providing context and guidance, but this list is not meant to support any hypothesis of classification.  
 
-_Last updated: 15.i.2023_  
+_Last updated: 5.ii.2023_  
 
 # Phylum Onychophora Grube, 1850  
   
@@ -86,3 +86,8 @@ _Last updated: 15.i.2023_
 ## &nbsp;Class Pauropoda Lubbock, 1868  
 &nbsp;&nbsp;Family Pauropodidae Lubbock, 1868  
 &nbsp;&nbsp;&nbsp;Subfamily Pauropodinae Lubbock, 1868  
+  
+## &nbsp;Class Symphyla Ryder, 1880  
+&nbsp;&nbsp;Family Scolopendrellidae Newport, 1844  
+&nbsp;&nbsp;(original name Subfamily Scolopendrellidae Newport, 1844)  
+&nbsp;&nbsp;Family Scutigerellidae Bagnall, 1913  
