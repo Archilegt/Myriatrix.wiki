@@ -88,6 +88,6 @@ _Last updated: 5.ii.2023_
 &nbsp;&nbsp;&nbsp;Subfamily Pauropodinae Lubbock, 1868  
   
 ## &nbsp;Class Symphyla Ryder, 1880  
-&nbsp;&nbsp;Family Scolopendrellidae Newport, 1844  
+&nbsp;&nbsp;Family Scolopendrellinae Newport, 1844  
 &nbsp;&nbsp;(original name Subfamily Scolopendrellidae Newport, 1844)  
 &nbsp;&nbsp;Family Scutigerellidae Bagnall, 1913  
