@@ -33,7 +33,7 @@ ICZN (1999): International Code of Zoological Nomenclature. 4th Edition. The Int
 ICZN (2012): Amendment of Articles 8, 9, 10, 21 and 78 of the International Code of Zoological Nomenclature to expand and refine methods of publication. _ZooKeys_, 219: 1-10. https://doi.org/10.3897/zookeys.219.3944 Also published in [Zootaxa](https://www.mapress.com/zootaxa/2012/f/zt03450p007.pdf).  
 Krell, F.-T. (2013): Open-access journals are now open for discoveries of new plants and animals. _European Science Editing_, 39 (1): 11-12. http://europeanscienceediting.org.uk/articles/open-access-journals-are-now-open-for-discoveries-of-new-plants-and-animals/  
   
-_Last updated: 16.i.2023_
+_Last updated: 5.ii.2023_
   
   
 # **List of resources:**  
@@ -150,7 +150,7 @@ Cowan, C. F. (1969): Notes on Griffith's Animal Kingdom of Cuvier (1824-1835). _
 Jackson, B. D. (1888): General index to the first twenty volumes of the Journal (Botany), and the botanical portion of the Proceedings, November 1838 to June 1886, of the Linnean Society. Taylor & Francis, London, vii + 428 pp. https://www.biodiversitylibrary.org/item/291945  
 Kappel, A. W. (1896): General index to the first twenty volumes of the Journal (Zoology), and the zoological portion of the Proceedings, November 1838 to 1890, of the Linnean Society. Taylor & Francis, London, viii + 437. https://www.biodiversitylibrary.org/item/98560  
   
-**Proceedings of the United States National Museum**: Exact publication dates are recorded in the table of contents of the respective volume. See an article dated as "January 27, 1960" at [BHL](https://www.biodiversitylibrary.org/page/7304211). For dates of early preprints see: Blackwelder, R. E. (1952): Preprints of Proc. U.S. National Museum, 1890-1897. _Systematic Zoology_, 1 (2): 86-89. https://doi.org/10.2307/2411369  
+**Proceedings of the United States National Museum**: Exact publication dates are recorded in the table of contents of the respective volume. See an article dated as "January 27, 1960" at [BHL](https://www.biodiversitylibrary.org/page/7304211). For dates of early preprints see: Blackwelder, R. E. (1952): Preprints of Proc. U.S. National Museum, 1890-1897. _Systematic Zoology_, 1 (2): 86-89. https://doi.org/10.2307/2411369 (but no preprints on Myriapoda or Onychophora are mentioned)  
   
 **Proceedings of the Zoological Society of London**: The publication dates by Duncan (1937) were further assessed by Dickinson (2005).  
 Duncan, F.M. (1937): On the dates of publication of the Society’s ‘Proceedings,’ 1859–1926. With an appendix containing the dates of publication of 'Proceedings,' 1830–1858, compiled by the late F.H. Waterhouse, and of the ‘Transactions,’ 1833–1869, by the late Henry Peavot, originally published in P.Z.S. 1893, 1913. _Proceedings of the Zoological Society of London, (section A)_, 107: 71–84. https://doi.org/10.1111/j.1469-7998.1937.tb08500.x  
