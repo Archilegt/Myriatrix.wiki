@@ -1,6 +1,6 @@
 This is a running list on checklists of Myriapoda and Onychophora at country or regional levels. It is meant to be organized by region, country, and year, with the most recent checklist immediately below the name of the region or country.  
 Acknowledgements:  
-Recent checklists of Diplopoda from Cambodia, India, Laos, Myanmar, Thailand, and Vietnam were brought to my attention by [Dr. Parin Jirapatrasilp](http://www.wikidata.org/entity/Q27881497).  
+Recent checklists of Diplopoda from Cambodia, India, Laos, Myanmar, Thailand, and Vietnam were brought to my attention by [Dr. Parin Jirapatrasilp](http://www.wikidata.org/entity/Q27881497). Bibliographic information provided by [Dr. Ivan Hadrián Tuf](http://www.wikidata.org/entity/Q22106789) improved three references from Central Europe.  
 _Last updated: 22.ii.2023_  
   
 ## **North America**  
@@ -79,11 +79,11 @@ National University Singapore, Singapore. 29 pp. Uploaded 12 Jun.2013. http://rm
 
 ### **Central Europe: Austria, Czech Republic, Germany, Hungary, Liechtenstein, Poland, Slovakia, Slovenia, Switzerland**  
 **Czech Republic**  
-* **2016**. Tajovský K., Tuf I.H. An annotated checklist of the millipedes (Diplopoda) recorded in the Czech Republic. http://myriapoda.upol.cz/assets/aszb/Tajovsky+Tuf2016.pdf  
-* **2016**. Tuf I.H., Tajovský K. An annotated checklist of the centipedes (Chilopoda) recorded in the Czech Republic. http://myriapoda.upol.cz/assets/aszb/Tuf+Tajovsky2016.pdf  
+* **2016**. Tajovský K., Tuf I.H. An annotated checklist of the millipedes (Diplopoda) recorded in the Czech Republic. _Acta Societatis Zoologicae Bohemicae_, 80 (1): 33-37. http://myriapoda.upol.cz/assets/aszb/Tajovsky+Tuf2016.pdf  
+* **2016**. Tuf I.H., Tajovský K. An annotated checklist of the centipedes (Chilopoda) recorded in the Czech Republic. _Acta Societatis Zoologicae Bohemicae_, 80 (1): 45-50. http://myriapoda.upol.cz/assets/aszb/Tuf+Tajovsky2016.pdf  
   
 **Germany**  
-* **2016**. Voigtländer K., Decker P., Burkhardt U., Spelda J. The present knowledge of the Symphyla and Pauropoda (Myriapoda) in Germany – an annotated checklist. http://myriapoda.upol.cz/assets/aszb/Voigtlander+Decker+Burkhardt+Spelda2016.pdf  
+* **2016**. Voigtländer K., Decker P., Burkhardt U., Spelda J. The present knowledge of the Symphyla and Pauropoda (Myriapoda) in Germany – an annotated checklist. _Acta Societatis Zoologicae Bohemicae_, 80 (1): 51-85. http://myriapoda.upol.cz/assets/aszb/Voigtlander+Decker+Burkhardt+Spelda2016.pdf  
   
 **Slovenia**  
 * **2015**. Ravnjak B, Kos I. The current knowledge on centipedes (Chilopoda) in Slovenia: faunistic and ecological records from a national database. In: Tuf IH, Tajovský K (Eds) Proceedings of the 16th International Congress of Myriapodology, Olomouc, Czech Republic. _ZooKeys_, 510: 223-231. https://doi.org/10.3897/zookeys.510.8672  
