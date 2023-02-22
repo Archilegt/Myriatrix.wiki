@@ -1,7 +1,7 @@
 This is a running list on checklists of Myriapoda and Onychophora at country or regional levels. It is meant to be organized by region, country, and year, with the most recent checklist immediately below the name of the region or country.  
 Acknowledgements:  
 Recent checklists of Diplopoda from Cambodia, India, Laos, Myanmar, Thailand, and Vietnam were brought to my attention by [Dr. Parin Jirapatrasilp](http://www.wikidata.org/entity/Q27881497).  
-_Last updated: 24.i.2023_  
+_Last updated: 22.ii.2023_  
   
 ## **North America**  
 ### **Canada**  
@@ -76,6 +76,17 @@ National University Singapore, Singapore. 29 pp. Uploaded 12 Jun.2013. http://rm
 ## **Europe**  
 ### **Bulgaria**  
 * **2017**. Bachvarova D, Vagalinski B, Doichinov A, Stoev P. New records of millipedes and centipedes from Bulgaria, with an annotated checklist of the Bulgarian myriapods. _Zootaxa_, 4263 (3):507-526. https://doi.org/10.11646/zootaxa.4263.3.4  
+
+### **Central Europe: Austria, Czech Republic, Germany, Hungary, Liechtenstein, Poland, Slovakia, Slovenia, Switzerland**  
+**Czech Republic**  
+* **2016**. Tajovský K., Tuf I.H. An annotated checklist of the millipedes (Diplopoda) recorded in the Czech Republic. http://myriapoda.upol.cz/assets/aszb/Tajovsky+Tuf2016.pdf  
+* **2016**. Tuf I.H., Tajovský K. An annotated checklist of the centipedes (Chilopoda) recorded in the Czech Republic. http://myriapoda.upol.cz/assets/aszb/Tuf+Tajovsky2016.pdf  
+  
+**Germany**  
+* **2016**. Voigtländer K., Decker P., Burkhardt U., Spelda J. The present knowledge of the Symphyla and Pauropoda (Myriapoda) in Germany – an annotated checklist. http://myriapoda.upol.cz/assets/aszb/Voigtlander+Decker+Burkhardt+Spelda2016.pdf  
+  
+**Slovenia**  
+* **2015**. Ravnjak B, Kos I. The current knowledge on centipedes (Chilopoda) in Slovenia: faunistic and ecological records from a national database. In: Tuf IH, Tajovský K (Eds) Proceedings of the 16th International Congress of Myriapodology, Olomouc, Czech Republic. _ZooKeys_, 510: 223-231. https://doi.org/10.3897/zookeys.510.8672  
   
 ### **The Nordics: Denmark, Norway, Sweden, Finland**  
 * **2013**. Andersson, G., Djursvoll, P., and Scheller, U. En uppdatering av “Katalog över Nordens mångfotingar”. [An update of “Catalogue of myriapoda in the Nordic countries”]. _Entomologisk Tidskrift_, 134 (3): 149-152. https://www.sef.nu/download/entomologisk_tidskrift/et_vol_134,_2013/ET2013%20149-152.pdf  
