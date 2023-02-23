@@ -1,7 +1,8 @@
 This is a running list on checklists of Myriapoda and Onychophora at country or regional levels. It is meant to be organized by region, country, and year, with the most recent checklist immediately below the name of the region or country.  
+Alignment of this list with the [World Geographical Scheme for Recording Plant Distributions](https://en.wikipedia.org/wiki/World_Geographical_Scheme_for_Recording_Plant_Distributions) is being considered but it is not implemented at the moment.  
 Acknowledgements:  
-Recent checklists of Diplopoda from Cambodia, India, Laos, Myanmar, Thailand, and Vietnam were brought to my attention by [Dr. Parin Jirapatrasilp](http://www.wikidata.org/entity/Q27881497). Bibliographic information provided by [Dr. Ivan Hadrián Tuf](http://www.wikidata.org/entity/Q22106789) improved three references from Central Europe.  
-_Last updated: 22.ii.2023_  
+Recent checklists of Diplopoda from Cambodia, India, Laos, Myanmar, Thailand, and Vietnam were brought to my attention by [Dr. Parin Jirapatrasilp](http://www.wikidata.org/entity/Q27881497). Bibliographic information provided by [Dr. Ivan Hadrián Tuf](http://www.wikidata.org/entity/Q22106789) improved three references from Central Europe, and added three references (Baltic states: 1, Middle Asia: 1, Russia: 1).  
+_Last updated: 23.ii.2023_  
   
 ## **North America**  
 ### **Canada**  
@@ -25,7 +26,7 @@ _Last updated: 22.ii.2023_
   
 ## **Africa**  
 ### **Cameroon**  
-* **2020**. Mbenoun Masse PS and SD Makon. An updated checklist of the Centipedes (Myriapoda Chilopoda) of Cameroon, with new distribution records. _Biodiversity Journal_, 11 (3): 671-678. https://doi.org/10.31396/Biodiv.Jour.2020.11.3.671.678  
+* **2020**. Mbenoun Masse, P. S., Makon, S. D. An updated checklist of the Centipedes (Myriapoda Chilopoda) of Cameroon, with new distribution records. _Biodiversity Journal_, 11 (3): 671-678. https://doi.org/10.31396/Biodiv.Jour.2020.11.3.671.678  
   
 ### **Tanzania**  
 * **2016**. Enghoff H., Hoffman, R. L., Howell, K. M. Checklist of the millipedes (Diplopoda) of Tanzania. _Journal of East African Natural History_, 105 (1): 51-113. https://doi.org/10.2982/028.105.0103  
@@ -41,6 +42,10 @@ _Last updated: 22.ii.2023_
 * **2010**. Bonato L, Minelli A. The geophilomorph centipedes of the Seychelles (Chilopoda: Geophilomorpha). _Phelsuma_, 18: 9-38. https://www.researchgate.net/publication/267233512  
   
 ## **Asia**  
+
+### **Middle Asia: Kazakhstan, Uzbekistan, Turkmenistan, Tajikistan, Kyrgyzstan**  
+* **2022**. Dyachkov, Y. V., Farzalieva, G. S., Tuf, I. H. An annotated checklist of centipedes (Chilopoda) of Middle Asian countries, part 1. Lithobiomorpha. _Zootaxa_, 5100 (2): 151–188. https://doi.org/10.11646/zootaxa.5100.2.1  
+
 ### **Cambodia**  
 * **2015**. Likhitrakarn N., Golovatch S. I., Panha S. A checklist of the millipedes (Diplopoda) of Cambodia. _Zootaxa_, 3973 (1): 175-184. https://doi.org/10.11646/zootaxa.3973.1.7  
   
@@ -68,10 +73,13 @@ National University Singapore, Singapore. 29 pp. Uploaded 12 Jun.2013. http://rm
 * **2013**. Tran BTT, LE SX, Nguyen AD. An annotated checklist of centipedes (Chilopoda) of Vietnam. _Zootaxa_, 3722 (2): 219-244. https://doi.org/10.11646/zootaxa.3722.2.6  
 * **2004**. Enghoff H, Golovatch SI, Nguyen AD. A review of the millipede fauna of Vietnam. _Arthropoda Selecta_, 13 (1-2): 29-43. https://kmkjournals.com/upload/PDF/ArthropodaSelecta/13/13_1%20029_043%20Enghoff%20Golov.pdf  
   
-## **Asia/Europe**  
+## **Asia/Europe, Caucasus**  
 ### **Georgia**  
 * **2020**. Kokhia MS, Golovatch SI. Diversity and distribution of the millipedes (Diplopoda) of Georgia, Caucasus. In: Korsós Z, Dányi L (Eds) Proceedings of the 18th International Congress of Myriapodology, Budapest, Hungary. _ZooKeys_, 930: 199-219. https://doi.org/10.3897/zookeys.930.47490  
 * **2018**. Kokhia MS, Golovatch SI. A checklist of the millipedes of Georgia, Caucasus (Diplopoda). In: Stoev P, Edgecombe GD (Eds) Proceedings of the 17th International Congress of Myriapodology, Krabi, Thailand. _ZooKeys_, 741: 35-48. https://doi.org/10.3897/zookeys.741.20042  
+  
+### **Russian Caucassus**  
+* **2016**. Korobushkin, D. I., Semenyuk, I. I., Tuf, I. H. An annotated checklist of the Chilopoda and Diplopoda (Myriapoda) of the Abrau Peninsula, northwestern Caucasus, Russia. Biodiversity Data Journal 4: e7308. https://doi.org/10.3897/BDJ.4.e7308  
   
 ## **Europe**  
 ### **Bulgaria**  
@@ -88,7 +96,13 @@ National University Singapore, Singapore. 29 pp. Uploaded 12 Jun.2013. http://rm
 **Slovenia**  
 * **2015**. Ravnjak B, Kos I. The current knowledge on centipedes (Chilopoda) in Slovenia: faunistic and ecological records from a national database. In: Tuf IH, Tajovský K (Eds) Proceedings of the 16th International Congress of Myriapodology, Olomouc, Czech Republic. _ZooKeys_, 510: 223-231. https://doi.org/10.3897/zookeys.510.8672  
   
-### **The Nordics: Denmark, Norway, Sweden, Finland**  
+### **Northern Europe: [British Isles](https://en.wikipedia.org/wiki/British_Isles), [Nordic countries](https://en.wikipedia.org/wiki/Nordic_countries), [Baltic states](https://en.wikipedia.org/wiki/Baltic_states)**  
+
+**The Baltic states: Estonia, Latvia, Lithuania**  
+**Lithuania**  
+* **2015**. Tuf I.H., Ivinskis, P., Rimšaitė, J. A checklist of the centipedes (Chilopoda) of Lithuania. _Zootaxa_, 4052 (3): 394-400. https://doi.org/10.11646/zootaxa.4052.3.9  
+  
+**The Nordics: Iceland, Denmark, Norway, Sweden, Finland**  
 * **2013**. Andersson, G., Djursvoll, P., and Scheller, U. En uppdatering av “Katalog över Nordens mångfotingar”. [An update of “Catalogue of myriapoda in the Nordic countries”]. _Entomologisk Tidskrift_, 134 (3): 149-152. https://www.sef.nu/download/entomologisk_tidskrift/et_vol_134,_2013/ET2013%20149-152.pdf  
 * **2008**. Andersson, G., Djursvoll, P. and Scheller, U. Katalog över Nordens mångfotingar [Catalogue of myriapoda in the Nordic countries]. _Entomologisk Tidskrift_, 129 (3): 173-190. https://www.sef.nu/download/entomologisk_tidskrift/et_2008/ET2008%20sid173_190.pdf  
 * **2005**. Andersson, G., Meidell, B. A., Scheller, U., Winqvist, J.-Å., Osterkamp Madsen, M., Djursvoll, P., Budd, G., and Gärdenfors, U. Nationalnyckeln till Sveriges flora och fauna. Mångfotingar. Myriapoda. ArtDatabanken, SLU, Uppsala. 351 pp.  
