@@ -99,6 +99,7 @@ National University Singapore, Singapore. 29 pp. Uploaded 12 Jun.2013. http://rm
 ### **Northern Europe: [British Isles](https://en.wikipedia.org/wiki/British_Isles), [Nordic countries](https://en.wikipedia.org/wiki/Nordic_countries), [Baltic states](https://en.wikipedia.org/wiki/Baltic_states)**  
 
 **The Baltic states: Estonia, Latvia, Lithuania**  
+  
 **Lithuania**  
 * **2015**. Tuf I.H., Ivinskis, P., Rimšaitė, J. A checklist of the centipedes (Chilopoda) of Lithuania. _Zootaxa_, 4052 (3): 394-400. https://doi.org/10.11646/zootaxa.4052.3.9  
   
