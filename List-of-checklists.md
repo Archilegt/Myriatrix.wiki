@@ -1,7 +1,7 @@
 This is a running list on checklists of Myriapoda and Onychophora at country or regional levels. It is meant to be organized by region, country, and year, with the most recent checklist immediately below the name of the region or country.  
 Alignment of this list with the [World Geographical Scheme for Recording Plant Distributions](https://en.wikipedia.org/wiki/World_Geographical_Scheme_for_Recording_Plant_Distributions) is being considered but it is not implemented at the moment.  
 Acknowledgements:  
-Recent checklists of Diplopoda from Cambodia, India, Laos, Myanmar, Thailand, and Vietnam were brought to my attention by [Dr. Parin Jirapatrasilp](http://www.wikidata.org/entity/Q27881497). Bibliographic information provided by [Dr. Ivan Hadrián Tuf](http://www.wikidata.org/entity/Q22106789) improved three references from Central Europe, and added three references (Baltic states: 1, Middle Asia: 1, Russia: 1).  
+Recent checklists of Diplopoda from Cambodia, India, Laos, Myanmar, Thailand, and Vietnam were brought to my attention by [Dr. Parin Jirapatrasilp](http://www.wikidata.org/entity/Q27881497). Bibliographic information provided by [Dr. Ivan Hadrián Tuf](http://www.wikidata.org/entity/Q22106789) improved three references from Central Europe. Dr. Tuf also contributed three references (Baltic states: 1, Middle Asia: 1, Russia: 1).  
 _Last updated: 23.ii.2023_  
   
 ## **North America**  
