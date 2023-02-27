@@ -89,14 +89,14 @@ Patricia E. S. Rodrigues = P. Rodrigues
 Everton N. L. Rodrigues = E. Rodrigues  
   
 **Spelda**  
-Real Name: Jörg Spelda
-Forename: Jörg
-Surnames: Spelda
-Publication Name: Joerg Spelda
-Publication Citation Name: Spelda
-Taxonomic Authority Name: Spelda
-Label Name: Spelda
-Remark: Communicated by the author on 6.iii.2022.
+Real Name: Jörg Spelda  
+Forename: Jörg  
+Surnames: Spelda  
+Publication Name: Joerg Spelda  
+Publication Citation Name: Spelda  
+Taxonomic Authority Name: Spelda  
+Label Name: Spelda  
+Remark: Communicated by the author on 6.iii.2022.  
   
 **Verhoeff**  
 Early name spelling: Carl Wilhelm Verhoeff  
