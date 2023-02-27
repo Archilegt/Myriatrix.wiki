@@ -3,7 +3,7 @@ Another case is when an author has more than one name or name transliteration. T
 Some work for a future task group could already be facilitated if the CIM members indicate how to standardize their names and name usages, including: real name (in Latin alphabet or not), transliterated name (in Latin characters, for names not originally written using the Latin alphabet), forenames, surnames, publication name, publication citation name, taxonomic authority name, label name (name on collecting and identification labels), unique identifiers (e.g., Wikidata ID, VIAF, ORCID, etc.).  
 The highest recording priority goes to authors who described taxa. Authors of other myriapodological works can also be listed, provided that their names are disambiguated.  
   
-_Last updated: 2.iv.2022_  
+_Last updated: 27.ii.2023_  
   
 **Armas**  
 Full name: Luis Florencio de Armas Chaviano  
@@ -25,7 +25,7 @@ Myriatrix literature recording name: Brölemann, Henry Wilfred
 Full name: Amazonas Chagas Júnior  
 Surname, First name: Chagas Júnior, Amazonas  
 Myriatrix literature recording name: Chagas-Jr., Amazonas  
-Remark: Author names Chagas-Jr. and Chagas-Júnior appear in scientific articles. Full "Chagas-Júnior" is used in MyriaLit. Preferred, standardized author name "Chagas-Jr." communicated by the author on 25.vi.2018.  
+Remark: Author names Chagas Junior, Chagas-Jr., and Chagas-Júnior appear in scientific articles. Full "Chagas-Júnior" is used in MyriaLit. Preferred, standardized author name "Chagas-Jr." communicated by the author on 25.vi.2018.  
   
 **Chang**  
 Chang, Hsueh-Wen = H.W. Chang  
