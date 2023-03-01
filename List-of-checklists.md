@@ -2,13 +2,19 @@ This is a running list on checklists of Myriapoda and Onychophora at country or 
 Alignment of this list with the [World Geographical Scheme for Recording Plant Distributions](https://en.wikipedia.org/wiki/World_Geographical_Scheme_for_Recording_Plant_Distributions) is being considered but it is not implemented at the moment.  
 Acknowledgements:  
 Recent checklists of Diplopoda from Cambodia, India, Laos, Myanmar, Thailand, and Vietnam were brought to my attention by [Dr. Parin Jirapatrasilp](http://www.wikidata.org/entity/Q27881497). Bibliographic information provided by [Dr. Ivan Hadrián Tuf](http://www.wikidata.org/entity/Q22106789) improved three references from Central Europe. Dr. Tuf also contributed three references (Baltic states: 1, Middle Asia: 1, Russia: 1).  
-_Last updated: 23.ii.2023_  
+_Last updated: 1.iii.2023_  
   
 ## **North America**  
 ### **Canada**  
-* **2021**. David W. Langor & Stephen D. Langor. The biota of Canada: checklist of the centipedes of Canada (Myriapoda: Chilopoda). _The Canadian Entomologist_, 154 (1), E8. https://doi.org/10.4039/tce.2021.58  
-* **2019**. Langor DW, deWaard JR, Snyder BA. Myriapoda of Canada. In: Langor DW, Sheffield CS (Eds) The Biota of Canada – A Biodiversity Assessment. Part 1: The Terrestrial Arthropods. ZooKeys 819: 169-186. https://doi.org/10.3897/zookeys.819.29447  
-    
+* **2021**. Langor, D. W., & Langor, S. D. The biota of Canada: checklist of the centipedes of Canada (Myriapoda: Chilopoda). _The Canadian Entomologist_, 154 (1), E8. https://doi.org/10.4039/tce.2021.58  
+* **2019**. Langor, D. W., deWaard, J. R., Snyder, B. A. Myriapoda of Canada. In: Langor DW, Sheffield CS (Eds) The Biota of Canada – A Biodiversity Assessment. Part 1: The Terrestrial Arthropods. _ZooKeys_, 819: 169-186. https://doi.org/10.3897/zookeys.819.29447  
+  
+### **United States of America**  
+* **2002**. Shelley, R. M. A synopsis of the North American centipedes of the order Scolopendromorpha (Chilopoda). _Virginia Museum of Natural History Memoir_, 5: 1-105.
+
+### **Mexico**  
+* **2020**. Bueno-Villegas, J. & F.G. Cupul-Magaña. Actualización del Catálogo de Autoridades Taxonómicas (CAT) de Myriapoda en México. Universidad de Guadalajara, Centro Universitario de la Costa. Informe final SNIB-CONABIO, Proyecto No. KT009. Ciudad de México. http://www.conabio.gob.mx/institucion/cgi-bin/datos2.cgi?Letras=KT&Numero=9  
+  
 ## **Caribbean**  
 ### **Cuba**  
 * **2014**. Martínez-Muñoz, C. A. El despertar de los gigantes: Revisión taxonómica preliminar de los ciempiés escolopendromorfos (Chilopoda: Scolopendromorpha) de la República de Cuba. Boletín de la Sociedad Entomológica Aragonesa, 55: 185-192.  
