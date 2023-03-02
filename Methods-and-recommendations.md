@@ -95,6 +95,9 @@ Example of use: Editing scanning electron microscope images for publication. Ima
 **Inkscape**: Draw Freely (https://inkscape.org)  
 Inkscape is professional quality vector graphics software which runs on Linux, Mac OS X and Windows desktop computers.  
   
+**Image to map calibration tool**:  
+Cartograph Maps 3.1.3 and newer ships with a raster image calibration tool which creates maps from raster images, such as photos or scans from maps. https://www.cartograph.eu/v3/image-to-map-calibration-tool/  
+  
 ## **Data cleaning**  
 OpenRefine (previously Google Refine) is a powerful tool for working with messy data: cleaning it; transforming it from one format into another; and extending it with web services and external data.  
 https://openrefine.org/
