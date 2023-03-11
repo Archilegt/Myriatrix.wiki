@@ -3,7 +3,7 @@ For printed checklists see the [List of checklists](https://github.com/Archilegt
   
 Acknowledgements:  
   
-Last updated: _6.i.2023_  
+Last updated: _11.iii.2023_  
   
 
 * **Denmark**  
@@ -20,3 +20,13 @@ The Ministry of Climate and the Environment funds the independent agency Artsdat
   
 * **Sweden**  
 The SLU Swedish Species Information Centre maintains the web service Artfakta, which includes a [taxonomic backbone on Myriapoda](https://artfakta.se/artbestamning/taxon/myriapoda-4000067).  
+  
+* **France**  
+French national taxonomic database Taxref (Gargominy et al. 2016), on behalf of the natural heritage inventory of France (MNHN, online).  
+https://inpn.mnhn.fr/programme/referentiel-taxonomique-taxref  
+Gargominy O., Tercerie S., Régnier C., Ramag e T., Schoelinck C ., Dupont P., Vandel E., Daszkiewicz P. & Poncet L. 2016. — TAXREF v10.0, référentiel taxonomique pour la France: méthodologie, mise en oeuvre et diffusion. Rapport SPN 2016–101. Muséum national d’Histoire naturelle, Paris, 144 p. https://inpn.mnhn.fr/docs-web/docs/download/170253  
+See also:  
+Gargominy, O., Tercerie, S., Régnier, C., Dupont, P., Daszkiewicz, P., Antonetti, P., Léotard, G., Ramage, T., Idczak, L., Vandel, E., Petitteville, M., Leblond, S., Boullet, V., Denys, G., De Massary, J.C., Dusoulier, F., Lévêque, A., Jourdan, H., Touroult, J., Rome, Q., Le Divelec, R., Simian, G., Savouré-Soubelet, A., Page, N., Barbut, J., Canard, A., Haffner, P., Meyer, C., Van Es, J., Poncet, R., Demerges, D., Mehran, B., Horellou, A., Ah-Peng, C., Bernard, J.-F., Bounias-Delacour, A., Caesar, M., Comolet-Tirman, J., Courtecuisse, R., Delfosse, E., Dewynter, M., Hugonnot, V., Lavocat Bernard, E., Lebouvier, M., Lebreton, E., Malécot, V., Moreau, P.A., Moulin, N., Muller, S., Noblecourt, T., Noël, P., Pellens, R., Thouvenot, L., Tison, J.M., Robbert Gradstein, S., Rodrigues, C., Rouhan, G. & Véron, S. 2022. TAXREF v16.0, référentiel taxonomique pour la France. PatriNat (OFB-CNRS-MNHN), Muséum national d'Histoire naturelle, Paris. Archive de téléchargement contenant 8 fichiers. https://inpn.mnhn.fr/telechargement/referentielEspece/taxref/16.0/menu  
+  
+* **French Polynesia**  
+The checklist of the terrestrial and freshwater arthropods of French Polynesia is available online (http://inpn.mnhn. fr/programme/referentiel-taxonomique-taxref?lg=en) and will be updated on a yearly basis.
