@@ -3,6 +3,7 @@ Alignment of this list with the [World Geographical Scheme for Recording Plant D
   
 **Acknowledgements:**  
 Recent checklists of Diplopoda from Cambodia, India, Laos, Myanmar, Thailand, and Vietnam were brought to my attention by [Dr. Parin Jirapatrasilp](http://www.wikidata.org/entity/Q27881497). Bibliographic information provided by [Dr. Ivan Hadrián Tuf](http://www.wikidata.org/entity/Q22106789) improved three references from Middle Europe. Dr. Tuf also contributed three references (Baltic states: 1, Middle Asia: 1, Russia: 1).  
+  
 _Last updated: 11.iii.2023_  
   
 ## **1. Europe**  
