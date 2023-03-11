@@ -84,34 +84,30 @@ _Last updated: 11.iii.2023_
 **Mauritius (MAU-OO) and Rodrigues (ROD-OO)**  
 * **2002**. Lewis JGE. The scolopendromorph centipedes of Mauritius and Rodrigues and their adjacent islets (Chilopoda: Scolopendromorpha). _Journal of Natural History_, 36 (1): 79–106. https://doi.org/10.1080/00222930110098508  
   
-### **Seychelles (SEY-OO)**  
+**Seychelles (SEY-OO)**  
 * **2010**. Bonato L, Minelli A. The geophilomorph centipedes of the Seychelles (Chilopoda: Geophilomorpha). _Phelsuma_, 18: 9-38. https://www.researchgate.net/publication/267233512  
   
-## **North America**  
-### **Canada**  
-* **2021**. Langor, D. W., & Langor, S. D. The biota of Canada: checklist of the centipedes of Canada (Myriapoda: Chilopoda). _The Canadian Entomologist_, 154 (1), E8. https://doi.org/10.4039/tce.2021.58  
-* **2019**. Langor, D. W., deWaard, J. R., Snyder, B. A. Myriapoda of Canada. In: Langor DW, Sheffield CS (Eds) The Biota of Canada – A Biodiversity Assessment. Part 1: The Terrestrial Arthropods. _ZooKeys_, 819: 169-186. https://doi.org/10.3897/zookeys.819.29447  
+## **3. Asia Temperate**  
   
-### **United States of America**  
-* **2002**. Shelley, R. M. A synopsis of the North American centipedes of the order Scolopendromorpha (Chilopoda). _Virginia Museum of Natural History Memoir_, 5: 1-105.
+### **30. Siberia: Altay, Buryatiya, Chita, Irkutsk, Krasnoyarsk, Tuva, West Siberia, Yakutiya**  
+  
+### **31. Russian Far East: Amur, Kamchatka, Khabarovsk, Kuril Is., Magadan, Primorye, Sakhalin**  
 
-### **Mexico**  
-* **2020**. Bueno-Villegas, J. & F.G. Cupul-Magaña. Actualización del Catálogo de Autoridades Taxonómicas (CAT) de Myriapoda en México. Universidad de Guadalajara, Centro Universitario de la Costa. Informe final SNIB-CONABIO, Proyecto No. KT009. Ciudad de México. http://www.conabio.gob.mx/institucion/cgi-bin/datos2.cgi?Letras=KT&Numero=9  
+### **32. Middle Asia: Kazakhstan, Kirgizstan, Turkmenistan, Tadzhikistan, Uzbekistan**  
+* **2022**. Dyachkov, Y. V., Farzalieva, G. S., Tuf, I. H. An annotated checklist of centipedes (Chilopoda) of Middle Asian countries, part 1. Lithobiomorpha. _Zootaxa_, 5100 (2): 151–188. https://doi.org/10.11646/zootaxa.5100.2.1  
+
+### **33. Caucasus: North Caucasus (NCS), Transcaucasus (TCS)**
   
-## **Caribbean**  
-### **Cuba**  
-* **2014**. Martínez-Muñoz, C. A. El despertar de los gigantes: Revisión taxonómica preliminar de los ciempiés escolopendromorfos (Chilopoda: Scolopendromorpha) de la República de Cuba. Boletín de la Sociedad Entomológica Aragonesa, 55: 185-192.  
-* **1977**. Matic, Z., Ş. Negrea & C. Fundora Martínez. Recherches sur les Chilopodes hypogés de Cuba. II. pp. 277-301. In: _Résultats des expéditions biospéologiques cubano-roumaines à Cuba_, II. Ed. Academiei. Bucureşti. 420 pp.  
+**North Caucasus (NCS): Chechnya, Dagestan, Ingushetiya, Kabardino-Balkariya, Karacheyevo-Cherkessiya, Krasnodar, Severo-Osetiya, Stavropol**  
   
-### **Dominican Republic**  
-* **2018**. Martínez-Muñoz, C. A., & Perez-Gelabert, D. E. Lista anotada de los ciempiés (Chilopoda) de la Hispaniola. _Novitates Caribaea_, 12: 74–101. https://doi.org/10.33800/nc.v0i12.86  
+**Krasnodar (NCS-KR)**  
+* **2016**. Korobushkin, D. I., Semenyuk, I. I., Tuf, I. H. An annotated checklist of the Chilopoda and Diplopoda (Myriapoda) of the Abrau Peninsula, northwestern Caucasus, Russia. Biodiversity Data Journal 4: e7308. https://doi.org/10.3897/BDJ.4.e7308  
   
-## **South America**  
-### **Colombia**  
-* **2014**. Chagas-Jr. A, Chaparro E, Galvis Jiménez S, Triana Triana HD, Flórez D. E, Sícoli Seoane JC. The centipedes (Arthropoda, Myriapoda, Chilopoda) from Colombia: Part I.  Scutigeromorpha  and  Scolopendromorpha. _Zootaxa_, 3779 (2): 133–156. https://doi.org/10.11646/zootaxa.3779.2.2  
+**Transcaucasus (TCS): Abkhaziya, Adzhariya, Armenia, Azerbaijan, Gruziya (= Georgia), Nakhichevan, Nagorno Karabakh**  
   
-### **Ecuador**  
-* **1992**. Shear WA, Peck SB. Centipeds (Chilopoda) and Symphyla of the Galápagos Islands, Ecuador. _Canadian Journal of Zoology_, 70 (11): 2260-2274. [Contribution No. 458 from the Charles Darwin Foundation] https://doi.org/10.1139/z92-303  
+**Gruziya (TCS-GR) (= Georgia)**  
+* **2020**. Kokhia MS, Golovatch SI. Diversity and distribution of the millipedes (Diplopoda) of Georgia, Caucasus. In: Korsós Z, Dányi L (Eds) Proceedings of the 18th International Congress of Myriapodology, Budapest, Hungary. _ZooKeys_, 930: 199-219. https://doi.org/10.3897/zookeys.930.47490  
+* **2018**. Kokhia MS, Golovatch SI. A checklist of the millipedes of Georgia, Caucasus (Diplopoda). In: Stoev P, Edgecombe GD (Eds) Proceedings of the 17th International Congress of Myriapodology, Krabi, Thailand. _ZooKeys_, 741: 35-48. https://doi.org/10.3897/zookeys.741.20042  
   
 ## **4. Asia-Tropical**  
   
@@ -157,26 +153,53 @@ National University Singapore, Singapore. 29 pp. Uploaded 12 Jun.2013. http://rm
   
 * **2016**. Schileyko AA, Stoev PE. Scolopendromorpha of New Guinea and adjacent islands (Myriapoda, Chilopoda). _Zootaxa_, 4147 (3): 247-280. http://doi.org/10.11646/zootaxa.4147.3.3  
   
+## **5. Australasia**  
   
-## **Asia**  
-
-### **Middle Asia: Kazakhstan, Uzbekistan, Turkmenistan, Tajikistan, Kyrgyzstan**  
-* **2022**. Dyachkov, Y. V., Farzalieva, G. S., Tuf, I. H. An annotated checklist of centipedes (Chilopoda) of Middle Asian countries, part 1. Lithobiomorpha. _Zootaxa_, 5100 (2): 151–188. https://doi.org/10.11646/zootaxa.5100.2.1  
-
-
-## **Asia/Europe, Caucasus**  
-### **Georgia**  
-* **2020**. Kokhia MS, Golovatch SI. Diversity and distribution of the millipedes (Diplopoda) of Georgia, Caucasus. In: Korsós Z, Dányi L (Eds) Proceedings of the 18th International Congress of Myriapodology, Budapest, Hungary. _ZooKeys_, 930: 199-219. https://doi.org/10.3897/zookeys.930.47490  
-* **2018**. Kokhia MS, Golovatch SI. A checklist of the millipedes of Georgia, Caucasus (Diplopoda). In: Stoev P, Edgecombe GD (Eds) Proceedings of the 17th International Congress of Myriapodology, Krabi, Thailand. _ZooKeys_, 741: 35-48. https://doi.org/10.3897/zookeys.741.20042  
+### **50. Australia**  
   
-### **Russian Caucassus**  
-* **2016**. Korobushkin, D. I., Semenyuk, I. I., Tuf, I. H. An annotated checklist of the Chilopoda and Diplopoda (Myriapoda) of the Abrau Peninsula, northwestern Caucasus, Russia. Biodiversity Data Journal 4: e7308. https://doi.org/10.3897/BDJ.4.e7308  
+### **51. New Zealand**  
+
+## **6. Pacific**  
   
-
-
-## **Oceania**  
-
-### **French Polynesia**  
-* **2017**. Ramage T. Checklist of the terrestrial and freshwater arthropods of French Polynesia (Chelicerata; Myriapoda; Crustacea; Hexapoda). _Zoosystema_, 39 (2): 213-225. https://doi.org/10.5252/z2017n2a3  
+### **60. Southwestern Pacific: Fiji, Gilbert Is., Howland-Baker Is., Nauru, Niue, New Caledonia, Phoenix Is., Samoa, Santa Cruz Is., Tokelau-Manihiki, Tonga, Tuvalu, Vanuatu, Wallis-Futuna Is.**  
+  
+### **61. South-Central Pacific: Cook Is., Easter Is., Line Is., Marquesas, Pitcairn Is., Society Is., Tuamotu, Tubuai Is.**  
+* **2017**. Ramage T. Checklist of the terrestrial and freshwater arthropods of French Polynesia (Chelicerata; Myriapoda; Crustacea; Hexapoda). _Zoosystema_, 39 (2): 213-225. https://doi.org/10.5252/z2017n2a3 [Marquesas, Society Is., Tuamotu (incl. Gambier Is., Tubuai Is. (= Austral Is.)]  
+  
+**Marquesas (MRQ-OO)**  
 * **1935**. Silvestri, F. A further report on Marquesan Myriopoda. _Bernice P. Bishop Museum Bulletin_, 142 (1): 3-11. [Pacific Entomological Survey Publication 8: Marquesan Insects–III] https://www.biodiversitylibrary.org/page/44562466 [Also at: http://hbs.bishopmuseum.org/pubs-online/pdf/bull142-3.pdf]  
+  
+**Society Is. (SCI-OO)**  
 * **1934**. Silvestri, F. Myriopoda from the Society Islands. _Bernice P. Bishop Museum Bulletin_, 113 (28): 131-134. [Pacific Entomological survey Publication 6: Society Islands Insects] http://hbs.bishopmuseum.org/pubs-online/pdf/bull113-131.pdf  
+  
+### **62. Northwestern Pacific: Caroline Is., Marcus I., Marianas, Marshall Is., Wake I.**  
+  
+### **63. North-Central Pacific: Hawaii**  
+  
+
+  
+## **North America**  
+### **Canada**  
+* **2021**. Langor, D. W., & Langor, S. D. The biota of Canada: checklist of the centipedes of Canada (Myriapoda: Chilopoda). _The Canadian Entomologist_, 154 (1), E8. https://doi.org/10.4039/tce.2021.58  
+* **2019**. Langor, D. W., deWaard, J. R., Snyder, B. A. Myriapoda of Canada. In: Langor DW, Sheffield CS (Eds) The Biota of Canada – A Biodiversity Assessment. Part 1: The Terrestrial Arthropods. _ZooKeys_, 819: 169-186. https://doi.org/10.3897/zookeys.819.29447  
+  
+### **United States of America**  
+* **2002**. Shelley, R. M. A synopsis of the North American centipedes of the order Scolopendromorpha (Chilopoda). _Virginia Museum of Natural History Memoir_, 5: 1-105.
+
+### **Mexico**  
+* **2020**. Bueno-Villegas, J. & F.G. Cupul-Magaña. Actualización del Catálogo de Autoridades Taxonómicas (CAT) de Myriapoda en México. Universidad de Guadalajara, Centro Universitario de la Costa. Informe final SNIB-CONABIO, Proyecto No. KT009. Ciudad de México. http://www.conabio.gob.mx/institucion/cgi-bin/datos2.cgi?Letras=KT&Numero=9  
+  
+## **Caribbean**  
+### **Cuba**  
+* **2014**. Martínez-Muñoz, C. A. El despertar de los gigantes: Revisión taxonómica preliminar de los ciempiés escolopendromorfos (Chilopoda: Scolopendromorpha) de la República de Cuba. Boletín de la Sociedad Entomológica Aragonesa, 55: 185-192.  
+* **1977**. Matic, Z., Ş. Negrea & C. Fundora Martínez. Recherches sur les Chilopodes hypogés de Cuba. II. pp. 277-301. In: _Résultats des expéditions biospéologiques cubano-roumaines à Cuba_, II. Ed. Academiei. Bucureşti. 420 pp.  
+  
+### **Dominican Republic**  
+* **2018**. Martínez-Muñoz, C. A., & Perez-Gelabert, D. E. Lista anotada de los ciempiés (Chilopoda) de la Hispaniola. _Novitates Caribaea_, 12: 74–101. https://doi.org/10.33800/nc.v0i12.86  
+  
+## **South America**  
+### **Colombia**  
+* **2014**. Chagas-Jr. A, Chaparro E, Galvis Jiménez S, Triana Triana HD, Flórez D. E, Sícoli Seoane JC. The centipedes (Arthropoda, Myriapoda, Chilopoda) from Colombia: Part I.  Scutigeromorpha  and  Scolopendromorpha. _Zootaxa_, 3779 (2): 133–156. https://doi.org/10.11646/zootaxa.3779.2.2  
+  
+### **Ecuador**  
+* **1992**. Shear WA, Peck SB. Centipeds (Chilopoda) and Symphyla of the Galápagos Islands, Ecuador. _Canadian Journal of Zoology_, 70 (11): 2260-2274. [Contribution No. 458 from the Charles Darwin Foundation] https://doi.org/10.1139/z92-303  
