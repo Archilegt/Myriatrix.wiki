@@ -178,7 +178,7 @@ National University Singapore, Singapore. 29 pp. Uploaded 12 Jun.2013. http://rm
   
 
   
-## **North America**  
+## **7. Northern America**  
 ### **Canada**  
 * **2021**. Langor, D. W., & Langor, S. D. The biota of Canada: checklist of the centipedes of Canada (Myriapoda: Chilopoda). _The Canadian Entomologist_, 154 (1), E8. https://doi.org/10.4039/tce.2021.58  
 * **2019**. Langor, D. W., deWaard, J. R., Snyder, B. A. Myriapoda of Canada. In: Langor DW, Sheffield CS (Eds) The Biota of Canada – A Biodiversity Assessment. Part 1: The Terrestrial Arthropods. _ZooKeys_, 819: 169-186. https://doi.org/10.3897/zookeys.819.29447  
@@ -189,17 +189,36 @@ National University Singapore, Singapore. 29 pp. Uploaded 12 Jun.2013. http://rm
 ### **Mexico**  
 * **2020**. Bueno-Villegas, J. & F.G. Cupul-Magaña. Actualización del Catálogo de Autoridades Taxonómicas (CAT) de Myriapoda en México. Universidad de Guadalajara, Centro Universitario de la Costa. Informe final SNIB-CONABIO, Proyecto No. KT009. Ciudad de México. http://www.conabio.gob.mx/institucion/cgi-bin/datos2.cgi?Letras=KT&Numero=9  
   
-## **Caribbean**  
-### **Cuba**  
+## **8 Southern America**  
+  
+### **80. Central America: Belize, Costa Rica, Central American Pacific Is., El Salvador, Guatemala, Honduras, Nicaragua, Panama**  
+  
+### **81. Caribbean: Aruba, Bahamas, Bermuda, Cayman Is., Cuba, Dominican Republic, Haiti, Jamaica, Leeward Is., Netherlands Antilles, Puerto Rico, Southwest Caribbean, Turks-Caicos Is., Trinidad-Tobago, Venezuelan Antilles, Windward Is.**  
+  
+**Cuba (CUB-OO)**  
 * **2014**. Martínez-Muñoz, C. A. El despertar de los gigantes: Revisión taxonómica preliminar de los ciempiés escolopendromorfos (Chilopoda: Scolopendromorpha) de la República de Cuba. Boletín de la Sociedad Entomológica Aragonesa, 55: 185-192.  
 * **1977**. Matic, Z., Ş. Negrea & C. Fundora Martínez. Recherches sur les Chilopodes hypogés de Cuba. II. pp. 277-301. In: _Résultats des expéditions biospéologiques cubano-roumaines à Cuba_, II. Ed. Academiei. Bucureşti. 420 pp.  
   
-### **Dominican Republic**  
+**Dominican Republic (DOM-OO) and Haiti (HAI-HA)**  
 * **2018**. Martínez-Muñoz, C. A., & Perez-Gelabert, D. E. Lista anotada de los ciempiés (Chilopoda) de la Hispaniola. _Novitates Caribaea_, 12: 74–101. https://doi.org/10.33800/nc.v0i12.86  
   
-## **South America**  
-### **Colombia**  
+### **82. Northern South America: French Guiana, Guyana, Suriname, Venezuela**  
+  
+### **83. Western South America: Bolivia, Colombia, Ecuador, Galápagos, Peru**  
+  
+**Colombia**  
 * **2014**. Chagas-Jr. A, Chaparro E, Galvis Jiménez S, Triana Triana HD, Flórez D. E, Sícoli Seoane JC. The centipedes (Arthropoda, Myriapoda, Chilopoda) from Colombia: Part I.  Scutigeromorpha  and  Scolopendromorpha. _Zootaxa_, 3779 (2): 133–156. https://doi.org/10.11646/zootaxa.3779.2.2  
   
-### **Ecuador**  
+**Ecuador**  
 * **1992**. Shear WA, Peck SB. Centipeds (Chilopoda) and Symphyla of the Galápagos Islands, Ecuador. _Canadian Journal of Zoology_, 70 (11): 2260-2274. [Contribution No. 458 from the Charles Darwin Foundation] https://doi.org/10.1139/z92-303  
+  
+### **84. Brazil: Brazil West-Central, Brazil Northeast, Brazil Southeast, Brazil North, Brazil South**  
+  
+### **85. Southern South America: Argentina Northeast, Argentina South, Argentina Northwest, Chile Central, Chile North, Chile South, Desventurados Is., Juan Fernández Is., Paraguay, Uruguay**  
+  
+## **9. Antartic**  
+No references found.  
+  
+### **90. Subantarctic Islands**  
+  
+### **91. Antarctic Continent: Antarctica**
