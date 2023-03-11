@@ -15,6 +15,7 @@ _Last updated: 11.iii.2023_
   
 **[British Isles](https://en.wikipedia.org/wiki/British_Isles)**  
   
+  
 ### **11. Middle Europe: Austria, Belgium, Czechoslovakia, Germany, Hungary, Netherlands, Poland, Switzerland**  
 
 **Czechoslovakia (CZE): Czech Republic (CZE-CZ), Slovakia (CZE-SL)**  
@@ -26,6 +27,8 @@ _Last updated: 11.iii.2023_
   
 ### **12. Southwestern Europe: Baleares, Corse, France, Portugal, Sardegna, Spain**  
   
+**Corse (COR-OO):** See France (FRA).  
+  
 **France (FRA): Channel Is. (FRA-CI), France (FRA-FR), Monaco (FRA-MO)**  
 * **2009**. Geoffroy J-J, Iorio E. The French centipede fauna (Chilopoda): updated checklist and distribution in mainland France, Corsica and Monaco. _Soil Organisms_, 81 (3): 671-694. https://www.soil-organisms.org/index.php/SO/article/view/215  
   
@@ -35,12 +38,14 @@ _Last updated: 11.iii.2023_
 * **2017**. Bachvarova D, Vagalinski B, Doichinov A, Stoev P. New records of millipedes and centipedes from Bulgaria, with an annotated checklist of the Bulgarian myriapods. _Zootaxa_, 4263 (3):507-526. https://doi.org/10.11646/zootaxa.4263.3.4  
 
 **Yugoslavia (YUG): Bosnia-Herzegovina (YUG-BH), Croatia (YUG-CR), Kosovo (YUG-KO), Macedonia (YUG-MA), Montenegro (YUG-MN), Serbia (YUG-SE), Slovenia (YUG-SL)**  
+  
 **Slovenia (YUG-SL)**  
 * **2015**. Ravnjak B, Kos I. The current knowledge on centipedes (Chilopoda) in Slovenia: faunistic and ecological records from a national database. In: Tuf IH, Tajovský K (Eds) Proceedings of the 16th International Congress of Myriapodology, Olomouc, Czech Republic. _ZooKeys_, 510: 223-231. https://doi.org/10.3897/zookeys.510.8672  
   
 ### 14. Eastern Europe: Belarus, Baltic States, Krym, Central European Russia, East European Russia, North European Russia, South European Russia, Northwest European Russia, Ukraine**  
 
 **[Baltic states (BLT)](https://en.wikipedia.org/wiki/Baltic_states): Estonia (BLT-ES), Kaliningrad (BLT-KA), Latvia (BLT-LA), Lithuania (BLT-LI)**  
+  
 **Lithuania (BLT-LI)**  
 * **2015**. Tuf I.H., Ivinskis, P., Rimšaitė, J. A checklist of the centipedes (Chilopoda) of Lithuania. _Zootaxa_, 4052 (3): 394-400. https://doi.org/10.11646/zootaxa.4052.3.9  
   
