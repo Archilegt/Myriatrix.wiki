@@ -170,16 +170,21 @@ National University Singapore, Singapore. 29 pp. Uploaded 12 Jun.2013. http://rm
 * **2017**. Ramage T. Checklist of the terrestrial and freshwater arthropods of French Polynesia (Chelicerata; Myriapoda; Crustacea; Hexapoda). _Zoosystema_, 39 (2): 213-225. https://doi.org/10.5252/z2017n2a3 [Marquesas, Society Is., Tuamotu (incl. Gambier Is., Tubuai Is. (= Austral Is.)]  
   
 **Marquesas (MRQ-OO)**  
-* **1935**. Silvestri, F. A further report on Marquesan Myriopoda. _Bernice P. Bishop Museum Bulletin_, 142 (1): 3-11. [Pacific Entomological Survey Publication 8: Marquesan Insects–III] https://www.biodiversitylibrary.org/page/44562466 [Also at: http://hbs.bishopmuseum.org/pubs-online/pdf/bull142-3.pdf]  
+* **1935**. Silvestri F. A further report on Marquesan Myriopoda. _Bernice P. Bishop Museum Bulletin_, 142 (1): 3-11. [Pacific Entomological Survey Publication 8: Marquesan Insects–III] https://www.biodiversitylibrary.org/page/44562466 [Also at: http://hbs.bishopmuseum.org/pubs-online/pdf/bull142-3.pdf]  
   
 **Society Is. (SCI-OO)**  
-* **1934**. Silvestri, F. Myriopoda from the Society Islands. _Bernice P. Bishop Museum Bulletin_, 113 (28): 131-134. [Pacific Entomological survey Publication 6: Society Islands Insects] http://hbs.bishopmuseum.org/pubs-online/pdf/bull113-131.pdf  
+* **1934**. Silvestri F. Myriopoda from the Society Islands. _Bernice P. Bishop Museum Bulletin_, 113 (28): 131-134. [Pacific Entomological survey Publication 6: Society Islands Insects] http://hbs.bishopmuseum.org/pubs-online/pdf/bull113-131.pdf  
   
 ### **62. Northwestern Pacific: Caroline Is., Marcus I., Marianas, Marshall Is., Wake I.**  
   
 ### **63. North-Central Pacific: Hawaii**  
-* **2000**. Shelley, R. M. The centipede order Scolopendromorpha in the Hawaiian Islands (Chilopoda). Bishop Museum Occasional Papers, 64: 39-48. [Records of the Hawaii Biological Survey for 1999. Part 2: notes.] http://hbs.bishopmuseum.org/pdf/op64.pdf  
-  
+* **2004**.  Bonato L., Foddai D., Minelli A., Shelley R. M. The centipede order Geophilomorpha in the Hawaiian Islands (Chilopoda). _Bishop Museum Occasional Papers_, 78: 13-32.
+* **2000**. Zapparoli M., Shelley R. M. The centipede order Lithobiomorpha in the Hawaiian Islands (Chilopoda). I. The epigean fauna. _Bishop Museum Occasional Papers_, 63: 35-49. [Records of the Hawaii Biological Survey for 1999. Part 1: articles.]   
+* **2000**. Shelley R. M. The centipede order Scolopendromorpha in the Hawaiian Islands (Chilopoda). _Bishop Museum Occasional Papers_, 64: 39-48. [Records of the Hawaii Biological Survey for 1999. Part 2: notes.] http://hbs.bishopmuseum.org/pdf/op64.pdf  
+* **2000**. Shelley R. M. The milliped family Haplodesmidae in the Hawaiian Islands, with records of _Prosopodesmus jacobsoni_ from Florida and Louisiana (Diplopoda: Polydesmida). _Bishop Museum Occasional Papers_, 64: 48-49. [Records of the Hawaii Biological Survey for 1999. Part 2: notes.] http://hbs.bishopmuseum.org/pdf/op64.pdf  
+* **1998**. Shelley R. M., Swift S. F. The milliped order Julida in the Hawaiian Islands. _Bishop Museum Occasional Papers_, 56: 38-43.
+* **1998**. Shelley R. M., Bauer S. B., Swift S. F. The milliped family Paradoxosomatidae in the Hawaiian Islands (Diplopoda: Polydesmida). _Bishop Museum Occasional Papers_, 56: 43-53.
+* **1961**. Scheller U. Studies on the Symphylid Fauna of the Hawaiian Islands. _Proceedings of the Hawaiian Entomological Society_, 17: 443-456.
   
 ## **7. Northern America**  
 ### **Canada**  
