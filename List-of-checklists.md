@@ -87,7 +87,13 @@ National University Singapore, Singapore. 29 pp. Uploaded 12 Jun.2013. http://rm
 ### **Russian Caucassus**  
 * **2016**. Korobushkin, D. I., Semenyuk, I. I., Tuf, I. H. An annotated checklist of the Chilopoda and Diplopoda (Myriapoda) of the Abrau Peninsula, northwestern Caucasus, Russia. Biodiversity Data Journal 4: e7308. https://doi.org/10.3897/BDJ.4.e7308  
   
-## **Europe**  
+## **1. Europe**  
+
+### **12 Southwestern Europe: Baleares, Corse, France, Portugal, Sardegna, Spain**  
+  
+**France (FRA): Channel Is. (FRA-CI), France (FRA-FR), Monaco (FRA-MO)**  
+* **2009**. Geoffroy J-J, Iorio E. The French centipede fauna (Chilopoda): updated checklist and distribution in mainland France, Corsica and Monaco. _Soil Organisms_, 81 (3): 671-694. https://www.soil-organisms.org/index.php/SO/article/view/215  
+
 ### **Bulgaria**  
 * **2017**. Bachvarova D, Vagalinski B, Doichinov A, Stoev P. New records of millipedes and centipedes from Bulgaria, with an annotated checklist of the Bulgarian myriapods. _Zootaxa_, 4263 (3):507-526. https://doi.org/10.11646/zootaxa.4263.3.4  
 
