@@ -178,8 +178,8 @@ National University Singapore, Singapore. 29 pp. Uploaded 12 Jun.2013. http://rm
 ### **62. Northwestern Pacific: Caroline Is., Marcus I., Marianas, Marshall Is., Wake I.**  
   
 ### **63. North-Central Pacific: Hawaii**  
+* **2000**. Shelley, R. M. The centipede order Scolopendromorpha in the Hawaiian Islands (Chilopoda). Bishop Museum Occasional Papers, 64: 39-48. [Records of the Hawaii Biological Survey for 1999. Part 2: notes.] http://hbs.bishopmuseum.org/pdf/op64.pdf  
   
-
   
 ## **7. Northern America**  
 ### **Canada**  
