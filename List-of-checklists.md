@@ -1,5 +1,5 @@
 This is a running list on checklists of Myriapoda and Onychophora at country or regional levels. It is meant to be organized by region, country, and year, with the most recent checklist immediately below the name of the region or country.  
-Alignment of this list with the [World Geographical Scheme for Recording Plant Distributions](https://en.wikipedia.org/wiki/World_Geographical_Scheme_for_Recording_Plant_Distributions) is in progress.  
+Alignment of this list with the [World Geographical Scheme for Recording Plant Distributions](https://en.wikipedia.org/wiki/World_Geographical_Scheme_for_Recording_Plant_Distributions) is implemented for Europe, Africa, and Asia Tropical. It is in progress for other continents/regions.  
   
 **Acknowledgements:**  
 Recent checklists of Diplopoda from Cambodia, India, Laos, Myanmar, Thailand, and Vietnam were brought to my attention by [Dr. Parin Jirapatrasilp](http://www.wikidata.org/entity/Q27881497). Bibliographic information provided by [Dr. Ivan Hadrián Tuf](http://www.wikidata.org/entity/Q22106789) improved three references from Middle Europe. Dr. Tuf also contributed three references (Baltic states: 1, Middle Asia: 1, Russia: 1).  
@@ -53,6 +53,40 @@ _Last updated: 11.iii.2023_
 **Lithuania (BLT-LI)**  
 * **2015**. Tuf I.H., Ivinskis, P., Rimšaitė, J. A checklist of the centipedes (Chilopoda) of Lithuania. _Zootaxa_, 4052 (3): 394-400. https://doi.org/10.11646/zootaxa.4052.3.9  
   
+## **2. Africa**  
+  
+### **20. Northern Africa**  
+  
+### **21. Macaronesia**  
+  
+### **22. West Tropical Africa**  
+  
+### **23. West-Central Tropical Africa: Burundi, Cabinda, Central African Republic, Cameroon, Congo, Equatorial Guinea, Gabon, Gulf of Guinea Is., Rwanda, Zaïre**  
+  
+**Cameroon (CMN-OO)**  
+* **2020**. Mbenoun Masse, P. S., Makon, S. D. An updated checklist of the Centipedes (Myriapoda Chilopoda) of Cameroon, with new distribution records. _Biodiversity Journal_, 11 (3): 671-678. https://doi.org/10.31396/Biodiv.Jour.2020.11.3.671.678  
+  
+### **24. Northeast Tropical Africa**  
+  
+### **25. East Tropical Africa: Kenya, Tanzania, Uganda**  
+  
+**Tanzania (TAN-OO)**  
+* **2016**. Enghoff H., Hoffman, R. L., Howell, K. M. Checklist of the millipedes (Diplopoda) of Tanzania. _Journal of East African Natural History_, 105 (1): 51-113. https://doi.org/10.2982/028.105.0103  
+  
+### **26. South Tropical Africa**  
+  
+### **27. Southern Africa**  
+  
+### **28. Middle Atlantic Ocean**  
+  
+### **29. Western Indian Ocean: Aldabra, Chagos Archipelago, Comoros, Mauritius, Mozambique Channel Is., Madagascar, Réunion, Rodrigues, Seychelles**  
+  
+**Mauritius (MAU-OO) and Rodrigues (ROD-OO)**  
+* **2002**. Lewis JGE. The scolopendromorph centipedes of Mauritius and Rodrigues and their adjacent islets (Chilopoda: Scolopendromorpha). _Journal of Natural History_, 36 (1): 79–106. https://doi.org/10.1080/00222930110098508  
+  
+### **Seychelles (SEY-OO)**  
+* **2010**. Bonato L, Minelli A. The geophilomorph centipedes of the Seychelles (Chilopoda: Geophilomorpha). _Phelsuma_, 18: 9-38. https://www.researchgate.net/publication/267233512  
+  
 ## **North America**  
 ### **Canada**  
 * **2021**. Langor, D. W., & Langor, S. D. The biota of Canada: checklist of the centipedes of Canada (Myriapoda: Chilopoda). _The Canadian Entomologist_, 154 (1), E8. https://doi.org/10.4039/tce.2021.58  
@@ -79,55 +113,57 @@ _Last updated: 11.iii.2023_
 ### **Ecuador**  
 * **1992**. Shear WA, Peck SB. Centipeds (Chilopoda) and Symphyla of the Galápagos Islands, Ecuador. _Canadian Journal of Zoology_, 70 (11): 2260-2274. [Contribution No. 458 from the Charles Darwin Foundation] https://doi.org/10.1139/z92-303  
   
-## **Africa**  
-### **Cameroon**  
-* **2020**. Mbenoun Masse, P. S., Makon, S. D. An updated checklist of the Centipedes (Myriapoda Chilopoda) of Cameroon, with new distribution records. _Biodiversity Journal_, 11 (3): 671-678. https://doi.org/10.31396/Biodiv.Jour.2020.11.3.671.678  
+## **4. Asia-Tropical**  
   
-### **Tanzania**  
-* **2016**. Enghoff H., Hoffman, R. L., Howell, K. M. Checklist of the millipedes (Diplopoda) of Tanzania. _Journal of East African Natural History_, 105 (1): 51-113. https://doi.org/10.2982/028.105.0103  
+### **40. Indian Subcontinent: Assam, Bangladesh, East Himalaya, India, Laccadive Is., Maldives, Nepal, Pakistan, Sri Lanka, West Himalaya**  
   
-## **Indian Ocean**  
-### **Christmas Island**  
+**India (IND)**  
+* **2016**. Golovatch, S. I. and T. Wesener. A species checklist of the millipedes (Myriapoda, Diplopoda) of India. _Zootaxa_, 4129 (1): 1-75. https://doi.org/10.11646/zootaxa.4129.1.1 [Book]  
+  
+**Sri Lanka (SRL-OO)**  
+* **2016**. Dissanayake DSB, Thewarage LD, Wickramasinghe S. An annotated checklist of centipedes (Myriapoda: Chilopoda) of Sri Lanka. _NeBIO_, 7 (3): 71-77. https://www.researchgate.net/publication/306184743  
+* **2016**. Zoysa HKS de, Nguyen AD, Wickramasinghe S. Annotated checklist of millipedes (Myriapoda: Diplopoda) of Sri Lanka. _Zootaxa_, 4061 (5): 451-482. https://doi.org/10.11646/zootaxa.4061.5.1  
+  
+### **41. Indo-China: Andaman Is., Cambodia, Laos, Myanmar, Nicobar Is., South China Sea, Thailand, Vietnam**  
+  
+**Cambodia (CBD-OO)**  
+* **2015**. Likhitrakarn N., Golovatch S. I., Panha S. A checklist of the millipedes (Diplopoda) of Cambodia. _Zootaxa_, 3973 (1): 175-184. https://doi.org/10.11646/zootaxa.3973.1.7  
+  
+**Laos (LAO-OO)**  
+* **2014**. Likhitrakarn N., Golovatch S. I., Panha S. A checklist of the millipedes (Diplopoda) of Laos. _Zootaxa_, 3754 (4): 473-482. https://doi.org/10.11646/zootaxa.3754.4.8  
+  
+**Myanmar (MYA-OO)**  
+* **2017**. Likhitrakarn N., Jirapatrasilp P., Golovatch S. I., Panha S. A checklist of the millipedes (Diplopoda) of Myanmar, with an updated list of Leonardo Fea’s collecting localities. _Zootaxa_, 4350 (1): 1-46. https://doi.org/10.11646/zootaxa.4350.1.1  
+  
+**Thailand (THA-OO)**  
+* **2005**. Enghoff H. The millipedes of Thailand (Diplopoda). _Steenstrupia_, 29: 87-103. https://www.researchgate.net/publication/237344274  
+  
+**Vietnam (VIE-OO)**  
+* **2013**. Tran BTT, LE SX, Nguyen AD. An annotated checklist of centipedes (Chilopoda) of Vietnam. _Zootaxa_, 3722 (2): 219-244. https://doi.org/10.11646/zootaxa.3722.2.6  
+* **2004**. Enghoff H, Golovatch SI, Nguyen AD. A review of the millipede fauna of Vietnam. _Arthropoda Selecta_, 13 (1-2): 29-43. https://kmkjournals.com/upload/PDF/ArthropodaSelecta/13/13_1%20029_043%20Enghoff%20Golov.pdf  
+  
+### **42. Malesia: Borneo, Cocos (Keeling) Is., Jawa, Lesser Sunda Is., Malaya, Maluku, Philippines, Sulawesi, Sumatera, Christmas I.**  
+  
+**Malaya (MLY): Peninsular Malaysia (MLY-PM), Singapore (MLY-SI)**  
+  
+**Singapore**  
+* **2013**. Decker P. Annotated Checklist of the Millipedes (Diplopoda) and Centipedes (Chilopoda) of Singapore. Raffles Museum of Biodiversity Research,
+National University Singapore, Singapore. 29 pp. Uploaded 12 Jun.2013. http://rmbr.nus.edu.sg/raffles_museum_pub/myriapods_checklist_singapore.pdf. [Book]  
+  
+**Christmas Island (XMS-OO)**  
 * **2014**. Waldock JM, Lewis JGE. Recent collections of centipedes from Christmas Island (Myriapoda: Chilopoda). _The Raffles Bulletin of Zoology Supplement_, 30: 71–80. https://lkcnhm.nus.edu.sg/wp-content/uploads/sites/10/app/uploads/2017/06/S30_C11_71_80.pdf  
   
-### **Mauritius**  
-* **2002**. Lewis JGE. The scolopendromorph centipedes of Mauritius and Rodrigues and their adjacent islets (Chilopoda: Scolopendromorpha). _Journal of Natural History_, 36 (1): 79–106. https://doi.org/10.1080/00222930110098508  
+### **43. Papuasia: Bismarck Archipelago (BIS-OO), New Guinea (NWG), Solomon Is. (SOL)**  
   
-### **Seychelles**  
-* **2010**. Bonato L, Minelli A. The geophilomorph centipedes of the Seychelles (Chilopoda: Geophilomorpha). _Phelsuma_, 18: 9-38. https://www.researchgate.net/publication/267233512  
+* **2016**. Schileyko AA, Stoev PE. Scolopendromorpha of New Guinea and adjacent islands (Myriapoda, Chilopoda). _Zootaxa_, 4147 (3): 247-280. http://doi.org/10.11646/zootaxa.4147.3.3  
+  
   
 ## **Asia**  
 
 ### **Middle Asia: Kazakhstan, Uzbekistan, Turkmenistan, Tajikistan, Kyrgyzstan**  
 * **2022**. Dyachkov, Y. V., Farzalieva, G. S., Tuf, I. H. An annotated checklist of centipedes (Chilopoda) of Middle Asian countries, part 1. Lithobiomorpha. _Zootaxa_, 5100 (2): 151–188. https://doi.org/10.11646/zootaxa.5100.2.1  
 
-### **Cambodia**  
-* **2015**. Likhitrakarn N., Golovatch S. I., Panha S. A checklist of the millipedes (Diplopoda) of Cambodia. _Zootaxa_, 3973 (1): 175-184. https://doi.org/10.11646/zootaxa.3973.1.7  
-  
-### **India**  
-* **2016**. Golovatch, S. I. and T. Wesener. A species checklist of the millipedes (Myriapoda, Diplopoda) of India. _Zootaxa_, 4129 (1): 1-75. https://doi.org/10.11646/zootaxa.4129.1.1 [Book]  
-  
-### **Laos**  
-* **2014**. Likhitrakarn N., Golovatch S. I., Panha S. A checklist of the millipedes (Diplopoda) of Laos. _Zootaxa_, 3754 (4): 473-482. https://doi.org/10.11646/zootaxa.3754.4.8  
-  
-### **Myanmar**  
-* **2017**. Likhitrakarn N., Jirapatrasilp P., Golovatch S. I., Panha S. A checklist of the millipedes (Diplopoda) of Myanmar, with an updated list of Leonardo Fea’s collecting localities. _Zootaxa_, 4350 (1): 1-46. https://doi.org/10.11646/zootaxa.4350.1.1  
-  
-### **Singapore**  
-* **2013**. Decker P. Annotated Checklist of the Millipedes (Diplopoda) and Centipedes (Chilopoda) of Singapore. Raffles Museum of Biodiversity Research,
-National University Singapore, Singapore. 29 pp. Uploaded 12 Jun.2013. http://rmbr.nus.edu.sg/raffles_museum_pub/myriapods_checklist_singapore.pdf. [Book]  
-  
-### **Sri Lanka**  
-* **2016**. Dissanayake DSB, Thewarage LD, Wickramasinghe S. An annotated checklist of centipedes (Myriapoda: Chilopoda) of Sri Lanka. _NeBIO_, 7 (3): 71-77. https://www.researchgate.net/publication/306184743  
-* **2016**. Zoysa HKS de, Nguyen AD, Wickramasinghe S. Annotated checklist of millipedes (Myriapoda: Diplopoda) of Sri Lanka. _Zootaxa_, 4061 (5): 451-482. https://doi.org/10.11646/zootaxa.4061.5.1  
-  
-### **Thailand**  
-* **2005**. Enghoff H. The millipedes of Thailand (Diplopoda). _Steenstrupia_, 29: 87-103. https://www.researchgate.net/publication/237344274  
-  
-### **Vietnam**  
-* **2013**. Tran BTT, LE SX, Nguyen AD. An annotated checklist of centipedes (Chilopoda) of Vietnam. _Zootaxa_, 3722 (2): 219-244. https://doi.org/10.11646/zootaxa.3722.2.6  
-* **2004**. Enghoff H, Golovatch SI, Nguyen AD. A review of the millipede fauna of Vietnam. _Arthropoda Selecta_, 13 (1-2): 29-43. https://kmkjournals.com/upload/PDF/ArthropodaSelecta/13/13_1%20029_043%20Enghoff%20Golov.pdf  
-  
+
 ## **Asia/Europe, Caucasus**  
 ### **Georgia**  
 * **2020**. Kokhia MS, Golovatch SI. Diversity and distribution of the millipedes (Diplopoda) of Georgia, Caucasus. In: Korsós Z, Dányi L (Eds) Proceedings of the 18th International Congress of Myriapodology, Budapest, Hungary. _ZooKeys_, 930: 199-219. https://doi.org/10.3897/zookeys.930.47490  
@@ -139,9 +175,7 @@ National University Singapore, Singapore. 29 pp. Uploaded 12 Jun.2013. http://rm
 
 
 ## **Oceania**  
-### **New Guinea**  
-* **2016**. Schileyko AA, Stoev PE. Scolopendromorpha of New Guinea and adjacent islands (Myriapoda, Chilopoda). _Zootaxa_, 4147 (3): 247-280. http://doi.org/10.11646/zootaxa.4147.3.3  
-  
+
 ### **French Polynesia**  
 * **2017**. Ramage T. Checklist of the terrestrial and freshwater arthropods of French Polynesia (Chelicerata; Myriapoda; Crustacea; Hexapoda). _Zoosystema_, 39 (2): 213-225. https://doi.org/10.5252/z2017n2a3  
 * **1935**. Silvestri, F. A further report on Marquesan Myriopoda. _Bernice P. Bishop Museum Bulletin_, 142 (1): 3-11. [Pacific Entomological Survey Publication 8: Marquesan Insects–III] https://www.biodiversitylibrary.org/page/44562466 [Also at: http://hbs.bishopmuseum.org/pubs-online/pdf/bull142-3.pdf]  
