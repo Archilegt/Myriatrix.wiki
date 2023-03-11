@@ -189,7 +189,7 @@ National University Singapore, Singapore. 29 pp. Uploaded 12 Jun.2013. http://rm
 ### **Mexico**  
 * **2020**. Bueno-Villegas, J. & F.G. Cupul-Magaña. Actualización del Catálogo de Autoridades Taxonómicas (CAT) de Myriapoda en México. Universidad de Guadalajara, Centro Universitario de la Costa. Informe final SNIB-CONABIO, Proyecto No. KT009. Ciudad de México. http://www.conabio.gob.mx/institucion/cgi-bin/datos2.cgi?Letras=KT&Numero=9  
   
-## **8 Southern America**  
+## **8. Southern America**  
   
 ### **80. Central America: Belize, Costa Rica, Central American Pacific Is., El Salvador, Guatemala, Honduras, Nicaragua, Panama**  
   
