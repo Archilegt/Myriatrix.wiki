@@ -19,6 +19,8 @@ _Last updated: 11.iii.2023_
 ### **11. Middle Europe: Austria, Belgium, Czechoslovakia, Germany, Hungary, Netherlands, Poland, Switzerland**  
 
 **Czechoslovakia (CZE): Czech Republic (CZE-CZ), Slovakia (CZE-SL)**  
+  
+**Czech Republic (CZE-CZ)**  
 * **2016**. Tajovský K., Tuf I.H. An annotated checklist of the millipedes (Diplopoda) recorded in the Czech Republic. _Acta Societatis Zoologicae Bohemicae_, 80 (1): 33-37. http://myriapoda.upol.cz/assets/aszb/Tajovsky+Tuf2016.pdf  
 * **2016**. Tuf I.H., Tajovský K. An annotated checklist of the centipedes (Chilopoda) recorded in the Czech Republic. _Acta Societatis Zoologicae Bohemicae_, 80 (1): 45-50. http://myriapoda.upol.cz/assets/aszb/Tuf+Tajovsky2016.pdf  
   
