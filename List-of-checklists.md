@@ -5,10 +5,10 @@ This list is aligned with the [World Geographical Scheme for Recording Plant Dis
 Recent checklists of Diplopoda from Cambodia, India, Laos, Myanmar, Thailand, and Vietnam were brought to my attention by [Dr. Parin Jirapatrasilp](http://www.wikidata.org/entity/Q27881497). Bibliographic information provided by [Dr. Ivan Hadrián Tuf](http://www.wikidata.org/entity/Q22106789) improved three references from Middle Europe. Dr. Tuf also contributed three references (Baltic states: 1, Middle Asia: 1, Russia: 1).  
   
 **References:**  
-Brummitt R. K. (2001): World Geographic Scheme for Recording Plant Distributions, Edition 2. Hunt Institute for Botanical Documentation, Carnegie Mellon University (Pittsburgh). http://rs.tdwg.org/wgsrpd/doc/data/  
-Holt B. G., Jean-Philippe Lessard, Michael K. Borregaard, Susanne A. Fritz, Miguel B. Araújo, Dimitar Dimitrov, Pierre-Henri Fabre, Catherine H. Graham, Gary R. Graves, Knud A. Jønsson, David Nogués-Bravo, Zhiheng Wang, Robert J. Whittaker, Jon Fjeldså and Carsten Rahbek (2012) [2013]: An update of Wallace's zoogeographic regions of the world. _Science_, 339 (6115): 74–78. https://doi.org/10.1126/science.1228282  
-Morrone J. J. (2014): Biogeographical regionalisation of the Neotropical region. _Zootaxa_, 3782: 1–110.  
-Morrone J. J. (2015): Biogeographical regionalisation of the world: A reappraisal. _Australian Systematic Botany_, 28: 81–90.  
+* Brummitt R. K. (2001): World Geographic Scheme for Recording Plant Distributions, Edition 2. Hunt Institute for Botanical Documentation, Carnegie Mellon University (Pittsburgh). http://rs.tdwg.org/wgsrpd/doc/data/  
+* Holt B. G., Jean-Philippe Lessard, Michael K. Borregaard, Susanne A. Fritz, Miguel B. Araújo, Dimitar Dimitrov, Pierre-Henri Fabre, Catherine H. Graham, Gary R. Graves, Knud A. Jønsson, David Nogués-Bravo, Zhiheng Wang, Robert J. Whittaker, Jon Fjeldså and Carsten Rahbek (2012) [2013]: An update of Wallace's zoogeographic regions of the world. _Science_, 339 (6115): 74–78. https://doi.org/10.1126/science.1228282  
+* Morrone J. J. (2014): Biogeographical regionalisation of the Neotropical region. _Zootaxa_, 3782: 1–110.  
+* Morrone J. J. (2015): Biogeographical regionalisation of the world: A reappraisal. _Australian Systematic Botany_, 28: 81–90.  
   
 _Last updated: 13.iii.2023_  
   
