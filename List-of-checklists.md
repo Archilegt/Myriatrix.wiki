@@ -10,7 +10,7 @@ Recent checklists of Diplopoda from Cambodia, India, Laos, Myanmar, Thailand, an
 * Morrone J. J. (2014): Biogeographical regionalisation of the Neotropical region. _Zootaxa_, 3782: 1–110.  
 * Morrone J. J. (2015): Biogeographical regionalisation of the world: A reappraisal. _Australian Systematic Botany_, 28: 81–90.  
   
-_Last updated: 13.iii.2023_  
+_Last updated: 14.iii.2023_  
   
 ## **1. Europe**  
   
@@ -208,6 +208,7 @@ National University Singapore, Singapore. 29 pp. Uploaded 12 Jun.2013. http://rm
   
 **Cuba (CUB-OO)**  
 * **2014**. Martínez-Muñoz, C. A. El despertar de los gigantes: Revisión taxonómica preliminar de los ciempiés escolopendromorfos (Chilopoda: Scolopendromorpha) de la República de Cuba. Boletín de la Sociedad Entomológica Aragonesa, 55: 185-192.  
+* **1990**. Díaz Azpiazu, M. & C. Rodríguez Aragonés. Primer registro de paurópodos (Miriapoda: Pauropoda) en Cuba. Revista Biología, 4 (1): 83-85.  
 * **1977**. Matic, Z., Ş. Negrea & C. Fundora Martínez. Recherches sur les Chilopodes hypogés de Cuba. II. pp. 277-301. In: _Résultats des expéditions biospéologiques cubano-roumaines à Cuba_, II. Ed. Academiei. Bucureşti. 420 pp.  
   
 **Dominican Republic (DOM-OO) and Haiti (HAI-HA)**  
