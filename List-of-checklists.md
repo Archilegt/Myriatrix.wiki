@@ -61,7 +61,10 @@ _Last updated: 14.iii.2023_
   
 ## **2. Africa**  
   
-### **20. Northern Africa**  
+### **20. Northern Africa: Algeria, Egypt, Libya, Morocco, Tunisia, Western Sahara**  
+
+**Tunisia (TUN-OO)**  
+* **2008**. Akkari N, Stoev P, Lewis J. The scolopendromorph centipedes (Chilopoda, Scolopendromorpha) of Tunisia: taxonomy, distribution and habitats. _ZooKeys_, 3: 77-102. https://doi.org/10.3897/zookeys.3.51  
   
 ### **21. Macaronesia**  
   
