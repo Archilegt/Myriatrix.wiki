@@ -33,7 +33,7 @@ ICZN (1999): International Code of Zoological Nomenclature. 4th Edition. The Int
 ICZN (2012): Amendment of Articles 8, 9, 10, 21 and 78 of the International Code of Zoological Nomenclature to expand and refine methods of publication. _ZooKeys_, 219: 1-10. https://doi.org/10.3897/zookeys.219.3944 Also published in [Zootaxa](https://www.mapress.com/zootaxa/2012/f/zt03450p007.pdf).  
 Krell, F.-T. (2013): Open-access journals are now open for discoveries of new plants and animals. _European Science Editing_, 39 (1): 11-12. http://europeanscienceediting.org.uk/articles/open-access-journals-are-now-open-for-discoveries-of-new-plants-and-animals/  
   
-_Last updated: 5.ii.2023_
+_Last updated: 1.iv.2023_
   
   
 # **List of resources:**  
@@ -48,6 +48,8 @@ For additional (but summarized) information on the publication series of the Nat
 **Annals and Magazine of Natural History**: Exact publication dates for the Annals and related journals are recorded in: Evenhuis, N. L. (2003): Publication and dating of the journals forming the Annals and Magazine of Natural History and the Journal of Natural History. _Zootaxa_, 385: 1–68. https://doi.org/10.11646/zootaxa.385.1.1  
   
 **Annals of the New York Academy of Sciences**: The 16-page signatures are dated down to month at the bottom of the first page of the signature. See for example volume 9, signature 1, which is dated as published in October 1895 (https://www.biodiversitylibrary.org/page/35260543).  
+  
+**Annals of the Transvaal Museum - Mededelingen van het Transvaal Museum**: Exact publication dates for the Annals parts can be found on the cover page of each part. See example for volume 7, part 4 at [BHL](https://www.biodiversitylibrary.org/page/50361787).  
   
 **Arbeiten über morphologische und taxonomische Entomologie aus Berlin-Dahlem**: Exact publication dates are printed on the contents page of every issue. Example for volume 5, number 1 at the [Entomologische Bibliothek - SDEI](http://sdei.senckenberg.de/~openaccess/01925.pdf).  
   
@@ -108,6 +110,8 @@ Nagel, P. & Grieder, L. (2019): Herrich-Schäffer’s Deutschlands Insecten ... 
   
 **Faunae Insectorum Germanicae ... (1823)**  
 Nagel, P. & Grieder, L. (2019): Herrich-Schäffer’s Deutschlands Insecten ... (1829–1844), the associate publication of Koch’s Deutschlands Crustaceen ... (1835–1844), and Heft 110 (1823) of Panzer’s Faunae Insectorum Germanicae ...: bibliographic notes and dating. _Sherbornia_, 5 (1): 1–156. http://hbs.bishopmuseum.org/dating/sherbornia/issue5.html  
+  
+**Field Museum of Natural History, Zoological Series**: Exact publication dates for the numbers can be found on the cover page of each number. See example for volume 28, number 4 at [BHL](https://www.biodiversitylibrary.org/page/2784343).   
   
 **Godeffroy Museum Sales Catalogs**: Historical and bibliographical information on the Godeffroy Catalogs can be found in: Bieler, R & R. E. Petit (2012): Molluscan taxa in the publications of the Museum Godeffroy of Hamburg, with a discussion of the Godeffroy Sales Catalogs (1864–1884), the Journal des Museum Godeffroy (1873–1910), and a history of the museum. _Zootaxa_, 3511. Magnolia Press, New Zealand, 80 pp. ISBN 978-1-77557-022-6 (paperback). https://doi.org/10.11646/zootaxa.3511.1.1  
   
