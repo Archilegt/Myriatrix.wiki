@@ -75,7 +75,7 @@ _Last updated: 10.iv.2023_
 **Cameroon (CMN-OO)**  
 * **2020**. Mbenoun Masse, P. S., Makon, S. D. An updated checklist of the Centipedes (Myriapoda Chilopoda) of Cameroon, with new distribution records. _Biodiversity Journal_, 11 (3): 671-678. https://doi.org/10.31396/Biodiv.Jour.2020.11.3.671.678  
   
-### **24. Northeast Tropical Africa**  
+### **24. Northeast Tropical Africa: Chad, Djibouti, Eritrea, Ethiopia, Socotra, Somalia, Sudan**  
   
 ### **25. East Tropical Africa: Kenya, Tanzania, Uganda**  
   
