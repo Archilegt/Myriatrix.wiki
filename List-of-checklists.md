@@ -10,7 +10,7 @@ Recent checklists of Diplopoda from Cambodia, India, Laos, Myanmar, Thailand, an
 * Morrone J. J. (2014): Biogeographical regionalisation of the Neotropical region. _Zootaxa_, 3782: 1–110.  
 * Morrone J. J. (2015): Biogeographical regionalisation of the world: A reappraisal. _Australian Systematic Botany_, 28: 81–90.  
   
-_Last updated: 14.iii.2023_  
+_Last updated: 10.iv.2023_  
   
 ## **1. Europe**  
   
@@ -68,7 +68,7 @@ _Last updated: 14.iii.2023_
   
 ### **21. Macaronesia**  
   
-### **22. West Tropical Africa**  
+### **22. West Tropical Africa: Benin, Burkina, Gambia (The), Ghana, Guinea-Bissau, Guinea, Ivory Coast, Liberia, Mali, Mauritania, Nigeria, Niger, Senegal, Sierra Leone, Togo**  
   
 ### **23. West-Central Tropical Africa: Burundi, Cabinda, Central African Republic, Cameroon, Congo, Equatorial Guinea, Gabon, Gulf of Guinea Is., Rwanda, Zaïre**  
   
