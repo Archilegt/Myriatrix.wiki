@@ -82,7 +82,7 @@ _Last updated: 10.iv.2023_
 **Tanzania (TAN-OO)**  
 * **2016**. Enghoff H., Hoffman, R. L., Howell, K. M. Checklist of the millipedes (Diplopoda) of Tanzania. _Journal of East African Natural History_, 105 (1): 51-113. https://doi.org/10.2982/028.105.0103  
   
-### **26. South Tropical Africa**  
+### **26. South Tropical Africa: Angola, Malawi, Mozambique, Zambia, Zimbabwe**  
   
 ### **27. Southern Africa**  
   
