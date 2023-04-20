@@ -33,7 +33,7 @@ ICZN (1999): International Code of Zoological Nomenclature. 4th Edition. The Int
 ICZN (2012): Amendment of Articles 8, 9, 10, 21 and 78 of the International Code of Zoological Nomenclature to expand and refine methods of publication. _ZooKeys_, 219: 1-10. https://doi.org/10.3897/zookeys.219.3944 Also published in [Zootaxa](https://www.mapress.com/zootaxa/2012/f/zt03450p007.pdf).  
 Krell, F.-T. (2013): Open-access journals are now open for discoveries of new plants and animals. _European Science Editing_, 39 (1): 11-12. http://europeanscienceediting.org.uk/articles/open-access-journals-are-now-open-for-discoveries-of-new-plants-and-animals/  
   
-_Last updated: 1.iv.2023_
+_Last updated: 20.iv.2023_
   
   
 # **List of resources:**  
@@ -184,6 +184,8 @@ Dickinson, E.C. (2005), The _Proceedings of the Zoological Society of London_, 1
   
 **Transactions of the Zoological Society of London**: Exact publication dates are recorded in: Duncan, F.M. (1937): On the dates of publication of the Society’s ‘Proceedings,’ 1859–1926. With an appendix containing the dates of publication of 'Proceedings,' 1830–1858, compiled by the late F.H. Waterhouse, and of the ‘Transactions,’ 1833–1869, by the late Henry Peavot, originally published in P.Z.S. 1893, 1913. _Proceedings of the Zoological Society of London_, (section A), 107: 71–84. https://doi.org/10.1111/j.1469-7998.1937.tb08500.x  
   
+**Veröffentlichungen aus dem Übersee-Museum Bremen, Reihe A**: Exact publication dates recorded on the top right corner of the first page of an article.  
+    
 **Zoologica: scientific contributions of the New York Zoological Society**: Exact publication dates for the parts of each volume are given in the table of contents of the respective volume, and on the cover page of each part. See examples of dates in the table of contents of volume 32, parts 1-4, at [BHL](https://www.biodiversitylibrary.org/page/50978764). See example of date on the cover page of volume 32, part 1, at [BHL](https://www.biodiversitylibrary.org/page/50978765).  
   
 **Zoologischer Anzeiger**: Exact publication dates of the numbers are recorded in the table of contents appearing on the first page of each number. Reprints of individual articles bear the exact publication date of the corresponding number. See example of exact date for vol. 34, number 5, at [BHL](https://www.biodiversitylibrary.org/page/30144132).
