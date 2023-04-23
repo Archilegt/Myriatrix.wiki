@@ -33,7 +33,7 @@ ICZN (1999): International Code of Zoological Nomenclature. 4th Edition. The Int
 ICZN (2012): Amendment of Articles 8, 9, 10, 21 and 78 of the International Code of Zoological Nomenclature to expand and refine methods of publication. _ZooKeys_, 219: 1-10. https://doi.org/10.3897/zookeys.219.3944 Also published in [Zootaxa](https://www.mapress.com/zootaxa/2012/f/zt03450p007.pdf).  
 Krell, F.-T. (2013): Open-access journals are now open for discoveries of new plants and animals. _European Science Editing_, 39 (1): 11-12. http://europeanscienceediting.org.uk/articles/open-access-journals-are-now-open-for-discoveries-of-new-plants-and-animals/  
   
-_Last updated: 20.iv.2023_
+_Last updated: 23.iv.2023_
   
   
 # **List of resources:**  
@@ -148,7 +148,7 @@ Cowan, C. F. (1969): Notes on Griffith's Animal Kingdom of Cuvier (1824-1835). _
   
 **Proceedings of the Biological Society of Washington**: Exact publication dates are printed on the first page of each article. See example for volume 71, article 38 at [BHL](https://www.biodiversitylibrary.org/page/34647906).  
   
-**Proceedings of the Entomological Society of Washington**: Exact publication dates (mailing dates) are printed on the back cover page of each issue. See example for volume 79, issue 3 (for July 1977, mailed August 5, 1977) at [BHL](https://www.biodiversitylibrary.org/page/16301728).  
+**Proceedings of the Entomological Society of Washington**: Exact publication dates (mailing dates) are printed on the issues. See example of mailing date printed on [one front matter page](https://www.biodiversitylibrary.org/page/16262313) of volume 70, issue 4, for December 1968, mailed on December 18, 1968. See example of mailing date printed on [the back cover page](https://www.biodiversitylibrary.org/page/16301728) of volume 79, issue 3, for July 1977, mailed August 5, 1977).  
   
 **Proceedings of the Linnean Society of London**: See Jackson (1888: [v](https://www.biodiversitylibrary.org/page/60812664), vii) for publication dates from 9.iii.1839 to 10.x.1886. See Kappel (1896: [v](https://www.biodiversitylibrary.org/page/31590265), vii-viii) for publication dates from 9.iii.1839 to viii.1891.  
 Jackson, B. D. (1888): General index to the first twenty volumes of the Journal (Botany), and the botanical portion of the Proceedings, November 1838 to June 1886, of the Linnean Society. Taylor & Francis, London, vii + 428 pp. https://www.biodiversitylibrary.org/item/291945  
