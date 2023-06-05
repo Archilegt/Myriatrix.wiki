@@ -3,7 +3,7 @@ For printed checklists see the [List of checklists](https://github.com/Archilegt
   
 Acknowledgements:  
   
-Last updated: _11.iii.2023_  
+Last updated: _05.vi.2023_  
   
 
 * **Denmark**  
@@ -32,4 +32,4 @@ Gargominy, O., Tercerie, S., Régnier, C., Dupont, P., Daszkiewicz, P., Antonett
 The checklist of the terrestrial and freshwater arthropods of French Polynesia is available online as part of the French national taxonomic database Taxref (http://inpn.mnhn.fr/programme/referentiel-taxonomique-taxref).
 
 * **The Netherlands**  
-Naturalis Biodiversity Center and the European Invertebrate Survey - the Netherlands (EIS), supported by the Dutch Ministry of Economic Affairs, Agriculture and Innovation and NLBIF, maintain the [Dutch Species Register](http://www.nederlandsesoorten.nl/), a flagship instance of the virtual research environment Linnaeus. The Dutch Species Register includes a [taxonomic backbone on Myriapoda](https://www.nederlandsesoorten.nl/linnaeus_ng/app/views/species/nsr_taxon.php?id=178908)
+Naturalis Biodiversity Center and the European Invertebrate Survey - the Netherlands (EIS), supported by the Dutch Ministry of Economic Affairs, Agriculture and Innovation and the Netherlands Biodiversity Information Facility (NLBIF), maintain the [Dutch Species Register](http://www.nederlandsesoorten.nl/), a flagship instance of the virtual research environment Linnaeus. The Dutch Species Register includes a [taxonomic backbone on Myriapoda](https://www.nederlandsesoorten.nl/linnaeus_ng/app/views/species/nsr_taxon.php?id=178908)
