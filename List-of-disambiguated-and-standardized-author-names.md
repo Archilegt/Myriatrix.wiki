@@ -70,6 +70,11 @@ Label Name: C. Mtnez
 Wikidata ID: https://www.wikidata.org/wiki/Q104006568  
 Remarks: Martínez is from the father, Muñoz is from the mother. Both consistently used hyphenated by the author across published works.  
   
+**Milne-Edwards**  
+Henri Milne-Edwards (23.10.1800 – 29.07.1885) = H. Milne-Edwards  
+  
+Others: Milne-Edwards, Alphonse (13.10.1835 – 21.04.1900)  
+  
 **Muralewič**  
 [Муралевич, Вячеслав Степанович](https://ru.wikipedia.org/wiki/Муралевич,_Вячеслав_Степанович)  
 [Muralewič, W. S., 1913](https://www.biodiversitylibrary.org/page/30126855)  
