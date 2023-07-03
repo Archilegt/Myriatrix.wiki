@@ -1,8 +1,10 @@
 Currently a dump list on methods and recommendations related to research on Myriapoda and Onychophora.  
 
-_Last updated: 26.xii.2022_  
+_Last updated: 3.vii.2023_  
   
   
+## **Authorship**  
+CRediT (Contributor Roles Taxonomy) is a high-level taxonomy, including 14 roles, that can be used to represent the roles typically played by contributors to research outputs. The roles describe each contributor’s specific contribution to the scholarly output. https://credit.niso.org/  
   
 ## **Collecting methods**  
 Both efficient and non-efficient collecting methods will be referred below.  
