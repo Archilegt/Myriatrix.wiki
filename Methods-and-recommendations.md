@@ -33,28 +33,33 @@ Koponen, S., Rinne, V., and Clayhills, T. (1997): Arthropods on oak branches in 
 * Directions for preserving Myriapoda for Cabinets, see [p. 409](https://www.biodiversitylibrary.org/page/37187666) in Leach, W. E. (1814): Crustaceology. Brewster’s Edinburgh Encyclopaedia, 7 (2): 383-437. https://www.biodiversitylibrary.org/page/37187639  
   
 ## **Standardized terminology**  
+
+**Morphology**  
 Bonato L, Edgecombe G, Lewis J, Minelli A, Pereira L, Shelley R, Zapparoli M (2010): A common terminology for the external anatomy of centipedes (Chilopoda). _ZooKeys_, 69: 17-51. https://doi.org/10.3897/zookeys.69.737  
 
 Morphological descriptive nomenclature for Onychophora can follow Read (1988), Storch & Ruhberg (1993), and Oliveira _et al._ (2010).  
 Read, V. M. S. J. (1988). The application of scanning electron microscopy to the systematics of the neotropical Peripatidae (Onychophora). _Zoological Journal of the Linnean Society_, 93, 187–223.  
 Storch, V., and H. Ruhberg. 1993. Onychophora. In F.W. Harrison and M.E. Rice (editors), _Microscopic anatomy of invertebrates_, vol. 12, Onychophora, Chilopoda, and lesser Protostomata: 11–56. New York: Wiley.  
 Oliveira, I. S., Wieloch, A. H., & Mayer, G. (2010). Revised taxonomy and redescription of two species of the Peripatidae (Onychophora) from Brazil: A step towards consistent terminology of morphological characters. _Zootaxa_, 2493, 16–34.  
-
-Codes for the Representation of Names of Languages  
-https://www.loc.gov/standards/iso639-2/php/code_list.php  
-
-Country Codes  
-https://en.wikipedia.org/wiki/ISO_3166-1_alpha-2  
-ISO 3166-1 alpha-2 codes are two-letter country codes defined in ISO 3166-1, part of the ISO 3166 standard published by the International Organization for Standardization (ISO), to represent countries, dependent territories, and special areas of geographical interest.  
   
-Native/invasive species  
-Lemoine, R.T. and Svenning, J.-C. (2022): Nativeness is not binary—a graduated terminology for native and non-native species in the Anthropocene. Restor Ecol, 30: e13636. https://doi.org/10.1111/rec.13636  
-    
 **Color description**  
 Coloration description from photographs of living specimens can follow the standard names of the 267 Color Centroids of the NBS/ISCC Color System. See Centore (2016) and Kelly (1958), implemented by Costa & Giribet (2021).
 Centore, P. (2016). sRGB centroids for the ISCC-NBS colour system. https://www.munsellcolourscienceforpa inters.com/ColourSciencePapers/sRGBCentroidsForTheISCCNBSColourSystem.pdf  
 Kelly, K. L. (1958). Central notations for the revised ISCC-NBS color-name blocks. Journal of Research of the National Bureau of Standards, 61, 427–431.  
 Costa, C. S., & Giribet, G. (2021). Panamanian velvet worms in the genus Epiperipatus, with notes on their taxonomy and distribution and the description of a new species (Onychophora, Peripatidae). _Invertebrate Biology_, 140 (3), e12336. https://doi.org/10.1111/ivb.12336  
+  
+**Codes for the Representation of Names of Languages**  
+https://www.loc.gov/standards/iso639-2/php/code_list.php  
+
+**Country Codes**  
+https://en.wikipedia.org/wiki/ISO_3166-1_alpha-2  
+ISO 3166-1 alpha-2 codes are two-letter country codes defined in ISO 3166-1, part of the ISO 3166 standard published by the International Organization for Standardization (ISO), to represent countries, dependent territories, and special areas of geographical interest.  
+  
+**Geographic distribution**  
+Brummitt R. K. (2001): World Geographic Scheme for Recording Plant Distributions, Edition 2. Hunt Institute for Botanical Documentation, Carnegie Mellon University (Pittsburgh). http://rs.tdwg.org/wgsrpd/doc/data/  
+  
+**Native/invasive species**  
+Lemoine, R.T. and Svenning, J.-C. (2022): Nativeness is not binary—a graduated terminology for native and non-native species in the Anthropocene. Restor Ecol, 30: e13636. https://doi.org/10.1111/rec.13636  
   
 **Standardized measurement of functional traits**  
 Moretti, M., Dias, A.T.C., de Bello, F., Altermatt, F., Chown, S.L., Azcárate, F.M., Bell, J.R., Fournier, B., Hedde, M., Hortal, J., Ibanez, S., Öckinger, E., Sousa, J.P., Ellers, J. and Berg, M.P. (2016): Handbook of protocols for standardized measurement of terrestrial invertebrate functional traits. _Functional Ecology_, 31 (3): 558-567. https://doi.org/10.1111/1365-2435.12776  
@@ -72,7 +77,7 @@ Walter, D. E. and Shaun Winterton (2006): Keys and the Crisis in Taxonomy: Extin
 ## **Geographical Thesauri**  
 **Getty Thesaurus of Geographic Names**  
 https://www.getty.edu/research/tools/vocabularies/tgn/index.html  
-TGN is a thesaurus. TGN is not comprehensive. TGN is not comprehensive. TGN is intended to aid cataloging, research, and discovery of information about visual works and related topics. The focus of TGN is on historical places, although enough information about the modern world is included to give context to historical places and to allow documenation and discovery of visual works. While most records in TGN include coordinates, these coordinates are approximate and are intended for reference ("finding purposes") only. The Getty Vocabularies are constructed to allow their use as Linked Open Data (LOD).  
+TGN is a thesaurus. TGN is not comprehensive. TGN is intended to aid cataloging, research, and discovery of information about visual works and related topics. The focus of TGN is on historical places, although enough information about the modern world is included to give context to historical places and to allow documenation and discovery of visual works. While most records in TGN include coordinates, these coordinates are approximate and are intended for reference ("finding purposes") only. The Getty Vocabularies are constructed to allow their use as Linked Open Data (LOD).  
   
 **GeoNames**  
 https://www.geonames.org/  
