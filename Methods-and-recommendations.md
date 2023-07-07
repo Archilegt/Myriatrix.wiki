@@ -1,6 +1,6 @@
 Currently a dump list on methods and recommendations related to research on Myriapoda and Onychophora.  
 
-_Last updated: 3.vii.2023_  
+_Last updated: 7.vii.2023_  
   
   
 ## **Authorship**  
@@ -9,28 +9,35 @@ CRediT (Contributor Roles Taxonomy) is a high-level taxonomy, including 14 roles
 ## **Collecting methods**  
 Both efficient and non-efficient collecting methods will be referred below.  
   
-Malaise traps  
+**Malaise traps**  
 In general, not efficient for sampling myriapods.  
 Michael J Skvarla, Jonathan L Larson, J Ray Fisher, Ashley P G Dowling (2020): A Review of Terrestrial and Canopy Malaise Traps. _Annals of the Entomological Society of America_, 114 (1): 27–47. https://doi.org/10.1093/aesa/saaa044  
 Remark: Chilopoda and Diplopoda, as per reference to Moeed & Meads (1987), were overlooked on table 4, page 34.  
 Abdul Moeed & M. J. Meads (1987): Seasonality of arthropods caught in a Malaise trap in mixed lowland forest of the Orongorongo Valley, New Zealand. _New Zealand Journal of Zoology_, 14 (2): 197-208. https://doi.org/10.1080/03014223.1987.10422990  
 
-Pitfall traps  
+**Pitfall traps**  
 Efficient for sampling myriapods.  
 Stašiov, S., Čiliak, M., Wiezik, M., Svitok, M., Wieziková, A., & Diviaková, A. (2021). Pitfall trap design affects the capture efficiency of harvestmen (Opiliones) and millipedes (Diplopoda). _Ecology and Evolution_, 11 (14): 9864– 9875. https://doi.org/10.1002/ece3.7820   
     
-Arboreal arthropod collector  
+**Arboreal arthropod collector**  
 A new active sampling technique combining the use of beating trays with a telescopic pole was proposed by Viana‐Junior _et al._ (2021). However, out of 8 888 arthropod specimens only one scutigeromorph was collected.  
 Viana‐Junior, A.B., Quijano‐Cuervo, L.G., Ferreira, J.C., do Nascimento Reis, R.R., dos Santos, I.A. and Martins, M.B. (2021): Collecting arboreal arthropods: a technique for sampling plant‐inhabiting arthropod communities in a tropical forest understory. _Entomologia Experimentalis et Applicata_, 169: 312-321. https://doi.org/10.1111/eea.13012  
   
-Branch trap for canopy arthropods  
+**Branch trap for canopy arthropods**  
 A new interception + fall trap designed for sampling arthropods on thick tree branches was proposed by Koponen _et al._ (1997). It was successful at sampling several invertebrate groups, including Diplopoda and Chilopoda.  
 Koponen, S., Rinne, V., and Clayhills, T. (1997): Arthropods on oak branches in SW Finland, collected by a new trap type. _Entomologica Fennica_, 8 (3): 177–183. https://doi.org/10.33338/ef.83940  
   
 ## **Preparation techniques**  
-* Hüther mixture: An embedding medium developed by Hüther, W. (1993): Sammel- und Präparationsmethoden für Bodenarthropoden. _Abhandlungen und Berichte des Naturkundemuseums Görlitz_, 66 (6): 1-11.  
-* SEM specimen holder, see Pohl H. (2010): A scanning electron microscopy specimen holder for viewing different angles of a single specimen. _Microscopy Research and Technique_, 73 (12): 1073-1076. https://doi.org/10.1002/jemt.20835  
+**For preservation**  
 * Directions for preserving Myriapoda for Cabinets, see [p. 409](https://www.biodiversitylibrary.org/page/37187666) in Leach, W. E. (1814): Crustaceology. Brewster’s Edinburgh Encyclopaedia, 7 (2): 383-437. https://www.biodiversitylibrary.org/page/37187639  
+  
+**For examination - Holding**  
+* Wanke, D., Bigalk, S., Krogmann, L., Wendt, I., Rajaei, H. (2019): The Fixator—A simple method for mounting of arthropod specimens and photography of complex structures in liquid. _Zootaxa_, 4657 (2): 385-391. https://doi.org/10.11646/zootaxa.4657.2.11  
+* Wanke, D., Ulmer, J. H., Wendt, I., Rajaei, H. (2021): Updates on the Fixator—Facilitating the investigation, mounting, and photography of structures and specimens in liquid. _Zootaxa_, 4999 (4): 397-400. https://doi.org/10.11646/zootaxa.4999.4.9  
+* SEM specimen holder, see Pohl H. (2010): A scanning electron microscopy specimen holder for viewing different angles of a single specimen. _Microscopy Research and Technique_, 73 (12): 1073-1076. https://doi.org/10.1002/jemt.20835  
+  
+**For examination - Embedding**  
+* Hüther mixture: An embedding medium developed by Hüther, W. (1993): Sammel- und Präparationsmethoden für Bodenarthropoden. _Abhandlungen und Berichte des Naturkundemuseums Görlitz_, 66 (6): 1-11.  
   
 ## **Standardized terminology**  
 
