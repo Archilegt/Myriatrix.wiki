@@ -48,7 +48,7 @@ Morphological descriptive nomenclature for Onychophora can follow Read (1988), S
 * Oliveira, I. S., Wieloch, A. H., & Mayer, G. (2010). Revised taxonomy and redescription of two species of the Peripatidae (Onychophora) from Brazil: A step towards consistent terminology of morphological characters. _Zootaxa_, 2493, 16–34.  
   
 **Morphology - Chilopoda**  
-Bonato L, Edgecombe G, Lewis J, Minelli A, Pereira L, Shelley R, Zapparoli M (2010): A common terminology for the external anatomy of centipedes (Chilopoda). _ZooKeys_, 69: 17-51. https://doi.org/10.3897/zookeys.69.737  
+* Bonato L, Edgecombe G, Lewis J, Minelli A, Pereira L, Shelley R, Zapparoli M (2010): A common terminology for the external anatomy of centipedes (Chilopoda). _ZooKeys_, 69: 17-51. https://doi.org/10.3897/zookeys.69.737  
 
 **Color description**  
 Coloration description from photographs of living specimens can follow the standard names of the 267 Color Centroids of the NBS/ISCC Color System. See Centore (2016) and Kelly (1958), implemented by Costa & Giribet (2021).  
