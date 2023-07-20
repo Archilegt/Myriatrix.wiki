@@ -10,7 +10,7 @@ CRediT (Contributor Roles Taxonomy) is a high-level taxonomy, including 14 roles
   
 ## **Sampling area, geography, habitats, microhabitats, related standardized vocabularies**  
 **IUCN Global Ecosystem Typology**  
-The IUCN Global Ecosystem Typology comprises six hierarchical levels. The three upper levels – realms, functional biomes and ecosystem functional groups – classify ecosystems based on their functional characteristics. The three lower levels – biogeographic ecotypes, global ecosystem types and subglobal ecosystem types – are often already in use and incorporated into policy infrastructure at national levels and can be linked to these upper levels. This is crucial, as important conservation action occurs at local levels, where most ecosystem-specific knowledge and data reside.
+The IUCN Global Ecosystem Typology comprises six hierarchical levels. The three upper levels – realms, functional biomes and ecosystem functional groups – classify ecosystems based on their functional characteristics. The three lower levels – biogeographic ecotypes, global ecosystem types and subglobal ecosystem types – are often already in use and incorporated into policy infrastructure at national levels and can be linked to these upper levels. This is crucial, as important conservation action occurs at local levels, where most ecosystem-specific knowledge and data reside.  
 Website: https://global-ecosystems.org/  
 Press release: https://www.iucn.org/story/202210/iucn-global-ecosystem-typology-closes-major-gap-our-ability-measure-state-nature  
 
