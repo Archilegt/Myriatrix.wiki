@@ -21,7 +21,9 @@ Brummitt R. K. (2001): World Geographic Scheme for Recording Plant Distributions
 https://en.wikipedia.org/wiki/ISO_3166-1_alpha-2  
 ISO 3166-1 alpha-2 codes are two-letter country codes defined in ISO 3166-1, part of the ISO 3166 standard published by the International Organization for Standardization (ISO), to represent countries, dependent territories, and special areas of geographical interest.  
   
-
+**Tree microhabitats**  
+Larrieu L, Paillet Y, Winter S, Bütler R, Kraus D, Krumm F, Lachat T, Michel AK, Regnery B, Vandekerkhove K (2017): Tree related microhabitats in temperate and Mediterranean European forests: A hierarchical typology for inventory standardization. _Ecological Indicators_, 84: 194-207. https://doi.org/10.1016/j.ecolind.2017.08.051  
+  
 ### **Geographical Thesauri**  
 **Getty Thesaurus of Geographic Names**  
 https://www.getty.edu/research/tools/vocabularies/tgn/index.html  
