@@ -1,10 +1,36 @@
-Currently a dump list on methods and recommendations related to research on Myriapoda and Onychophora.  
+Currently a dump list on methods and recommendations related to research on Myriapoda and Onychophora. This list may or may not end organized similarly to the sections of a scientific publication.  
 
-_Last updated: 7.vii.2023_  
+_Last updated: 20.vii.2023_  
   
+## **Title**  
+The title should fit the paper like a glove to a hand. Don't make the title too broad. If you are dealing with a subgenus, then write e.g., _Otostigmus_ (_Otostigmus_) and not just _Otostigmus_.  
   
 ## **Authorship**  
 CRediT (Contributor Roles Taxonomy) is a high-level taxonomy, including 14 roles, that can be used to represent the roles typically played by contributors to research outputs. The roles describe each contributor’s specific contribution to the scholarly output. https://credit.niso.org/  
+  
+## **Sampling area, geography, habitats, microhabitats, related standardized vocabularies**  
+**IUCN Global Ecosystem Typology**  
+The IUCN Global Ecosystem Typology comprises six hierarchical levels. The three upper levels – realms, functional biomes and ecosystem functional groups – classify ecosystems based on their functional characteristics. The three lower levels – biogeographic ecotypes, global ecosystem types and subglobal ecosystem types – are often already in use and incorporated into policy infrastructure at national levels and can be linked to these upper levels. This is crucial, as important conservation action occurs at local levels, where most ecosystem-specific knowledge and data reside.
+Website: https://global-ecosystems.org/  
+Press release: https://www.iucn.org/story/202210/iucn-global-ecosystem-typology-closes-major-gap-our-ability-measure-state-nature  
+
+**Geographic distribution**  
+Brummitt R. K. (2001): World Geographic Scheme for Recording Plant Distributions, Edition 2. Hunt Institute for Botanical Documentation, Carnegie Mellon University (Pittsburgh). http://rs.tdwg.org/wgsrpd/doc/data/  
+  
+**Country Codes**  
+https://en.wikipedia.org/wiki/ISO_3166-1_alpha-2  
+ISO 3166-1 alpha-2 codes are two-letter country codes defined in ISO 3166-1, part of the ISO 3166 standard published by the International Organization for Standardization (ISO), to represent countries, dependent territories, and special areas of geographical interest.  
+  
+
+### **Geographical Thesauri**  
+**Getty Thesaurus of Geographic Names**  
+https://www.getty.edu/research/tools/vocabularies/tgn/index.html  
+TGN is a thesaurus. TGN is not comprehensive. TGN is intended to aid cataloging, research, and discovery of information about visual works and related topics. The focus of TGN is on historical places, although enough information about the modern world is included to give context to historical places and to allow documenation and discovery of visual works. While most records in TGN include coordinates, these coordinates are approximate and are intended for reference ("finding purposes") only. The Getty Vocabularies are constructed to allow their use as Linked Open Data (LOD).  
+  
+**GeoNames**  
+https://www.geonames.org/  
+The GeoNames geographical database covers all countries and contains over eleven million placenames that are available for download free of charge.  
+  
   
 ## **Collecting methods**  
 Both efficient and non-efficient collecting methods will be referred below.  
@@ -59,13 +85,6 @@ Coloration description from photographs of living specimens can follow the stand
 **Codes for the Representation of Names of Languages**  
 https://www.loc.gov/standards/iso639-2/php/code_list.php  
 
-**Country Codes**  
-https://en.wikipedia.org/wiki/ISO_3166-1_alpha-2  
-ISO 3166-1 alpha-2 codes are two-letter country codes defined in ISO 3166-1, part of the ISO 3166 standard published by the International Organization for Standardization (ISO), to represent countries, dependent territories, and special areas of geographical interest.  
-  
-**Geographic distribution**  
-Brummitt R. K. (2001): World Geographic Scheme for Recording Plant Distributions, Edition 2. Hunt Institute for Botanical Documentation, Carnegie Mellon University (Pittsburgh). http://rs.tdwg.org/wgsrpd/doc/data/  
-  
 **Native/invasive species**  
 Lemoine, R.T. and Svenning, J.-C. (2022): Nativeness is not binary—a graduated terminology for native and non-native species in the Anthropocene. Restor Ecol, 30: e13636. https://doi.org/10.1111/rec.13636  
   
@@ -81,15 +100,6 @@ Monckton, S.K., Johal, S. and Packer, L. (2020): Inadequate treatment of taxonom
   
 **Building taxonomic keys**  
 Walter, D. E. and Shaun Winterton (2006): Keys and the Crisis in Taxonomy: Extinction or Reinvention? _Annual Review of Entomology_, 52 (1): 193-208. https://doi.org/10.1146/annurev.ento.51.110104.151054  
-  
-## **Geographical Thesauri**  
-**Getty Thesaurus of Geographic Names**  
-https://www.getty.edu/research/tools/vocabularies/tgn/index.html  
-TGN is a thesaurus. TGN is not comprehensive. TGN is intended to aid cataloging, research, and discovery of information about visual works and related topics. The focus of TGN is on historical places, although enough information about the modern world is included to give context to historical places and to allow documenation and discovery of visual works. While most records in TGN include coordinates, these coordinates are approximate and are intended for reference ("finding purposes") only. The Getty Vocabularies are constructed to allow their use as Linked Open Data (LOD).  
-  
-**GeoNames**  
-https://www.geonames.org/  
-The GeoNames geographical database covers all countries and contains over eleven million placenames that are available for download free of charge.  
   
 ## **Illustrations, design, and editing**  
 **Phylopic** - Free silhouette images of animals, plants, and other life forms.  
