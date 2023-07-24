@@ -39,7 +39,15 @@ The GeoNames geographical database covers all countries and contains over eleven
   
   
 ## **Collecting methods**  
-Both efficient and non-efficient collecting methods will be referred below.  
+This section is organized from the highest above-ground sampling methods (e.g., forest canopy methods) to the deepest below-ground sampling methods. Both efficient and non-efficient collecting methods will be referred below.  
+  
+**Arboreal arthropod collector**  
+A new active sampling technique combining the use of beating trays with a telescopic pole was proposed by Viana‐Junior _et al._ (2021). However, out of 8 888 arthropod specimens only one scutigeromorph was collected.  
+Viana‐Junior, A.B., Quijano‐Cuervo, L.G., Ferreira, J.C., do Nascimento Reis, R.R., dos Santos, I.A. and Martins, M.B. (2021): Collecting arboreal arthropods: a technique for sampling plant‐inhabiting arthropod communities in a tropical forest understory. _Entomologia Experimentalis et Applicata_, 169: 312-321. https://doi.org/10.1111/eea.13012  
+  
+**Branch trap for canopy arthropods**  
+A new interception + fall trap designed for sampling arthropods on thick tree branches was proposed by Koponen _et al._ (1997). It was successful at sampling several invertebrate groups, including Diplopoda and Chilopoda.  
+Koponen, S., Rinne, V., and Clayhills, T. (1997): Arthropods on oak branches in SW Finland, collected by a new trap type. _Entomologica Fennica_, 8 (3): 177–183. https://doi.org/10.33338/ef.83940  
   
 **Malaise traps**  
 In general, not efficient for sampling myriapods.  
@@ -50,14 +58,6 @@ Abdul Moeed & M. J. Meads (1987): Seasonality of arthropods caught in a Malaise 
 **Pitfall traps**  
 Efficient for sampling myriapods.  
 Stašiov, S., Čiliak, M., Wiezik, M., Svitok, M., Wieziková, A., & Diviaková, A. (2021). Pitfall trap design affects the capture efficiency of harvestmen (Opiliones) and millipedes (Diplopoda). _Ecology and Evolution_, 11 (14): 9864– 9875. https://doi.org/10.1002/ece3.7820   
-    
-**Arboreal arthropod collector**  
-A new active sampling technique combining the use of beating trays with a telescopic pole was proposed by Viana‐Junior _et al._ (2021). However, out of 8 888 arthropod specimens only one scutigeromorph was collected.  
-Viana‐Junior, A.B., Quijano‐Cuervo, L.G., Ferreira, J.C., do Nascimento Reis, R.R., dos Santos, I.A. and Martins, M.B. (2021): Collecting arboreal arthropods: a technique for sampling plant‐inhabiting arthropod communities in a tropical forest understory. _Entomologia Experimentalis et Applicata_, 169: 312-321. https://doi.org/10.1111/eea.13012  
-  
-**Branch trap for canopy arthropods**  
-A new interception + fall trap designed for sampling arthropods on thick tree branches was proposed by Koponen _et al._ (1997). It was successful at sampling several invertebrate groups, including Diplopoda and Chilopoda.  
-Koponen, S., Rinne, V., and Clayhills, T. (1997): Arthropods on oak branches in SW Finland, collected by a new trap type. _Entomologica Fennica_, 8 (3): 177–183. https://doi.org/10.33338/ef.83940  
   
 ## **Preparation techniques**  
 **For preservation**  
