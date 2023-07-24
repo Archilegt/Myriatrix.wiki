@@ -1,6 +1,7 @@
 Currently a dump list on methods and recommendations related to research on Myriapoda and Onychophora. This list may or may not end organized similarly to the sections of a scientific publication.  
-
-_Last updated: 20.vii.2023_  
+Acknowledgements: M. Sc. Giovanni Bianco (Senckenberg Gesellschaft für Naturforschung, Frankfurt) contributed two references on tree-related microhabitats (Bütler et al., 2020; Martin et al., 2022).  
+  
+_Last updated: 24.vii.2023_  
   
 ## **Title**  
 The title should fit the paper like a glove to a hand. Don't make the title too broad. If you are dealing with a subgenus, then write e.g., _Otostigmus_ (_Otostigmus_) and not just _Otostigmus_.  
@@ -22,7 +23,9 @@ https://en.wikipedia.org/wiki/ISO_3166-1_alpha-2
 ISO 3166-1 alpha-2 codes are two-letter country codes defined in ISO 3166-1, part of the ISO 3166 standard published by the International Organization for Standardization (ISO), to represent countries, dependent territories, and special areas of geographical interest.  
   
 **Tree microhabitats**  
-Larrieu L, Paillet Y, Winter S, Bütler R, Kraus D, Krumm F, Lachat T, Michel AK, Regnery B, Vandekerkhove K (2017): Tree related microhabitats in temperate and Mediterranean European forests: A hierarchical typology for inventory standardization. _Ecological Indicators_, 84: 194-207. https://doi.org/10.1016/j.ecolind.2017.08.051  
+* Larrieu L, Paillet Y, Winter S, Bütler R, Kraus D, Krumm F, Lachat T, Michel AK, Regnery B, Vandekerkhove K (2017): Tree related microhabitats in temperate and Mediterranean European forests: A hierarchical typology for inventory standardization. _Ecological Indicators_, 84: 194-207. https://doi.org/10.1016/j.ecolind.2017.08.051
+* Bütler R, Lachat T, Krumm F, Kraus D, Larrieu L (2020): Know, protect and promote habitat trees. WSL Fact Sheet, 64. 12 pp. https://www.wsl.ch/de/publikationen/know-protect-and-promote-habitat-trees.html
+* Bütler R, Lachat T, Krumm F, Kraus D, Larrieu L (2020): Field Guide to Tree-related Microhabitats. Descriptions and size limits for their inventory. Swiss Federal Institute for Forest, Snow and Landscape Research WSL, Birmensdorf. 59 pp. https://www.wsl.ch/de/publikationen/field-guide-to-tree-related-microhabitats-descriptions-and-size-limits-for-their-inventory.html
   
 ### **Geographical Thesauri**  
 **Getty Thesaurus of Geographic Names**  
