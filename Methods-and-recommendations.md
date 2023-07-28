@@ -1,13 +1,14 @@
 Currently a dump list on methods and recommendations related to research on Myriapoda and Onychophora. This list may or may not end organized similarly to the sections of a scientific publication.  
 Acknowledgements: M. Sc. Giovanni Bianco (Senckenberg Gesellschaft für Naturforschung, Frankfurt) contributed two references on tree-related microhabitats (Bütler et al., 2020; Martin et al., 2022).  
   
-_Last updated: 24.vii.2023_  
+_Last updated: 28.vii.2023_  
   
 ## **Title**  
 The title should fit the paper like a glove to a hand. Don't make the title too broad. If you are dealing with a subgenus, then write e.g., _Otostigmus_ (_Otostigmus_) and not just _Otostigmus_.  
   
 ## **Authorship**  
-CRediT (Contributor Roles Taxonomy) is a high-level taxonomy, including 14 roles, that can be used to represent the roles typically played by contributors to research outputs. The roles describe each contributor’s specific contribution to the scholarly output. https://credit.niso.org/  
+CRediT (Contributor Roles Taxonomy) is a high-level taxonomy, including 14 roles, that can be used to represent the roles typically played by contributors to research outputs. The roles describe each contributor’s specific contribution to the scholarly output.  
+Website: https://credit.niso.org/  
   
 ## **Sampling area, geography, habitats, microhabitats, related standardized vocabularies**  
 **IUCN Global Ecosystem Typology**  
@@ -87,6 +88,10 @@ Coloration description from photographs of living specimens can follow the stand
 * Centore, P. (2016). sRGB centroids for the ISCC-NBS colour system. https://www.munsellcolourscienceforpa inters.com/ColourSciencePapers/sRGBCentroidsForTheISCCNBSColourSystem.pdf  
 * Kelly, K. L. (1958). Central notations for the revised ISCC-NBS color-name blocks. Journal of Research of the National Bureau of Standards, 61, 427–431.  
 * Costa, C. S., & Giribet, G. (2021). Panamanian velvet worms in the genus Epiperipatus, with notes on their taxonomy and distribution and the description of a new species (Onychophora, Peripatidae). _Invertebrate Biology_, 140 (3), e12336. https://doi.org/10.1111/ivb.12336  
+  
+**International System of Units**  
+International Bureau of Weights and Measures (2019): The International System of Units (SI) (9th ed.). ISBN 978-92-822-2272-0. https://www.bipm.org/documents/20126/41483022/SI-Brochure-9.pdf  
+See also: [International System of Units in Wikipedia](https://en.wikipedia.org/wiki/International_System_of_Units)
   
 **Codes for the Representation of Names of Languages**  
 https://www.loc.gov/standards/iso639-2/php/code_list.php  
