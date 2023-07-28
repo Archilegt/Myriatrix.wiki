@@ -89,18 +89,18 @@ Coloration description from photographs of living specimens can follow the stand
 * Kelly, K. L. (1958). Central notations for the revised ISCC-NBS color-name blocks. Journal of Research of the National Bureau of Standards, 61, 427–431.  
 * Costa, C. S., & Giribet, G. (2021). Panamanian velvet worms in the genus Epiperipatus, with notes on their taxonomy and distribution and the description of a new species (Onychophora, Peripatidae). _Invertebrate Biology_, 140 (3), e12336. https://doi.org/10.1111/ivb.12336  
   
+**Codes for the Representation of Names of Languages**  
+https://www.loc.gov/standards/iso639-2/php/code_list.php  
+
 **International System of Units**  
 International Bureau of Weights and Measures (2019): The International System of Units (SI) (9th ed.). ISBN 978-92-822-2272-0. https://www.bipm.org/documents/20126/41483022/SI-Brochure-9.pdf  
 See also: [International System of Units in Wikipedia](https://en.wikipedia.org/wiki/International_System_of_Units)
   
-**Codes for the Representation of Names of Languages**  
-https://www.loc.gov/standards/iso639-2/php/code_list.php  
-
-**Native/invasive species**  
-Lemoine, R.T. and Svenning, J.-C. (2022): Nativeness is not binary—a graduated terminology for native and non-native species in the Anthropocene. Restor Ecol, 30: e13636. https://doi.org/10.1111/rec.13636  
-  
 **Standardized measurement of functional traits**  
 Moretti, M., Dias, A.T.C., de Bello, F., Altermatt, F., Chown, S.L., Azcárate, F.M., Bell, J.R., Fournier, B., Hedde, M., Hortal, J., Ibanez, S., Öckinger, E., Sousa, J.P., Ellers, J. and Berg, M.P. (2016): Handbook of protocols for standardized measurement of terrestrial invertebrate functional traits. _Functional Ecology_, 31 (3): 558-567. https://doi.org/10.1111/1365-2435.12776  
+  
+**Native/invasive species**  
+Lemoine, R.T. and Svenning, J.-C. (2022): Nativeness is not binary—a graduated terminology for native and non-native species in the Anthropocene. Restor Ecol, 30: e13636. https://doi.org/10.1111/rec.13636  
   
 ## **Taxonomic identification**  
 Validating taxonomic identifications and correctly citing associated literature, with recommendations to authors, reviewers, and editors:  
