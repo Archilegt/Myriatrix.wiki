@@ -10,7 +10,7 @@ Recent checklists of Diplopoda from Cambodia, India, Laos, Myanmar, Thailand, an
 * Morrone J. J. (2014): Biogeographical regionalisation of the Neotropical region. _Zootaxa_, 3782: 1–110.  
 * Morrone J. J. (2015): Biogeographical regionalisation of the world: A reappraisal. _Australian Systematic Botany_, 28: 81–90.  
   
-_Last updated: 10.iv.2023_  
+_Last updated: 7.viii.2023_  
   
 ## **1. Europe**  
   
@@ -222,7 +222,8 @@ National University Singapore, Singapore. 29 pp. Uploaded 12 Jun.2013. http://rm
 ### **83. Western South America: Bolivia, Colombia, Ecuador, Galápagos, Peru**  
   
 **Colombia**  
-* **2014**. Chagas-Jr. A, Chaparro E, Galvis Jiménez S, Triana Triana HD, Flórez D. E, Sícoli Seoane JC. The centipedes (Arthropoda, Myriapoda, Chilopoda) from Colombia: Part I.  Scutigeromorpha  and  Scolopendromorpha. _Zootaxa_, 3779 (2): 133–156. https://doi.org/10.11646/zootaxa.3779.2.2  
+* **2022**. Carrillo-Pallares M, Martínez-Torres D, Navas-S, GR. Checklist of myriapods (Arthropoda: Myriapoda) from the colombian Caribbean region. _Intropica_, 17 (2): 277-289. https://doi.org/10.21676/23897864.4604
+* **2014**. Chagas-Jr. A, Chaparro E, Galvis Jiménez S, Triana Triana HD, Flórez D. E, Sícoli Seoane JC. The centipedes (Arthropoda, Myriapoda, Chilopoda) from Colombia: Part I.  Scutigeromorpha  and  Scolopendromorpha. _Zootaxa_, 3779 (2): 133–156. https://doi.org/10.11646/zootaxa.3779.2.2
   
 **Ecuador**  
 * **1992**. Shear WA, Peck SB. Centipeds (Chilopoda) and Symphyla of the Galápagos Islands, Ecuador. _Canadian Journal of Zoology_, 70 (11): 2260-2274. [Contribution No. 458 from the Charles Darwin Foundation] https://doi.org/10.1139/z92-303  
