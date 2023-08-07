@@ -224,6 +224,7 @@ National University Singapore, Singapore. 29 pp. Uploaded 12 Jun.2013. http://rm
 **Colombia**  
 * **2023**. Díaz J, Reinoso‐Flórez G. Los ciempiés escolopendromorfos (Chilopoda: Scolopendromorpha) de Colombia: actualización de su riqueza. _Actualidades Biológicas_, 45 (119): 1-18. https://doi.org/10.17533/udea.acbi/v45n119a02
 * **2022**. Carrillo-Pallares M, Martínez-Torres D, Navas-S, GR. Checklist of myriapods (Arthropoda: Myriapoda) from the colombian Caribbean region. _Intropica_, 17 (2): 277-289. https://doi.org/10.21676/23897864.4604
+* **2021**. Díaz JC. Los grandes olvidados: El caso de los ciempiés de los órdenes Geophilomorpha, Lithobiomorpha y Scutigeromorpha. _Brazilian Journal of Animal and Environmental Research_, 4 (4): 6254-6274. https://doi.org/10.34188/bjaerv4n4-112
 * **2014**. Chagas-Jr. A, Chaparro E, Galvis Jiménez S, Triana Triana HD, Flórez D. E, Sícoli Seoane JC. The centipedes (Arthropoda, Myriapoda, Chilopoda) from Colombia: Part I.  Scutigeromorpha  and  Scolopendromorpha. _Zootaxa_, 3779 (2): 133–156. https://doi.org/10.11646/zootaxa.3779.2.2
   
 **Ecuador**  
