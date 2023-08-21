@@ -88,6 +88,14 @@ Coloration description from photographs of living specimens can follow the stand
 * Centore, P. (2016). sRGB centroids for the ISCC-NBS colour system. https://www.munsellcolourscienceforpa inters.com/ColourSciencePapers/sRGBCentroidsForTheISCCNBSColourSystem.pdf  
 * Kelly, K. L. (1958). Central notations for the revised ISCC-NBS color-name blocks. Journal of Research of the National Bureau of Standards, 61, 427–431.  
 * Costa, C. S., & Giribet, G. (2021). Panamanian velvet worms in the genus Epiperipatus, with notes on their taxonomy and distribution and the description of a new species (Onychophora, Peripatidae). _Invertebrate Biology_, 140 (3), e12336. https://doi.org/10.1111/ivb.12336  
+
+Klaer lightende spiegel der verjkonst...  
+A treaty on colors from 1692  
+bibliotheque-numerique.citedulivre-aix.com/idviewer/35315/1  
+https://www.thisiscolossal.com/2014/05/color-book/  
+  
+Werner's nomenclature of colours  
+https://archive.org/details/gri_c00033125012743312  
   
 **Codes for the Representation of Names of Languages**  
 https://www.loc.gov/standards/iso639-2/php/code_list.php  
