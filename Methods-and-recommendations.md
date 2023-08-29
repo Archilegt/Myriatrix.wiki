@@ -154,12 +154,12 @@ OpenRefine (previously Google Refine) is a powerful tool for working with messy 
 https://openrefine.org/
   
 ## **Molecular methods and software**  
-Patzold F, Zilli A, Hundsdoerfer AK (2020): Advantages of an easy-to-use DNA extraction method for minimal-destructive analysis of collection specimens. PLOS ONE 15(7): e0235222. https://doi.org/10.1371/journal.pone.0235222  
-Ribeiro CVR, Oliveira LP, Batista R, De Sousa M (2021): UCEasy: A software package for automating and simplifying the analysis of ultraconserved elements (UCEs). _Biodiversity Data Journal_, 9: e78132. https://doi.org/10.3897/BDJ.9.e78132  
+* Patzold F, Zilli A, Hundsdoerfer AK (2020): Advantages of an easy-to-use DNA extraction method for minimal-destructive analysis of collection specimens. PLOS ONE 15(7): e0235222. https://doi.org/10.1371/journal.pone.0235222  
+* Ribeiro CVR, Oliveira LP, Batista R, De Sousa M (2021): UCEasy: A software package for automating and simplifying the analysis of ultraconserved elements (UCEs). _Biodiversity Data Journal_, 9: e78132. https://doi.org/10.3897/BDJ.9.e78132  
   
 ## **Species delimitation**  
-Haszprunar, G. (2011): Species delimitations – not ‘only descriptive’. _Org Divers Evol_, 11, 249. https://doi.org/10.1007/s13127-011-0047-1  
-Lim G. S., Balke M., Meier R. (2012): Determining Species Boundaries in a World Full of Rarity: Singletons, Species Delimitation Methods. _Systematic Biology_, 61 (1): 165–169. https://doi.org/10.1093/sysbio/syr030  
+* Haszprunar, G. (2011): Species delimitations – not ‘only descriptive’. _Org Divers Evol_, 11, 249. https://doi.org/10.1007/s13127-011-0047-1  
+* Lim G. S., Balke M., Meier R. (2012): Determining Species Boundaries in a World Full of Rarity: Singletons, Species Delimitation Methods. _Systematic Biology_, 61 (1): 165–169. https://doi.org/10.1093/sysbio/syr030  
   
 ## **Citing software and datasets**  
 * Smith AM, Katz DS, Niemeyer KE, FORCE11 Software Citation Working Group (2016): Software Citation Principles. PeerJ Computer Science, 2:e86. https://doi.org/10.7717/peerj-cs.86  
