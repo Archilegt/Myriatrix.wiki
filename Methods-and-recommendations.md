@@ -112,10 +112,10 @@ Lemoine, R.T. and Svenning, J.-C. (2022): Nativeness is not binary—a graduated
   
 ## **Taxonomic identification**  
 Validating taxonomic identifications and correctly citing associated literature, with recommendations to authors, reviewers, and editors:  
-Meier, R. (2017): Citation of taxonomic publications: the why, when, what and what not. _Systematic Entomology_, 42: 301-304. https://doi.org/10.1111/syen.12215  
-Packer, L., Monckton, S.K., Onuferko, T.M. and Ferrari, R.R. (2018): Validating taxonomic identifications in entomological research. _Insect Conservation and Diversity_, 11: 1-12. https://doi.org/10.1111/icad.12284  
-Simon, C. (2018): Correct procedure for citing taxonomic works in non-taxonomic scientific papers. _African Zoology_, 53:3, i-ii. https://doi.org/10.1080/15627020.2018.1532138  
-Monckton, S.K., Johal, S. and Packer, L. (2020): Inadequate treatment of taxonomic information prevents replicability of most zoological research. _Canadian Journal of Zoology_, 98(9): 633-642. https://doi.org/10.1139/cjz-2020-0027  
+* Meier, R. (2017): Citation of taxonomic publications: the why, when, what and what not. _Systematic Entomology_, 42: 301-304. https://doi.org/10.1111/syen.12215  
+* Packer, L., Monckton, S.K., Onuferko, T.M. and Ferrari, R.R. (2018): Validating taxonomic identifications in entomological research. _Insect Conservation and Diversity_, 11: 1-12. https://doi.org/10.1111/icad.12284  
+* Simon, C. (2018): Correct procedure for citing taxonomic works in non-taxonomic scientific papers. _African Zoology_, 53:3, i-ii. https://doi.org/10.1080/15627020.2018.1532138  
+* Monckton, S.K., Johal, S. and Packer, L. (2020): Inadequate treatment of taxonomic information prevents replicability of most zoological research. _Canadian Journal of Zoology_, 98(9): 633-642. https://doi.org/10.1139/cjz-2020-0027  
   
 **Building taxonomic keys**  
 Walter, D. E. and Shaun Winterton (2006): Keys and the Crisis in Taxonomy: Extinction or Reinvention? _Annual Review of Entomology_, 52 (1): 193-208. https://doi.org/10.1146/annurev.ento.51.110104.151054  
