@@ -1,7 +1,7 @@
 Currently a dump list on methods and recommendations related to research on Myriapoda and Onychophora. This list may or may not end organized similarly to the sections of a scientific publication.  
 Acknowledgements: M. Sc. Leif Moritz contributed information on repositories for morphological data and images in 2021. M. Sc. Giovanni Bianco (Senckenberg Gesellschaft für Naturforschung, Frankfurt) contributed two references on tree-related microhabitats (Bütler et al., 2020; Martin et al., 2022) in 2023.  
   
-_Last updated: 29.viii.2023_  
+_Last updated: 18.ix.2023_  
   
 ## **Title**  
 The title should fit the paper like a glove to a hand. Don't make the title too broad. If you are dealing with a subgenus, then write e.g., _Otostigmus_ (_Otostigmus_) and not just _Otostigmus_.  
@@ -82,7 +82,12 @@ Morphological descriptive nomenclature for Onychophora can follow Read (1988), S
   
 **Morphology - Chilopoda**  
 * Bonato L, Edgecombe G, Lewis J, Minelli A, Pereira L, Shelley R, Zapparoli M (2010): A common terminology for the external anatomy of centipedes (Chilopoda). _ZooKeys_, 69: 17-51. https://doi.org/10.3897/zookeys.69.737  
-
+  
+**Morphology - Diplopoda**  
+* Hopkin, S. P, & H. J. Read. 1992. The Biology of Millipedes. Oxford University Press, New York, 232 pp. [The terminology for mouthparts has been reused]
+* Keeton, W. T. 1960. A taxonomic study of the milliped family Spirobolidae (Diplopoda: Spirobolida). _Memoirs of the American Entomological Society_, 17: 1-146. [The terminology for female genitalic structures has been reused]
+* Kohler, H. R., & G. Alberti. 1991. Morphology of the mandibles in millipedes (Diplopoda, Arthropoda). _Zoologica Scripta_, 19: 195-202. [The terminology for mouthparts has been reused]
+  
 **Color description**  
 Coloration description from photographs of living specimens can follow the standard names of the 267 Color Centroids of the NBS/ISCC Color System. See Centore (2016) and Kelly (1958), implemented by Costa & Giribet (2021).  
 * Centore, P. (2016). sRGB centroids for the ISCC-NBS colour system. https://www.munsellcolourscienceforpa inters.com/ColourSciencePapers/sRGBCentroidsForTheISCCNBSColourSystem.pdf  
