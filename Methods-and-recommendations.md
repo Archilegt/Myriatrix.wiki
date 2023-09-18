@@ -85,7 +85,7 @@ Morphological descriptive nomenclature for Onychophora can follow Read (1988), S
   
 **Morphology - Diplopoda**  
 * Hopkin, S. P, & H. J. Read. 1992. The Biology of Millipedes. Oxford University Press, New York, 232 pp. [The terminology for mouthparts has been reused]
-* Keeton, W. T. 1960. A taxonomic study of the milliped family Spirobolidae (Diplopoda: Spirobolida). _Memoirs of the American Entomological Society_, 17: 1-146. [The terminology for female genitalic structures has been reused]
+* Keeton, W. T. 1960. A taxonomic study of the milliped family Spirobolidae (Diplopoda: Spirobolida). _Memoirs of the American Entomological Society_, 17: 1-146. [The terminology for genitalic structures has been reused]
 * Kohler, H. R., & G. Alberti. 1991. Morphology of the mandibles in millipedes (Diplopoda, Arthropoda). _Zoologica Scripta_, 19: 195-202. [The terminology for mouthparts has been reused]
   
 **Color description**  
