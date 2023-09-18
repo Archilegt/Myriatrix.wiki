@@ -1,6 +1,6 @@
 This is a running list on checklists of Myriapoda and Onychophora at country or regional levels. It is meant to be organized by region, country, and year, with the most recent checklist immediately below the name of the region or country.  
 This list is aligned with the [World Geographical Scheme for Recording Plant Distributions](https://en.wikipedia.org/wiki/World_Geographical_Scheme_for_Recording_Plant_Distributions) (Brummitt, 2001). Alignment with the zoogeographic regions defined by Holt _et al._ (2012) and Morrone (2014, 2015) is being considered.  
-Hoffman (1990) estimated the existence of at least 80000 species of millipedes.  
+Hoffman (1990) estimated the existence of at least 80 000 species of millipedes.  
 [More global taxonomic diversity counts and estimates to be added here]  
   
 **Acknowledgements:**  
