@@ -3,7 +3,7 @@ For printed checklists see the [List of checklists](https://github.com/Archilegt
   
 Acknowledgements:  
   
-Last updated: _16.vi.2023_  
+Last updated: _27.xi.2023_  
   
 
 * **Denmark**  
@@ -32,7 +32,7 @@ Gargominy, O., Tercerie, S., Régnier, C., Dupont, P., Daszkiewicz, P., Antonett
 The checklist of the terrestrial and freshwater arthropods of French Polynesia is available online as part of the French national taxonomic database Taxref (http://inpn.mnhn.fr/programme/referentiel-taxonomique-taxref).
 
 * **The Netherlands**  
-Naturalis Biodiversity Center and the European Invertebrate Survey - the Netherlands (EIS), supported by the Dutch Ministry of Economic Affairs, Agriculture and Innovation and the Netherlands Biodiversity Information Facility (NLBIF), maintain the [Dutch Species Register](http://www.nederlandsesoorten.nl/), a flagship instance of the virtual research environment Linnaeus. The Dutch Species Register includes a [taxonomic backbone on Myriapoda](https://www.nederlandsesoorten.nl/linnaeus_ng/app/views/species/nsr_taxon.php?id=178908)  
+Naturalis Biodiversity Center and the European Invertebrate Survey - the Netherlands (EIS), supported by the Dutch Ministry of Economic Affairs, Agriculture and Innovation and the Netherlands Biodiversity Information Facility (NLBIF), maintain the [Dutch Species Register](http://www.nederlandsesoorten.nl/), a flagship instance of the virtual research environment Linnaeus NG. The Dutch Species Register includes a [taxonomic backbone on Myriapoda](https://www.nederlandsesoorten.nl/linnaeus_ng/app/views/species/nsr_taxon.php?id=178908)  
 
 * **Switzerland**  
 All national data and information centers recognized by the Swiss government work together as [InfoSpecies](http://www.infospecies.ch/de/) to coordinate various shared tasks and projects. [info fauna - CSCF](http://www.cscf.ch/) is the National Data and Information Center on the Swiss Fauna, but apparently provides no information on myriapods and there is no taxonomic backbone species navigation. Curiously, there is a Swiss National Diplopoda Databank from InfoSpecies published in GBIF.  
