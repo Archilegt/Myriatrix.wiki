@@ -13,7 +13,7 @@ Recent checklists of Diplopoda from Cambodia, India, Laos, Myanmar, Thailand, an
 * Morrone J. J. (2014): Biogeographical regionalisation of the Neotropical region. _Zootaxa_, 3782 (1): 1–110. https://doi.org/10.11646/zootaxa.3782.1.1
 * Morrone J. J. (2015): Biogeographical regionalisation of the world: A reappraisal. _Australian Systematic Botany_, 28: 81–90.
   
-_Last updated: 18.ix.2023_  
+_Last updated: 28.xi.2023_  
   
 ## **1. Europe**  
   
@@ -117,9 +117,10 @@ _Last updated: 18.ix.2023_
   
 **Transcaucasus (TCS): Abkhaziya, Adzhariya, Armenia, Azerbaijan, Gruziya (= Georgia), Nakhichevan, Nagorno Karabakh**  
   
-**Gruziya (TCS-GR) (= Georgia)**  
-* **2020**. Kokhia MS, Golovatch SI. Diversity and distribution of the millipedes (Diplopoda) of Georgia, Caucasus. In: Korsós Z, Dányi L (Eds) Proceedings of the 18th International Congress of Myriapodology, Budapest, Hungary. _ZooKeys_, 930: 199-219. https://doi.org/10.3897/zookeys.930.47490  
-* **2018**. Kokhia MS, Golovatch SI. A checklist of the millipedes of Georgia, Caucasus (Diplopoda). In: Stoev P, Edgecombe GD (Eds) Proceedings of the 17th International Congress of Myriapodology, Krabi, Thailand. _ZooKeys_, 741: 35-48. https://doi.org/10.3897/zookeys.741.20042  
+**Gruziya (TCS-GR) (= Georgia)**
+* **2023**. Kiria E, Barjadze S, Tuf IH. Checklist of Georgian centipedes (Myriapoda: Chilopoda). _Caucasiana_, 2: 177-188. https://doi.org/10.3897/caucasiana.2.e108535
+* **2020**. Kokhia MS, Golovatch SI. Diversity and distribution of the millipedes (Diplopoda) of Georgia, Caucasus. In: Korsós Z, Dányi L (Eds) Proceedings of the 18th International Congress of Myriapodology, Budapest, Hungary. _ZooKeys_, 930: 199-219. https://doi.org/10.3897/zookeys.930.47490
+* **2018**. Kokhia MS, Golovatch SI. A checklist of the millipedes of Georgia, Caucasus (Diplopoda). In: Stoev P, Edgecombe GD (Eds) Proceedings of the 17th International Congress of Myriapodology, Krabi, Thailand. _ZooKeys_, 741: 35-48. https://doi.org/10.3897/zookeys.741.20042
   
 ## **4. Asia-Tropical**  
   
