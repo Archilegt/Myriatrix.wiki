@@ -1,7 +1,7 @@
 Currently a dump list on methods and recommendations related to research on Myriapoda and Onychophora. This list may or may not end organized similarly to the sections of a scientific publication.  
 Acknowledgements: M. Sc. Leif Moritz contributed information on repositories for morphological data and images in 2021. M. Sc. Giovanni Bianco (Senckenberg Gesellschaft für Naturforschung, Frankfurt) contributed two references on tree-related microhabitats (Bütler et al., 2020; Martin et al., 2022) in 2023.  
   
-_Last updated: 18.ix.2023_  
+_Last updated: 6.xi.2023_  
   
 ## **Title**  
 The title should fit the paper like a glove to a hand. Don't make the title too broad. If you are dealing with a subgenus, then write e.g., _Otostigmus_ (_Otostigmus_) and not just _Otostigmus_.  
@@ -116,12 +116,23 @@ Moretti, M., Dias, A.T.C., de Bello, F., Altermatt, F., Chown, S.L., Azcárate, 
 Lemoine, R.T. and Svenning, J.-C. (2022): Nativeness is not binary—a graduated terminology for native and non-native species in the Anthropocene. Restor Ecol, 30: e13636. https://doi.org/10.1111/rec.13636  
   
 ## **Taxonomic identification**  
-Validating taxonomic identifications and correctly citing associated literature, with recommendations to authors, reviewers, and editors:  
+**Validation of taxonomic identifications** and correctly citing associated literature, with recommendations to authors, reviewers, and editors:  
 * Meier, R. (2017): Citation of taxonomic publications: the why, when, what and what not. _Systematic Entomology_, 42: 301-304. https://doi.org/10.1111/syen.12215  
 * Packer, L., Monckton, S.K., Onuferko, T.M. and Ferrari, R.R. (2018): Validating taxonomic identifications in entomological research. _Insect Conservation and Diversity_, 11: 1-12. https://doi.org/10.1111/icad.12284  
 * Simon, C. (2018): Correct procedure for citing taxonomic works in non-taxonomic scientific papers. _African Zoology_, 53:3, i-ii. https://doi.org/10.1080/15627020.2018.1532138  
 * Monckton, S.K., Johal, S. and Packer, L. (2020): Inadequate treatment of taxonomic information prevents replicability of most zoological research. _Canadian Journal of Zoology_, 98(9): 633-642. https://doi.org/10.1139/cjz-2020-0027  
   
+**Open Nomenclature**  
+"Open Nomenclature" and "Open Nomenclature qualifiers" refer to terms like sensu stricto, sensu lato, cf., aff., and so on. CAMM compiled a list of sources on the topic, including scientific articles, a handout, and two wikis, which were submitted to EUdaphobase as part of the documentation for implementing and standardising ON qualifiers:
+* Matthews SC (1973): Notes on open nomenclature and on synonymy lists. _Palaeontology_, 16 (4): 713-719. https://www.palass.org/publications/palaeontology-journal/archive/16/4/article_pp713-719
+* Bengtson P (1988): Open Nomenclature. _Palaeontology_, 31 (1): 223-227. https://www.palass.org/publications/palaeontology-journal/archive/31/1/article_pp223-227
+* Armas LFA (1999): ¿Qué es la nomenclatura abierta? _Cocuyo_, 8: 34-35.
+* Leatham WB (2006): Taxonomy and Open Nomenclature. [Handout] http://oceans1.csusb.edu/350/Taxonomy%20and%20Open%20Nomenclature.pdf
+* Sigovini M, Keppel E, Tagliapietra D (2016): Open Nomenclature in the biodiversity era. _Methods in Ecology and Evolution_, 7 (10): 1217–1225. https://doi.org/10.1111/2041-210X.12594
+* Horton T, Marsh L, Bett BJ, Gates AR, Jones DOB, Benoist NMA, Pfeifer S, Simon-Lledó E, Durden JM, Vandepitte L, Appeltans W (2021): Recommendations for the Standardisation of Open Taxonomic Nomenclature for Image-Based Identifications. Frontiers in Marine Science, 8: 1-13. https://doi.org/10.3389/fmars.2021.620702
+* Open nomenclature. https://en.wikipedia.org/wiki/Open_nomenclature
+* Glossary of scientific naming: Latin abbreviations. https://en.wikipedia.org/wiki/Glossary_of_scientific_naming#Latin_abbreviations
+
 **Building taxonomic keys**  
 Walter, D. E. and Shaun Winterton (2006): Keys and the Crisis in Taxonomy: Extinction or Reinvention? _Annual Review of Entomology_, 52 (1): 193-208. https://doi.org/10.1146/annurev.ento.51.110104.151054  
   
