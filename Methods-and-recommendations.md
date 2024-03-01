@@ -1,16 +1,19 @@
 Currently a dump list on methods and recommendations related to research on Myriapoda and Onychophora. This list may or may not end organized similarly to the sections of a scientific publication.  
 Acknowledgements: M. Sc. Leif Moritz contributed information on repositories for morphological data and images in 2021. M. Sc. Giovanni Bianco (Senckenberg Gesellschaft für Naturforschung, Frankfurt) contributed two references on tree-related microhabitats (Bütler et al., 2020; Martin et al., 2022) in 2023.  
   
-_Last updated: 6.xi.2023_  
+_Last updated: 1.iii.2024_  
   
-## **Title**  
+## **Title**
 The title should fit the paper like a glove to a hand. Don't make the title too broad. If you are dealing with a subgenus, then write e.g., _Otostigmus_ (_Otostigmus_) and not just _Otostigmus_.  
   
-## **Authorship**  
+## **Authorship**
 CRediT (Contributor Roles Taxonomy) is a high-level taxonomy, including 14 roles, that can be used to represent the roles typically played by contributors to research outputs. The roles describe each contributor’s specific contribution to the scholarly output.  
 Website: https://credit.niso.org/  
   
-## **Sampling area, geography, habitats, microhabitats, related standardized vocabularies**  
+## **Abstract**
+Full [scientific names](https://dwc.tdwg.org/terms/#dwc:scientificName) of new taxa should be mentioned in the abstract, including authorship. This is very important for paywalled articles, of which the abstract is often all that one sees. Another reason to explicitly mention authorship of new taxa is when scientific name authorship is different from paper authorship.
+
+## **Sampling area, geography, habitats, microhabitats, related standardized vocabularies**
 **IUCN Global Ecosystem Typology**  
 The IUCN Global Ecosystem Typology comprises six hierarchical levels. The three upper levels – realms, functional biomes and ecosystem functional groups – classify ecosystems based on their functional characteristics. The three lower levels – biogeographic ecotypes, global ecosystem types and subglobal ecosystem types – are often already in use and incorporated into policy infrastructure at national levels and can be linked to these upper levels. This is crucial, as important conservation action occurs at local levels, where most ecosystem-specific knowledge and data reside.  
 Website: https://global-ecosystems.org/  
