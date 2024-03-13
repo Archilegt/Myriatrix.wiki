@@ -27,7 +27,7 @@ https://en.wikipedia.org/wiki/ISO_3166-1_alpha-2
 ISO 3166-1 alpha-2 codes are two-letter country codes defined in ISO 3166-1, part of the ISO 3166 standard published by the International Organization for Standardization (ISO), to represent countries, dependent territories, and special areas of geographical interest.  
   
 **Habitats**  
-EUNIS habitat classification and the EU Habitats Directive Annex I habitat types
+EUNIS habitat classification and the EU Habitats Directive Annex I habitat types  
 https://eunis.eea.europa.eu/habitats.jsp  
   
 **Tree-related microhabitats**  
