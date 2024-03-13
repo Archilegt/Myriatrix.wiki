@@ -1,7 +1,7 @@
 Currently a dump list on methods and recommendations related to research on Myriapoda and Onychophora. This list may or may not end organized similarly to the sections of a scientific publication.  
 Acknowledgements: M. Sc. Leif Moritz contributed information on repositories for morphological data and images in 2021. M. Sc. Giovanni Bianco (Senckenberg Gesellschaft für Naturforschung, Frankfurt) contributed two references on tree-related microhabitats (Bütler et al., 2020; Martin et al., 2022) in 2023.  
   
-_Last updated: 1.iii.2024_  
+_Last updated: 13.iii.2024_  
   
 ## **Title**
 The title should fit the paper like a glove to a hand. Don't make the title too broad. If you are dealing with a subgenus, then write e.g., _Otostigmus_ (_Otostigmus_) and not just _Otostigmus_.  
@@ -25,6 +25,10 @@ Brummitt R. K. (2001): World Geographic Scheme for Recording Plant Distributions
 **Country Codes**  
 https://en.wikipedia.org/wiki/ISO_3166-1_alpha-2  
 ISO 3166-1 alpha-2 codes are two-letter country codes defined in ISO 3166-1, part of the ISO 3166 standard published by the International Organization for Standardization (ISO), to represent countries, dependent territories, and special areas of geographical interest.  
+  
+**Habitats**  
+EUNIS habitat classification and the EU Habitats Directive Annex I habitat types
+https://eunis.eea.europa.eu/habitats.jsp  
   
 **Tree-related microhabitats**  
 * Larrieu L, Paillet Y, Winter S, Bütler R, Kraus D, Krumm F, Lachat T, Michel AK, Regnery B, Vandekerkhove K (2017): Tree related microhabitats in temperate and Mediterranean European forests: A hierarchical typology for inventory standardization. _Ecological Indicators_, 84: 194-207. https://doi.org/10.1016/j.ecolind.2017.08.051
