@@ -11,7 +11,7 @@ CRediT (Contributor Roles Taxonomy) is a high-level taxonomy, including 14 roles
 Website: https://credit.niso.org/  
   
 ## **Abstract**
-Full [scientific names](https://dwc.tdwg.org/terms/#dwc:scientificName) of new taxa should be mentioned in the abstract, including authorship. This is very important for paywalled articles, of which the abstract is often all that one sees. Another reason to explicitly mention authorship of new taxa is when [scientific name authorship](https://dwc.tdwg.org/terms/#dwc:scientificNameAuthorship) is different from paper authorship.
+Full [scientific names](https://dwc.tdwg.org/terms/#dwc:scientificName) of new taxa should be mentioned in the abstract, including authorship. This is very important for paywalled articles, of which the abstract is often all that one sees. Another reason to explicitly mention authorship of new taxa is when [scientific name authorship](https://dwc.tdwg.org/terms/#dwc:scientificNameAuthorship) is different from the authorship of the work in which the taxa are published.
 
 ## **Sampling area, geography, habitats, microhabitats, related standardized vocabularies**
 **IUCN Global Ecosystem Typology**  
