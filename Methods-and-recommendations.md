@@ -1,7 +1,7 @@
 Currently a dump list on methods and recommendations related to research on Myriapoda and Onychophora. This list may or may not end organized similarly to the sections of a scientific publication.  
 Acknowledgements: M. Sc. Leif Moritz contributed information on repositories for morphological data and images in 2021. M. Sc. Giovanni Bianco (Senckenberg Gesellschaft für Naturforschung, Frankfurt) contributed two references on tree-related microhabitats (Bütler et al., 2020; Martin et al., 2022) in 2023.  
   
-_Last updated: 13.iii.2024_  
+_Last updated: 24.iv.2024_  
   
 ## **Title**
 The title should fit the paper like a glove to a hand. Don't make the title too broad. If you are dealing with a subgenus, then write e.g., _Otostigmus_ (_Otostigmus_) and not just _Otostigmus_.  
@@ -176,9 +176,12 @@ Project 3582: L. Moritz, M. Koch. 2020. No Tömösváry organ in flat backed mil
 OpenRefine (previously Google Refine) is a powerful tool for working with messy data: cleaning it; transforming it from one format into another; and extending it with web services and external data.  
 https://openrefine.org/
   
-## **Molecular methods and software**  
-* Patzold F, Zilli A, Hundsdoerfer AK (2020): Advantages of an easy-to-use DNA extraction method for minimal-destructive analysis of collection specimens. PLOS ONE 15(7): e0235222. https://doi.org/10.1371/journal.pone.0235222  
-* Ribeiro CVR, Oliveira LP, Batista R, De Sousa M (2021): UCEasy: A software package for automating and simplifying the analysis of ultraconserved elements (UCEs). _Biodiversity Data Journal_, 9: e78132. https://doi.org/10.3897/BDJ.9.e78132  
+## **Molecular methods, software, and databases**
+* Benson DA, Karsch-Mizrachi I, Lipman DJ, Ostell J, Wheeler DL (2008) GenBank. _Nucleic Acids Research_, 36 (Issue suppl_1): D25-D30. https://doi.org/10.1093/nar/gkm929
+* Benson, D.A., Cavanaugh, M., Clark, K., Karsch-Mizrachi, I., Lipman, D.J., Ostell, J., Sayers, E.W., 2012. GenBank. _Nucleic Acids Research_, 41 (Issue D1): D36–D42. https://doi.org/10.1093/nar/gks1195
+* Patzold F, Zilli A, Hundsdoerfer AK (2020): Advantages of an easy-to-use DNA extraction method for minimal-destructive analysis of collection specimens. PLOS ONE 15(7): e0235222. https://doi.org/10.1371/journal.pone.0235222
+* Ratnasingham, S., Hebert, P.D.N., 2007. BOLD: The Barcode of Life Data System (www.barcodinglife.org). _Molecular Ecology Notes_, 7 (3): 355–364. https://doi.org/10.1111/j.1471-8286.2006.01678.x
+* Ribeiro CVR, Oliveira LP, Batista R, De Sousa M (2021): UCEasy: A software package for automating and simplifying the analysis of ultraconserved elements (UCEs). _Biodiversity Data Journal_, 9: e78132. https://doi.org/10.3897/BDJ.9.e78132
   
 ## **Species delimitation**  
 * Haszprunar, G. (2011): Species delimitations – not ‘only descriptive’. _Org Divers Evol_, 11, 249. https://doi.org/10.1007/s13127-011-0047-1  
