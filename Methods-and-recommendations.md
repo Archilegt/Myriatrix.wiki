@@ -1,7 +1,7 @@
 Currently a dump list on methods and recommendations related to research on Myriapoda and Onychophora. This list may or may not end organized similarly to the sections of a scientific publication.  
 Acknowledgements: M. Sc. Leif Moritz contributed information on repositories for morphological data and images in 2021. M. Sc. Giovanni Bianco (Senckenberg Gesellschaft für Naturforschung, Frankfurt) contributed two references on tree-related microhabitats (Bütler et al., 2020; Martin et al., 2022) in 2023.  
   
-_Last updated: 24.iv.2024_  
+_Last updated: 26.iv.2024_  
   
 ## **Title**
 The title should fit the paper like a glove to a hand. Don't make the title too broad. If you are dealing with a subgenus, then write e.g., _Otostigmus_ (_Otostigmus_) and not just _Otostigmus_.  
@@ -164,30 +164,30 @@ Inkscape is professional quality vector graphics software which runs on Linux, M
   
 **Image to map calibration tool**:  
 Cartograph Maps 3.1.3 and newer ships with a raster image calibration tool which creates maps from raster images, such as photos or scans from maps. https://www.cartograph.eu/v3/image-to-map-calibration-tool/  
-  
-**Repositories for morphological images (and data)**  
-* Miralles A, Bruy T, Wolcott K, Scherz MD, Begerow D, Beszteri B, Bonkowski M, Felden J, Gemeinholzer B, Glaw F, Glöckner FO, Hawlitschek O, Kostadinov I, Nattkemper TW, Printzen C, Renz J, Rybalka N, Tadler MS, Weibulat T, Wilke T, Renner SS, Vences M (2020): Repositories for Taxonomic Data: Where We Are and What is Missing, _Systematic Biology_, 69 (6): 1231–1253. https://doi.org/10.1093/sysbio/syaa026  
-  
-The repositories can be used to upload images (e.g., photographs, videos, SEMs, µCt data) or 3D data (e.g., segmentations), and also tables (e.g., character matrices, measurements etc.). The data can be linked to taxa or specimens in collections. It can be images that are already printed in the article but also additional or supplementary data (e.g., when you have taken more photographs or SEMs than you actually publish in an article).  
-Example from [Morphobank](https://morphobank.org/) on how such a repository can store CT-data and histological data:  
-Project 3582: L. Moritz, M. Koch. 2020. No Tömösváry organ in flat backed millipedes (Diplopoda, Polydesmida). ZooKeys. 930:103-115. http://dx.doi.org/10.7934/P3582  
 
-* European Organization For Nuclear Research, OpenAIRE, 2013. Zenodo. https://doi.org/10.25495/7gxk-rd71 [All-purpose repository]
-  
 ## **Data cleaning**  
 OpenRefine (previously Google Refine) is a powerful tool for working with messy data: cleaning it; transforming it from one format into another; and extending it with web services and external data.  
 https://openrefine.org/
   
-## **Molecular methods, software, and databases**
-* Benson DA, Karsch-Mizrachi I, Lipman DJ, Ostell J, Wheeler DL (2008) GenBank. _Nucleic Acids Research_, 36 (Issue suppl_1): D25-D30. https://doi.org/10.1093/nar/gkm929
-* Benson, D.A., Cavanaugh, M., Clark, K., Karsch-Mizrachi, I., Lipman, D.J., Ostell, J., Sayers, E.W., 2012. GenBank. _Nucleic Acids Research_, 41 (Issue D1): D36–D42. https://doi.org/10.1093/nar/gks1195
+## **Molecular methods and software**
 * Patzold F, Zilli A, Hundsdoerfer AK (2020): Advantages of an easy-to-use DNA extraction method for minimal-destructive analysis of collection specimens. PLOS ONE 15(7): e0235222. https://doi.org/10.1371/journal.pone.0235222
-* Ratnasingham, S., Hebert, P.D.N., 2007. BOLD: The Barcode of Life Data System (www.barcodinglife.org). _Molecular Ecology Notes_, 7 (3): 355–364. https://doi.org/10.1111/j.1471-8286.2006.01678.x
 * Ribeiro CVR, Oliveira LP, Batista R, De Sousa M (2021): UCEasy: A software package for automating and simplifying the analysis of ultraconserved elements (UCEs). _Biodiversity Data Journal_, 9: e78132. https://doi.org/10.3897/BDJ.9.e78132
   
 ## **Species delimitation**  
 * Haszprunar, G. (2011): Species delimitations – not ‘only descriptive’. _Org Divers Evol_, 11, 249. https://doi.org/10.1007/s13127-011-0047-1  
 * Lim G. S., Balke M., Meier R. (2012): Determining Species Boundaries in a World Full of Rarity: Singletons, Species Delimitation Methods. _Systematic Biology_, 61 (1): 165–169. https://doi.org/10.1093/sysbio/syr030  
+
+## **Data repositories**
+* Benson DA, Karsch-Mizrachi I, Lipman DJ, Ostell J, Wheeler DL (2008) GenBank. _Nucleic Acids Research_, 36 (Issue suppl_1): D25-D30. https://doi.org/10.1093/nar/gkm929
+* Benson, D.A., Cavanaugh, M., Clark, K., Karsch-Mizrachi, I., Lipman, D.J., Ostell, J., Sayers, E.W., 2012. GenBank. _Nucleic Acids Research_, 41 (Issue D1): D36–D42. https://doi.org/10.1093/nar/gks1195
+* European Organization For Nuclear Research, OpenAIRE, 2013. Zenodo. https://doi.org/10.25495/7gxk-rd71 [All-purpose repository]
+* Miralles A, Bruy T, Wolcott K, Scherz MD, Begerow D, Beszteri B, Bonkowski M, Felden J, Gemeinholzer B, Glaw F, Glöckner FO, Hawlitschek O, Kostadinov I, Nattkemper TW, Printzen C, Renz J, Rybalka N, Tadler MS, Weibulat T, Wilke T, Renner SS, Vences M (2020): Repositories for Taxonomic Data: Where We Are and What is Missing, _Systematic Biology_, 69 (6): 1231–1253. https://doi.org/10.1093/sysbio/syaa026
+* Penev L, Mietchen D, Chavan V, Hagedorn G, Smith V, Shotton D, Ó Tuama É, Senderov V, Georgiev T, Stoev P, Groom Q, Remsen D, Edmunds S (2017) Strategies and guidelines for scholarly publishing of biodiversity data. _Research Ideas and Outcomes_, 3: e12431. https://doi.org/10.3897/rio.3.e12431
+* Ratnasingham, S., Hebert, P.D.N., 2007. BOLD: The Barcode of Life Data System (www.barcodinglife.org). _Molecular Ecology Notes_, 7 (3): 355–364. https://doi.org/10.1111/j.1471-8286.2006.01678.x
+  
+The morphological data repositories can be used to upload images (e.g., photographs, videos, SEMs, µCt data) or 3D data (e.g., segmentations), and also tables (e.g., character matrices, measurements etc.). The data can be linked to taxa or specimens in collections. It can be images that are already printed in the article but also additional or supplementary data (e.g., when you have taken more photographs or SEMs than you actually publish in an article).  
+Example from [Morphobank](https://morphobank.org/) on how such a repository can store CT-data and histological data:  
+Project 3582: L. Moritz, M. Koch. 2020. No Tömösváry organ in flat backed millipedes (Diplopoda, Polydesmida). ZooKeys. 930:103-115. http://dx.doi.org/10.7934/P3582  
   
 ## **Citing software and datasets**  
 * Smith AM, Katz DS, Niemeyer KE, FORCE11 Software Citation Working Group (2016): Software Citation Principles. PeerJ Computer Science, 2:e86. https://doi.org/10.7717/peerj-cs.86  
