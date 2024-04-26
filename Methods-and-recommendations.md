@@ -1,5 +1,7 @@
 Currently a dump list on methods and recommendations related to research on Myriapoda and Onychophora. This list may or may not end organized similarly to the sections of a scientific publication.  
-Acknowledgements: M. Sc. Leif Moritz contributed information on repositories for morphological data and images in 2021. M. Sc. Giovanni Bianco (Senckenberg Gesellschaft für Naturforschung, Frankfurt) contributed two references on tree-related microhabitats (Bütler et al., 2020; Martin et al., 2022) in 2023.  
+  
+**Acknowledgements:**  
+M. Sc. Leif Moritz contributed information on repositories for morphological data and images in 2021. M. Sc. Giovanni Bianco (Senckenberg Gesellschaft für Naturforschung, Frankfurt) contributed two references on tree-related microhabitats (Bütler et al., 2020; Martin et al., 2022) in 2023.  
   
 _Last updated: 26.iv.2024_  
   
