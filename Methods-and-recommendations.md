@@ -187,7 +187,7 @@ https://openrefine.org/
   
 The morphological data repositories can be used to upload images (e.g., photographs, videos, SEMs, µCt data) or 3D data (e.g., segmentations), and also tables (e.g., character matrices, measurements etc.). The data can be linked to taxa or specimens in collections. It can be images that are already printed in the article but also additional or supplementary data (e.g., when you have taken more photographs or SEMs than you actually publish in an article).  
 Example from [Morphobank](https://morphobank.org/) on how such a repository can store CT-data and histological data:  
-Project 3582: L. Moritz, M. Koch. 2020. No Tömösváry organ in flat backed millipedes (Diplopoda, Polydesmida). ZooKeys. 930:103-115. http://dx.doi.org/10.7934/P3582  
+Project 3582: L. Moritz, M. Koch. 2020. No Tömösváry organ in flat backed millipedes (Diplopoda, Polydesmida). ZooKeys. 930:103-115. https://doi.org/10.7934/P3582  
   
 ## **Citing software and datasets**  
 * Smith AM, Katz DS, Niemeyer KE, FORCE11 Software Citation Working Group (2016): Software Citation Principles. PeerJ Computer Science, 2:e86. https://doi.org/10.7717/peerj-cs.86  
