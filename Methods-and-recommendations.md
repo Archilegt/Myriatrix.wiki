@@ -174,16 +174,16 @@ https://openrefine.org/
 * Ribeiro CVR, Oliveira LP, Batista R, De Sousa M (2021): UCEasy: A software package for automating and simplifying the analysis of ultraconserved elements (UCEs). _Biodiversity Data Journal_, 9: e78132. https://doi.org/10.3897/BDJ.9.e78132
   
 ## **Species delimitation**  
-* Haszprunar, G. (2011): Species delimitations – not ‘only descriptive’. _Org Divers Evol_, 11, 249. https://doi.org/10.1007/s13127-011-0047-1  
-* Lim G. S., Balke M., Meier R. (2012): Determining Species Boundaries in a World Full of Rarity: Singletons, Species Delimitation Methods. _Systematic Biology_, 61 (1): 165–169. https://doi.org/10.1093/sysbio/syr030  
+* Haszprunar G (2011): Species delimitations – not ‘only descriptive’. _Organisms Diversity & Evolution_, 11, 249. https://doi.org/10.1007/s13127-011-0047-1  
+* Lim GS, Balke M, Meier R (2012): Determining Species Boundaries in a World Full of Rarity: Singletons, Species Delimitation Methods. _Systematic Biology_, 61 (1): 165–169. https://doi.org/10.1093/sysbio/syr030  
 
 ## **Data repositories**
-* Benson DA, Karsch-Mizrachi I, Lipman DJ, Ostell J, Wheeler DL (2008) GenBank. _Nucleic Acids Research_, 36 (Issue suppl_1): D25-D30. https://doi.org/10.1093/nar/gkm929
-* Benson, D.A., Cavanaugh, M., Clark, K., Karsch-Mizrachi, I., Lipman, D.J., Ostell, J., Sayers, E.W., 2012. GenBank. _Nucleic Acids Research_, 41 (Issue D1): D36–D42. https://doi.org/10.1093/nar/gks1195
-* European Organization For Nuclear Research, OpenAIRE, 2013. Zenodo. https://doi.org/10.25495/7gxk-rd71 [All-purpose repository]
+* Benson DA, Karsch-Mizrachi I, Lipman DJ, Ostell J, Wheeler DL (2008): GenBank. _Nucleic Acids Research_, 36 (Issue suppl_1): D25-D30. https://doi.org/10.1093/nar/gkm929
+* Benson DA, Cavanaugh M, Clark K, Karsch-Mizrachi I, Lipman DJ, Ostell J, Sayers EW (2012): GenBank. _Nucleic Acids Research_, 41 (Issue D1): D36–D42. https://doi.org/10.1093/nar/gks1195
+* European Organization For Nuclear Research, OpenAIRE (2013): Zenodo. https://doi.org/10.25495/7gxk-rd71 [All-purpose repository]
 * Miralles A, Bruy T, Wolcott K, Scherz MD, Begerow D, Beszteri B, Bonkowski M, Felden J, Gemeinholzer B, Glaw F, Glöckner FO, Hawlitschek O, Kostadinov I, Nattkemper TW, Printzen C, Renz J, Rybalka N, Tadler MS, Weibulat T, Wilke T, Renner SS, Vences M (2020): Repositories for Taxonomic Data: Where We Are and What is Missing, _Systematic Biology_, 69 (6): 1231–1253. https://doi.org/10.1093/sysbio/syaa026
-* Penev L, Mietchen D, Chavan V, Hagedorn G, Smith V, Shotton D, Ó Tuama É, Senderov V, Georgiev T, Stoev P, Groom Q, Remsen D, Edmunds S (2017) Strategies and guidelines for scholarly publishing of biodiversity data. _Research Ideas and Outcomes_, 3: e12431. https://doi.org/10.3897/rio.3.e12431
-* Ratnasingham, S., Hebert, P.D.N., 2007. BOLD: The Barcode of Life Data System (www.barcodinglife.org). _Molecular Ecology Notes_, 7 (3): 355–364. https://doi.org/10.1111/j.1471-8286.2006.01678.x
+* Penev L, Mietchen D, Chavan V, Hagedorn G, Smith V, Shotton D, Ó Tuama É, Senderov V, Georgiev T, Stoev P, Groom Q, Remsen D, Edmunds S (2017): Strategies and guidelines for scholarly publishing of biodiversity data. _Research Ideas and Outcomes_, 3: e12431. https://doi.org/10.3897/rio.3.e12431
+* Ratnasingham S, Hebert PDN (2007): BOLD: The Barcode of Life Data System (www.barcodinglife.org). _Molecular Ecology Notes_, 7 (3): 355–364. https://doi.org/10.1111/j.1471-8286.2006.01678.x
   
 The morphological data repositories can be used to upload images (e.g., photographs, videos, SEMs, µCt data) or 3D data (e.g., segmentations), and also tables (e.g., character matrices, measurements etc.). The data can be linked to taxa or specimens in collections. It can be images that are already printed in the article but also additional or supplementary data (e.g., when you have taken more photographs or SEMs than you actually publish in an article).  
 Example from [Morphobank](https://morphobank.org/) on how such a repository can store CT-data and histological data:  
