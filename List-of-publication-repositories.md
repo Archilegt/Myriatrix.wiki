@@ -88,7 +88,7 @@ https://bibliotheques.mnhn.fr/medias/form.aspx?instance=EXPLOITATION&SC=CATALOGU
 A number of electronic books are present in the Muscat catalog from the "Direction des bibliothèques  et de la documentation" of the National Museum of Natural History, Paris. For example: "Saussure & Humbert (1872): Études sur les myriapodes" can be found at https://bibliotheques.mnhn.fr/medias/doc/EXPLOITATION/IFD/MNHN_105467_12/etudes-sur-les-myriapodes  
   
 **National Library of Scotland (NLS)**  
-https://www.nls.uk
+https://www.nls.uk  
 The NLS offers online access to thousands of books, journals, newspapers and databases. Among those, there are the six volumes to the "[Supplement to the fourth, fifth and sixth editions of the Encyclopaedia Britannica](https://digital.nls.uk/encyclopaedia-britannica/archive/190218835)". Volume 1 contains the "Annulosa" work by Leach (1816).  
 
 **Nederlandse Entomologische Vereniging**  
