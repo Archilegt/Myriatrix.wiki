@@ -1,6 +1,6 @@
 This alphabetical list of online repositories is intended as an aid in the search for free online versions of publications on Onychophora and Myriapoda.  
   
-_Last updated: 4.iv.2023_  
+_Last updated: 13.viii.2024_  
   
 **ALO - Austrian Literature Online**  
 http://www.literature.at/default.alo  
@@ -88,8 +88,14 @@ https://bibliotheques.mnhn.fr/medias/form.aspx?instance=EXPLOITATION&SC=CATALOGU
 A number of electronic books are present in the Muscat catalog from the "Direction des bibliothèques  et de la documentation" of the National Museum of Natural History, Paris. For example: "Saussure & Humbert (1872): Études sur les myriapodes" can be found at https://bibliotheques.mnhn.fr/medias/doc/EXPLOITATION/IFD/MNHN_105467_12/etudes-sur-les-myriapodes  
   
 **National Library of Scotland (NLS)**  
-https://www.nls.uk/
+https://www.nls.uk
 The NLS offers online access to thousands of books, journals, newspapers and databases. Among those, there are the six volumes to the "[Supplement to the fourth, fifth and sixth editions of the Encyclopaedia Britannica](https://digital.nls.uk/encyclopaedia-britannica/archive/190218835)". Volume 1 contains the "Annulosa" work by Leach (1816).  
+
+**Nederlandse Entomologische Vereniging**  
+https://nev.nl  
+The Dutch Entomological Society has made many of its journals and monographs available online. Among those, there are the "(Monografieën)[https://nev.nl/publicaties_cat/monografieen/194-2/]", including the Nomenclator Diplopodorum by Jeekel (1970).
+The "Entomologische berichten" are available in the Biodiversity Heritage Library (BHL) (https://www.biodiversitylibrary.org/bibliography/8649) and at least some of Jeekel's publications are individualised and can be cited with the BHL part links, e.g., https://www.biodiversitylibrary.org/part/288167.
+The "Tijdschrift voor Entomologie" from 1857 (volume 1) up to 1997 (volume 140) is also available in the BHL (http://www.biodiversitylibrary.org/bibliography/10088).
   
 **Norwegian Journal of Entomology**  
 http://www.entomologi.no/journals/nje/nje.htm  
