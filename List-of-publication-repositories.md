@@ -20,7 +20,7 @@ A database linking taxonomic names to their original descriptions, to taxa, and 
   
 **BIOfid - Specialised Information Service Biodiversity Research**  
 https://biofid.de/en/search/  
-While not a repository on itself, this evolving tool provides both keyword and semantic search of corpora such as the Digital Collection Biology (https://sammlungen.ub.uni-frankfurt.de/biologie/nav/index/all) of the Goethe Universitätsbibliothek and title data from BHL and Zobodat.  
+While not a repository on itself, this evolving tool provides both keyword and semantic search of corpora such as the Digital Collection Biology (https://sammlungen.ub.uni-frankfurt.de/biologie/nav/index/all) of the Goethe Universitätsbibliothek and title data from BHL and Zobodat. Available titles include volumes of "Das Tierreich" containing Attems' monographs on Chilopoda and Diplopoda, and Daday's "Myriopoda regni Hungariae".  
   
 **Bishop Museum Publications**  
 hbs.bishopmuseum.org/pubs-online/index.html  
