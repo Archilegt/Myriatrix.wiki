@@ -93,9 +93,10 @@ The NLS offers online access to thousands of books, journals, newspapers and dat
 
 **Nederlandse Entomologische Vereniging**  
 https://nev.nl  
-The Dutch Entomological Society has made many of its journals and monographs available online. Among those, there are the "[Monografieën](https://nev.nl/publicaties_cat/monografieen/194-2/)", including the Nomenclator Diplopodorum by Jeekel (1970).
-The "Entomologische berichten" are available in the Biodiversity Heritage Library (BHL) (https://www.biodiversitylibrary.org/bibliography/8649) and at least some of Jeekel's publications are individualised and can be cited with the BHL part links, e.g., https://www.biodiversitylibrary.org/part/288167.
-The "Tijdschrift voor Entomologie" from 1857 (volume 1) up to 1997 (volume 140) is also available in the BHL (http://www.biodiversitylibrary.org/bibliography/10088).
+The Dutch Entomological Society has made many of its journals and monographs available online. Among those, there are:
+* The "[Monografieën](https://nev.nl/publicaties_cat/monografieen/194-2/)", including the Nomenclator Diplopodorum by Jeekel (1970).
+* The "[Entomologische berichten](https://www.biodiversitylibrary.org/bibliography/8649)", available in the Biodiversity Heritage Library (BHL). At least some of Jeekel's publications are individualised and can be cited with the BHL part links, e.g., https://www.biodiversitylibrary.org/part/288167.
+* The "[Tijdschrift voor Entomologie](http://www.biodiversitylibrary.org/bibliography/10088)" from 1857 (volume 1) up to 1997 (volume 140) is also available in the BHL.
   
 **Norwegian Journal of Entomology**  
 http://www.entomologi.no/journals/nje/nje.htm  
