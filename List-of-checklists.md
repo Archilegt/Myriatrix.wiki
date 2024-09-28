@@ -40,7 +40,7 @@ _Last updated: 28.xi.2023_
   
 ### **12. Southwestern Europe: Baleares, Corse, France, Portugal, Sardegna, Spain**  
   
-**Corse (COR-OO):** See France (FRA).  
+**Corse (COR-OO):** See France (FRA) and Italy (ITA).  
   
 **France (FRA): Channel Is. (FRA-CI), France (FRA-FR), Monaco (FRA-MO)**  
 * **2009**. Geoffroy J-J, Iorio E. The French centipede fauna (Chilopoda): updated checklist and distribution in mainland France, Corsica and Monaco. _Soil Organisms_, 81 (3): 671-694. https://www.soil-organisms.org/index.php/SO/article/view/215  
@@ -49,6 +49,9 @@ _Last updated: 28.xi.2023_
   
 **Bulgaria (BUL-OO)**  
 * **2017**. Bachvarova D, Vagalinski B, Doichinov A, Stoev P. New records of millipedes and centipedes from Bulgaria, with an annotated checklist of the Bulgarian myriapods. _Zootaxa_, 4263 (3):507-526. https://doi.org/10.11646/zootaxa.4263.3.4  
+
+**Italy (ITA)**
+* **2022**. Bologna MA, Bonato L, Cianferoni F, Minelli A, Oliverio M, Stoch F, Zapparoli M. Towards the new Checklist of the Italian Fauna. _Biogeographia – The Journal of Integrative Biogeography_, 37 (1): 1–6. https://doi.org/10.21426/B637156271 [Records from geopolitical units biogeographically related to Italy (i.e., Canton Ticino, Corsica, San Marino Republic and Vatican City) are also included.]
 
 **Yugoslavia (YUG): Bosnia-Herzegovina (YUG-BH), Croatia (YUG-CR), Kosovo (YUG-KO), Macedonia (YUG-MA), Montenegro (YUG-MN), Serbia (YUG-SE), Slovenia (YUG-SL)**  
   
