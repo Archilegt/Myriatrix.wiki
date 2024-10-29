@@ -22,6 +22,9 @@ _Last updated: 29.x.2024_
 * **2023**. Oliveira IS. ﻿An updated world checklist of velvet worms (Onychophora) with notes on nomenclature and status of names. _ZooKeys_, 1184: 133-260. https://doi.org/10.3897/zookeys.1184.107286
 * **2012**. Oliveira IS, Read VM, Mayer G. A world checklist of Onychophora (velvet worms), with notes on nomenclature and status of names. _ZooKeys_, 211: 1-70. https://doi.org/10.3897/zookeys.211.3463
   
+### **Diplopoda**
+* **2011**. Shelley RM, Golovatch SI. Atlas of Myriapod Biogeography. I. Indigenous Ordinal and Supra-Ordinal Distributions in the Diplopoda: Perspectives on Taxon Origins and Ages, and a Hypothesis on the Origin and Early Evolution of the Class. _Insecta Mundi_, 158: 1-134.
+  
 ## **1. Europe**
   
 ### **10. Northern Europe: Denmark, Finland, Føroyar, Great Britain, Iceland, Ireland, Norway, Svalbard, Sweden**  
