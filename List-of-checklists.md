@@ -13,16 +13,23 @@ Recent checklists of Diplopoda from Cambodia, India, Laos, Myanmar, Thailand, an
 * Morrone J. J. (2014): Biogeographical regionalisation of the Neotropical region. _Zootaxa_, 3782 (1): 1–110. https://doi.org/10.11646/zootaxa.3782.1.1
 * Morrone J. J. (2015): Biogeographical regionalisation of the world: A reappraisal. _Australian Systematic Botany_, 28: 81–90.
   
-_Last updated: 28.ix.2024_  
+_Last updated: 29.x.2024_  
   
-## **1. Europe**  
+## **0. World**
+  
+### **Onychophora**
+  
+* **2023**. Oliveira IS. ﻿An updated world checklist of velvet worms (Onychophora) with notes on nomenclature and status of names. _ZooKeys_, 1184: 133-260. https://doi.org/10.3897/zookeys.1184.107286
+* **2012**. Oliveira IS, Read VM, Mayer G. A world checklist of Onychophora (velvet worms), with notes on nomenclature and status of names. _ZooKeys_, 211: 1-70. https://doi.org/10.3897/zookeys.211.3463
+  
+## **1. Europe**
   
 ### **10. Northern Europe: Denmark, Finland, Føroyar, Great Britain, Iceland, Ireland, Norway, Svalbard, Sweden**  
 
 **[The Nordics](https://en.wikipedia.org/wiki/Nordic_countries): Denmark, Finland, Føroyar, Iceland, Norway, Svalbard, Sweden**  
-* **2013**. Andersson, G., Djursvoll, P., and Scheller, U. En uppdatering av “Katalog över Nordens mångfotingar”. [An update of “Catalogue of myriapoda in the Nordic countries”]. _Entomologisk Tidskrift_, 134 (3): 149-152. https://www.sef.nu/download/entomologisk_tidskrift/et_vol_134,_2013/ET2013%20149-152.pdf  
-* **2008**. Andersson, G., Djursvoll, P. and Scheller, U. Katalog över Nordens mångfotingar [Catalogue of myriapoda in the Nordic countries]. _Entomologisk Tidskrift_, 129 (3): 173-190. https://www.sef.nu/download/entomologisk_tidskrift/et_2008/ET2008%20sid173_190.pdf  
-* **2005**. Andersson, G., Meidell, B. A., Scheller, U., Winqvist, J.-Å., Osterkamp Madsen, M., Djursvoll, P., Budd, G., and Gärdenfors, U. Nationalnyckeln till Sveriges flora och fauna. Mångfotingar. Myriapoda. ArtDatabanken, SLU, Uppsala. 351 pp.  
+* **2013**. Andersson G, Djursvoll P, Scheller U. En uppdatering av “Katalog över Nordens mångfotingar”. [An update of “Catalogue of myriapoda in the Nordic countries”]. _Entomologisk Tidskrift_, 134 (3): 149-152. https://www.sef.nu/download/entomologisk_tidskrift/et_vol_134,_2013/ET2013%20149-152.pdf  
+* **2008**. Andersson G, Djursvoll P, Scheller U. Katalog över Nordens mångfotingar [Catalogue of myriapoda in the Nordic countries]. _Entomologisk Tidskrift_, 129 (3): 173-190. https://www.sef.nu/download/entomologisk_tidskrift/et_2008/ET2008%20sid173_190.pdf  
+* **2005**. Andersson G, Meidell BA, Scheller U, Winqvist J-Å, Osterkamp Madsen M, Djursvoll P, Budd G, Gärdenfors U. Nationalnyckeln till Sveriges flora och fauna. Mångfotingar. Myriapoda. ArtDatabanken, SLU, Uppsala. 351 pp.  
   
 **[British Isles](https://en.wikipedia.org/wiki/British_Isles)**  
   
