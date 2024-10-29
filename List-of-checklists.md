@@ -29,10 +29,15 @@ _Last updated: 29.x.2024_
   
 ### **10. Northern Europe: Denmark, Finland, Føroyar, Great Britain, Iceland, Ireland, Norway, Svalbard, Sweden**  
 
-**[The Nordics](https://en.wikipedia.org/wiki/Nordic_countries): Denmark, Finland, Føroyar, Iceland, Norway, Svalbard, Sweden**  
-* **2013**. Andersson G, Djursvoll P, Scheller U. En uppdatering av “Katalog över Nordens mångfotingar”. [An update of “Catalogue of myriapoda in the Nordic countries”]. _Entomologisk Tidskrift_, 134 (3): 149-152. https://www.sef.nu/download/entomologisk_tidskrift/et_vol_134,_2013/ET2013%20149-152.pdf  
-* **2008**. Andersson G, Djursvoll P, Scheller U. Katalog över Nordens mångfotingar [Catalogue of myriapoda in the Nordic countries]. _Entomologisk Tidskrift_, 129 (3): 173-190. https://www.sef.nu/download/entomologisk_tidskrift/et_2008/ET2008%20sid173_190.pdf  
-* **2005**. Andersson G, Meidell BA, Scheller U, Winqvist J-Å, Osterkamp Madsen M, Djursvoll P, Budd G, Gärdenfors U. Nationalnyckeln till Sveriges flora och fauna. Mångfotingar. Myriapoda. ArtDatabanken, SLU, Uppsala. 351 pp.  
+**[The Nordics](https://en.wikipedia.org/wiki/Nordic_countries): Denmark, Finland, Føroyar, Iceland, Norway, Svalbard, Sweden**
+* **2013**. Andersson G, Djursvoll P, Scheller U. En uppdatering av “Katalog över Nordens mångfotingar”. [An update of “Catalogue of myriapoda in the Nordic countries”]. _Entomologisk Tidskrift_, 134 (3): 149-152. https://www.sef.nu/download/entomologisk_tidskrift/et_vol_134,_2013/ET2013%20149-152.pdf
+* **2008**. Andersson G, Djursvoll P, Scheller U. Katalog över Nordens mångfotingar [Catalogue of myriapoda in the Nordic countries]. _Entomologisk Tidskrift_, 129 (3): 173-190. https://www.sef.nu/download/entomologisk_tidskrift/et_2008/ET2008%20sid173_190.pdf
+* **2005**. Andersson G, Meidell BA, Scheller U, Winqvist J-Å, Osterkamp Madsen M, Djursvoll P, Budd G, Gärdenfors U. Nationalnyckeln till Sveriges flora och fauna. Mångfotingar. Myriapoda. ArtDatabanken, SLU, Uppsala. 351 pp.
+  
+**Absence**
+* **2024**. Coulson SJ, Bartlett J, Boström S, Brittain JE, Christoffersen KS, Convey P, De Smet WH, Dózsa-Farkas K, Ekrem T, Fjellberg A, Füreder L, Gillespie MAK, Gustafsson D, Gwiazdowicz DJ, Kaczmarek Ł, Kolicka M, Laniecki R, Moerman TM, Seniczak S, Seniczak A, Simon J-C, Stur E, Søli GEE, Wieczorek K, Zawierucha K, Zmudczyńska-Skarbek K. On the terrestrial and freshwater invertebrate diversity of the High Arctic archipelago of Svalbard: a revised species inventory and synopsis of the community composition. _Arctic Science_. e-First. https://doi.org/10.1139/as-2024-0017
+* **2014**. Coulson SJ, Convey P, Aakra K, Aarvik L, Ávila-Jiménez ML, Babenko A, Biersma EM, Boström S, Brittain JE, Carlsson AM, Christoffersen K, De Smet WH, Ekrem T, Fjellberg A, Füreder L, Gustafsson D, Gwiazdowicz DJ, Hansen LO, Holmstrup M, Hullé M, Kaczmarek Ł, Kolicka M, Kuklin V, Lakka H-K, Lebedeva N, Makarova O, Maraldo K, Melekhina E, Ødegaard F, Pilskog HE, Simon JC, Sohlenius B, Solhøy T, Søli G, Stur E, Tanasevitch A,
+Taskaeva A, Velle G, Zawierucha K, Zmudczyńska-Skarbek K. The terrestrial and freshwater invertebrate biodiversity of the archipelagoes of the Barents Sea; Svalbard, Franz Josef Land and Novaya Zemlya. _Soil Biology and Biochemistry_, 68: 440-470. https://doi.org/10.1016/j.soilbio.2013.10.006
   
 **[British Isles](https://en.wikipedia.org/wiki/British_Isles)**  
   
