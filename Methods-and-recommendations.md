@@ -3,7 +3,7 @@ Currently a dump list on methods and recommendations related to research on Myri
 **Acknowledgements:**  
 M. Sc. Leif Moritz contributed information on repositories for morphological data and images in 2021. M. Sc. Giovanni Bianco (Senckenberg Gesellschaft für Naturforschung, Frankfurt) contributed two references on tree-related microhabitats (Bütler et al., 2020; Martin et al., 2022) in 2023.  
   
-_Last updated: 26.iv.2024_  
+_Last updated: 20.i.2025_  
   
 ## **Title**
 The title should fit the paper like a glove to a hand. Don't make the title too broad. If you are dealing with a subgenus, then write e.g., _Otostigmus_ (_Otostigmus_) and not just _Otostigmus_.  
@@ -22,7 +22,7 @@ Website: https://global-ecosystems.org/
 Press release: https://www.iucn.org/story/202210/iucn-global-ecosystem-typology-closes-major-gap-our-ability-measure-state-nature  
 
 **Geographic distribution**  
-Brummitt R. K. (2001): World Geographic Scheme for Recording Plant Distributions, Edition 2. Hunt Institute for Botanical Documentation, Carnegie Mellon University (Pittsburgh). http://rs.tdwg.org/wgsrpd/doc/data/  
+Brummitt RK (2001): World Geographic Scheme for Recording Plant Distributions, Edition 2. Hunt Institute for Botanical Documentation, Carnegie Mellon University (Pittsburgh). http://rs.tdwg.org/wgsrpd/doc/data/  
   
 **Country Codes**  
 https://en.wikipedia.org/wiki/ISO_3166-1_alpha-2  
@@ -53,55 +53,59 @@ This section is organized from the highest above-ground sampling methods (e.g., 
   
 **Arboreal arthropod collector**  
 A new active sampling technique combining the use of beating trays with a telescopic pole was proposed by Viana‐Junior _et al._ (2021). However, out of 8 888 arthropod specimens only one scutigeromorph was collected.  
-Viana‐Junior, A.B., Quijano‐Cuervo, L.G., Ferreira, J.C., do Nascimento Reis, R.R., dos Santos, I.A. and Martins, M.B. (2021): Collecting arboreal arthropods: a technique for sampling plant‐inhabiting arthropod communities in a tropical forest understory. _Entomologia Experimentalis et Applicata_, 169: 312-321. https://doi.org/10.1111/eea.13012  
+Viana‐Junior AB, Quijano‐Cuervo LG, Ferreira JC, do Nascimento Reis RR, dos Santos IA, Martins MB (2021): Collecting arboreal arthropods: a technique for sampling plant‐inhabiting arthropod communities in a tropical forest understory. _Entomologia Experimentalis et Applicata_, 169: 312-321. https://doi.org/10.1111/eea.13012  
   
 **Branch trap for canopy arthropods**  
 A new interception + fall trap designed for sampling arthropods on thick tree branches was proposed by Koponen _et al._ (1997). It was successful at sampling several invertebrate groups, including Diplopoda and Chilopoda.  
-Koponen, S., Rinne, V., and Clayhills, T. (1997): Arthropods on oak branches in SW Finland, collected by a new trap type. _Entomologica Fennica_, 8 (3): 177–183. https://doi.org/10.33338/ef.83940  
+Koponen S, Rinne V, Clayhills T (1997): Arthropods on oak branches in SW Finland, collected by a new trap type. _Entomologica Fennica_, 8 (3): 177–183. https://doi.org/10.33338/ef.83940  
   
 **Malaise traps**  
 In general, not efficient for sampling myriapods.  
-Michael J Skvarla, Jonathan L Larson, J Ray Fisher, Ashley P G Dowling (2020): A Review of Terrestrial and Canopy Malaise Traps. _Annals of the Entomological Society of America_, 114 (1): 27–47. https://doi.org/10.1093/aesa/saaa044  
+Skvarla MJ, Larson JL, Fisher JR, Dowling APG (2020): A Review of Terrestrial and Canopy Malaise Traps. _Annals of the Entomological Society of America_, 114 (1): 27–47. https://doi.org/10.1093/aesa/saaa044  
 Remark: Chilopoda and Diplopoda, as per reference to Moeed & Meads (1987), were overlooked on table 4, page 34.  
 Abdul Moeed & M. J. Meads (1987): Seasonality of arthropods caught in a Malaise trap in mixed lowland forest of the Orongorongo Valley, New Zealand. _New Zealand Journal of Zoology_, 14 (2): 197-208. https://doi.org/10.1080/03014223.1987.10422990  
 
 **Pitfall traps**  
 Efficient for sampling myriapods.  
-Stašiov, S., Čiliak, M., Wiezik, M., Svitok, M., Wieziková, A., & Diviaková, A. (2021). Pitfall trap design affects the capture efficiency of harvestmen (Opiliones) and millipedes (Diplopoda). _Ecology and Evolution_, 11 (14): 9864– 9875. https://doi.org/10.1002/ece3.7820   
+Stašiov S, Čiliak M, Wiezik M, Svitok M, Wieziková A, Diviaková A (2021). Pitfall trap design affects the capture efficiency of harvestmen (Opiliones) and millipedes (Diplopoda). _Ecology and Evolution_, 11 (14): 9864– 9875. https://doi.org/10.1002/ece3.7820   
+  
+**Tracking devices**
+No terrestrial arthropod studies using tracking devices on myriapods are mentioned by Batsleer _et al._ (2020) but their paper is of general interest.  
+Batsleer F, Bonte D, Dekeukeleire D, Goossens S, Poelmans W, Van der Cruyssen E, Maes D, and Vandegehuchte ML (2020): The neglected impact of tracking devices on terrestrial arthropods. _Methods in Ecology and Evolution_, 11 (3): 350–361. https://doi.org/10.1111/2041-210X.13356
   
 ## **Preparation techniques**  
 **For preservation**  
 * Directions for preserving Myriapoda for Cabinets, see [p. 409](https://www.biodiversitylibrary.org/page/37187666) in Leach, W. E. (1814): Crustaceology. Brewster’s Edinburgh Encyclopaedia, 7 (2): 383-437. https://www.biodiversitylibrary.org/page/37187639  
   
 **For examination - Holding**  
-* Wanke, D., Bigalk, S., Krogmann, L., Wendt, I., Rajaei, H. (2019): The Fixator—A simple method for mounting of arthropod specimens and photography of complex structures in liquid. _Zootaxa_, 4657 (2): 385-391. https://doi.org/10.11646/zootaxa.4657.2.11  
-* Wanke, D., Ulmer, J. H., Wendt, I., Rajaei, H. (2021): Updates on the Fixator—Facilitating the investigation, mounting, and photography of structures and specimens in liquid. _Zootaxa_, 4999 (4): 397-400. https://doi.org/10.11646/zootaxa.4999.4.9  
-* SEM specimen holder, see Pohl H. (2010): A scanning electron microscopy specimen holder for viewing different angles of a single specimen. _Microscopy Research and Technique_, 73 (12): 1073-1076. https://doi.org/10.1002/jemt.20835  
+* Wanke D, Bigalk S, Krogmann L, Wendt I, Rajaei H (2019): The Fixator—A simple method for mounting of arthropod specimens and photography of complex structures in liquid. _Zootaxa_, 4657 (2): 385-391. https://doi.org/10.11646/zootaxa.4657.2.11  
+* Wanke D, Ulmer JH, Wendt I, Rajaei H (2021): Updates on the Fixator—Facilitating the investigation, mounting, and photography of structures and specimens in liquid. _Zootaxa_, 4999 (4): 397-400. https://doi.org/10.11646/zootaxa.4999.4.9  
+* SEM specimen holder, see Pohl H (2010): A scanning electron microscopy specimen holder for viewing different angles of a single specimen. _Microscopy Research and Technique_, 73 (12): 1073-1076. https://doi.org/10.1002/jemt.20835  
   
 **For examination - Embedding**  
-* Hüther mixture: An embedding medium developed by Hüther, W. (1993): Sammel- und Präparationsmethoden für Bodenarthropoden. _Abhandlungen und Berichte des Naturkundemuseums Görlitz_, 66 (6): 1-11.  
+* Hüther mixture: An embedding medium developed by Hüther W (1993): Sammel- und Präparationsmethoden für Bodenarthropoden. _Abhandlungen und Berichte des Naturkundemuseums Görlitz_, 66 (6): 1-11.  
   
 ## **Standardized terminology**  
 
 **Morphology - Onychophora**  
 Morphological descriptive nomenclature for Onychophora can follow Read (1988), Storch & Ruhberg (1993), and Oliveira _et al._ (2010).  
-* Read, V. M. S. J. (1988). The application of scanning electron microscopy to the systematics of the neotropical Peripatidae (Onychophora). _Zoological Journal of the Linnean Society_, 93, 187–223.  
-* Storch, V., and H. Ruhberg. 1993. Onychophora. In F.W. Harrison and M.E. Rice (editors), _Microscopic anatomy of invertebrates_, vol. 12, Onychophora, Chilopoda, and lesser Protostomata: 11–56. New York: Wiley.  
-* Oliveira, I. S., Wieloch, A. H., & Mayer, G. (2010). Revised taxonomy and redescription of two species of the Peripatidae (Onychophora) from Brazil: A step towards consistent terminology of morphological characters. _Zootaxa_, 2493, 16–34.  
+* Read VMSJ (1988): The application of scanning electron microscopy to the systematics of the neotropical Peripatidae (Onychophora). _Zoological Journal of the Linnean Society_, 93, 187–223.  
+* Storch V, Ruhberg H (1993): Onychophora. In F.W. Harrison and M.E. Rice (editors), _Microscopic anatomy of invertebrates_, vol. 12, Onychophora, Chilopoda, and lesser Protostomata: 11–56. New York: Wiley.  
+* Oliveira IS, Wieloch AH, Mayer G (2010): Revised taxonomy and redescription of two species of the Peripatidae (Onychophora) from Brazil: A step towards consistent terminology of morphological characters. _Zootaxa_, 2493, 16–34.  
   
 **Morphology - Chilopoda**  
 * Bonato L, Edgecombe G, Lewis J, Minelli A, Pereira L, Shelley R, Zapparoli M (2010): A common terminology for the external anatomy of centipedes (Chilopoda). _ZooKeys_, 69: 17-51. https://doi.org/10.3897/zookeys.69.737  
   
 **Morphology - Diplopoda**  
-* Hopkin, S. P, & H. J. Read. 1992. The Biology of Millipedes. Oxford University Press, New York, 232 pp. [The terminology for mouthparts has been reused]
-* Keeton, W. T. 1960. A taxonomic study of the milliped family Spirobolidae (Diplopoda: Spirobolida). _Memoirs of the American Entomological Society_, 17: 1-146. [The terminology for genitalic structures has been reused]
-* Kohler, H. R., & G. Alberti. 1991. Morphology of the mandibles in millipedes (Diplopoda, Arthropoda). _Zoologica Scripta_, 19: 195-202. [The terminology for mouthparts has been reused]
+* Hopkin SP, Read HJ (1992): The Biology of Millipedes. Oxford University Press, New York, 232 pp. [The terminology for mouthparts has been reused]
+* Keeton WT (1960) A taxonomic study of the milliped family Spirobolidae (Diplopoda: Spirobolida). _Memoirs of the American Entomological Society_, 17: 1-146. [The terminology for genitalic structures has been reused]
+* Kohler HR, Alberti G (1991): Morphology of the mandibles in millipedes (Diplopoda, Arthropoda). _Zoologica Scripta_, 19: 195-202. [The terminology for mouthparts has been reused]
   
 **Color description**  
 Coloration description from photographs of living specimens can follow the standard names of the 267 Color Centroids of the NBS/ISCC Color System. See Centore (2016) and Kelly (1958), implemented by Costa & Giribet (2021).  
-* Centore, P. (2016). sRGB centroids for the ISCC-NBS colour system. https://www.munsellcolourscienceforpa inters.com/ColourSciencePapers/sRGBCentroidsForTheISCCNBSColourSystem.pdf  
-* Kelly, K. L. (1958). Central notations for the revised ISCC-NBS color-name blocks. Journal of Research of the National Bureau of Standards, 61, 427–431.  
-* Costa, C. S., & Giribet, G. (2021). Panamanian velvet worms in the genus Epiperipatus, with notes on their taxonomy and distribution and the description of a new species (Onychophora, Peripatidae). _Invertebrate Biology_, 140 (3), e12336. https://doi.org/10.1111/ivb.12336  
+* Centore P (2016): sRGB centroids for the ISCC-NBS colour system. https://www.munsellcolourscienceforpa inters.com/ColourSciencePapers/sRGBCentroidsForTheISCCNBSColourSystem.pdf  
+* Kelly KL (1958): Central notations for the revised ISCC-NBS color-name blocks. Journal of Research of the National Bureau of Standards, 61, 427–431.  
+* Costa CS, Giribet G (2021): Panamanian velvet worms in the genus _Epiperipatus_, with notes on their taxonomy and distribution and the description of a new species (Onychophora, Peripatidae). _Invertebrate Biology_, 140 (3), e12336. https://doi.org/10.1111/ivb.12336  
 
 Klaer lightende spiegel der verjkonst...  
 A treaty on colors from 1692  
@@ -122,14 +126,14 @@ See also: [International System of Units in Wikipedia](https://en.wikipedia.org/
 Moretti, M., Dias, A.T.C., de Bello, F., Altermatt, F., Chown, S.L., Azcárate, F.M., Bell, J.R., Fournier, B., Hedde, M., Hortal, J., Ibanez, S., Öckinger, E., Sousa, J.P., Ellers, J. and Berg, M.P. (2016): Handbook of protocols for standardized measurement of terrestrial invertebrate functional traits. _Functional Ecology_, 31 (3): 558-567. https://doi.org/10.1111/1365-2435.12776  
   
 **Native/invasive species**  
-Lemoine, R.T. and Svenning, J.-C. (2022): Nativeness is not binary—a graduated terminology for native and non-native species in the Anthropocene. Restor Ecol, 30: e13636. https://doi.org/10.1111/rec.13636  
+Lemoine RT, Svenning J-C (2022): Nativeness is not binary—a graduated terminology for native and non-native species in the Anthropocene. Restor Ecol, 30: e13636. https://doi.org/10.1111/rec.13636  
   
 ## **Taxonomic identification**  
 **Validation of taxonomic identifications** and correctly citing associated literature, with recommendations to authors, reviewers, and editors:  
-* Meier, R. (2017): Citation of taxonomic publications: the why, when, what and what not. _Systematic Entomology_, 42: 301-304. https://doi.org/10.1111/syen.12215  
-* Packer, L., Monckton, S.K., Onuferko, T.M. and Ferrari, R.R. (2018): Validating taxonomic identifications in entomological research. _Insect Conservation and Diversity_, 11: 1-12. https://doi.org/10.1111/icad.12284  
-* Simon, C. (2018): Correct procedure for citing taxonomic works in non-taxonomic scientific papers. _African Zoology_, 53:3, i-ii. https://doi.org/10.1080/15627020.2018.1532138  
-* Monckton, S.K., Johal, S. and Packer, L. (2020): Inadequate treatment of taxonomic information prevents replicability of most zoological research. _Canadian Journal of Zoology_, 98(9): 633-642. https://doi.org/10.1139/cjz-2020-0027  
+* Meier R (2017): Citation of taxonomic publications: the why, when, what and what not. _Systematic Entomology_, 42: 301-304. https://doi.org/10.1111/syen.12215  
+* Packer L, Monckton SK, Onuferko TM, Ferrari RR (2018): Validating taxonomic identifications in entomological research. _Insect Conservation and Diversity_, 11: 1-12. https://doi.org/10.1111/icad.12284  
+* Simon C (2018): Correct procedure for citing taxonomic works in non-taxonomic scientific papers. _African Zoology_, 53:3, i-ii. https://doi.org/10.1080/15627020.2018.1532138  
+* Monckton SK, Johal S, Packer L (2020): Inadequate treatment of taxonomic information prevents replicability of most zoological research. _Canadian Journal of Zoology_, 98(9): 633-642. https://doi.org/10.1139/cjz-2020-0027  
   
 **Open Nomenclature**  
 "Open Nomenclature" and "Open Nomenclature qualifiers" refer to terms like sensu stricto, sensu lato, cf., aff., and so on. CAMM compiled a list of sources on the topic, including scientific articles, a handout, and two wikis, which were submitted to EUdaphobase as part of the documentation for implementing and standardising ON qualifiers:
@@ -143,7 +147,7 @@ Lemoine, R.T. and Svenning, J.-C. (2022): Nativeness is not binary—a graduated
 * Glossary of scientific naming: Latin abbreviations. https://en.wikipedia.org/wiki/Glossary_of_scientific_naming#Latin_abbreviations
 
 **Building taxonomic keys**  
-Walter, D. E. and Shaun Winterton (2006): Keys and the Crisis in Taxonomy: Extinction or Reinvention? _Annual Review of Entomology_, 52 (1): 193-208. https://doi.org/10.1146/annurev.ento.51.110104.151054  
+Walter DE, Winterton S (2006): Keys and the Crisis in Taxonomy: Extinction or Reinvention? _Annual Review of Entomology_, 52 (1): 193-208. https://doi.org/10.1146/annurev.ento.51.110104.151054  
   
 ## **Illustrations, design, and editing**  
 **Phylopic** - Free silhouette images of animals, plants, and other life forms.  
