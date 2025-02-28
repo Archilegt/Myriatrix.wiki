@@ -13,7 +13,7 @@ Recent checklists of Diplopoda from Cambodia, India, Laos, Myanmar, Thailand, an
 * Morrone J. J. (2014): Biogeographical regionalisation of the Neotropical region. _Zootaxa_, 3782 (1): 1–110. https://doi.org/10.11646/zootaxa.3782.1.1
 * Morrone J. J. (2015): Biogeographical regionalisation of the world: A reappraisal. _Australian Systematic Botany_, 28: 81–90.
   
-_Last updated: 29.x.2024_  
+_Last updated: 28.ii.2025_  
   
 ## **0. World**
   
@@ -183,6 +183,8 @@ National University Singapore, Singapore. 29 pp. Uploaded 12 Jun.2013. http://rm
 ### **43. Papuasia: Bismarck Archipelago (BIS-OO), New Guinea (NWG), Solomon Is. (SOL)**  
   
 * **2016**. Schileyko AA, Stoev PE. Scolopendromorpha of New Guinea and adjacent islands (Myriapoda, Chilopoda). _Zootaxa_, 4147 (3): 247-280. http://doi.org/10.11646/zootaxa.4147.3.3  
+* **1958**. Chamberlin, RV. Millipedes and centipedes from Rennell and Guadalcanal Islands. _The natural history of Rennell Island, British Solomon Islands. Scientific results of the Danish Rennell Expedition, 1951, and the British Museum (Natural History) Expedition, 1953_, 2 (3): 207 – 212. https://archive.org/details/naturalhistoryof0002dans [Publication date: 15/12/1958. Remarks: Misdated in the (Table of) Contents as 1957. Chamberlin missed the earlier work by Browning & Hyatt (1957).]
+* **1957**. Browning E, Hyatt KH. Scorpiones, Uropygi, Araneae, Opiliones and Scolopendromorph Chilopoda from Rennell Island. _The natural history of Rennell Island, British Solomon Islands. Scientific results of the Danish Rennell Expedition, 1951, and the British Museum (Natural History) Expedition, 1953_, 2 (1): 71 – 81. https://archive.org/details/naturalhistoryof0002dans [Publication date: 15/03/1957.]
   
 ## **5. Australasia**  
   
