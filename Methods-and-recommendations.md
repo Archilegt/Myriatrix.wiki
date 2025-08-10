@@ -70,7 +70,7 @@ Abdul Moeed & M. J. Meads (1987): Seasonality of arthropods caught in a Malaise 
 Efficient for sampling myriapods.  
 Stašiov S, Čiliak M, Wiezik M, Svitok M, Wieziková A, Diviaková A (2021). Pitfall trap design affects the capture efficiency of harvestmen (Opiliones) and millipedes (Diplopoda). _Ecology and Evolution_, 11 (14): 9864– 9875. https://doi.org/10.1002/ece3.7820   
   
-**Tracking devices**
+**Tracking devices**  
 No terrestrial arthropod studies using tracking devices on myriapods are mentioned by Batsleer _et al._ (2020) but their paper is of general interest.  
 Batsleer F, Bonte D, Dekeukeleire D, Goossens S, Poelmans W, Van der Cruyssen E, Maes D, and Vandegehuchte ML (2020): The neglected impact of tracking devices on terrestrial arthropods. _Methods in Ecology and Evolution_, 11 (3): 350–361. https://doi.org/10.1111/2041-210X.13356
   
