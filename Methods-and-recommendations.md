@@ -57,17 +57,17 @@ See Adis _et al._ (1998), Ecotropica 4: 93-97.
   
 **Arboreal arthropod collector**  
 A new active sampling technique combining the use of beating trays with a telescopic pole was proposed by Viana‐Junior _et al._ (2021). However, out of 8 888 arthropod specimens only one scutigeromorph was collected.  
-Viana‐Junior AB, Quijano‐Cuervo LG, Ferreira JC, do Nascimento Reis RR, dos Santos IA, Martins MB (2021): Collecting arboreal arthropods: a technique for sampling plant‐inhabiting arthropod communities in a tropical forest understory. _Entomologia Experimentalis et Applicata_, 169: 312-321. https://doi.org/10.1111/eea.13012  
+* Viana‐Junior AB, Quijano‐Cuervo LG, Ferreira JC, do Nascimento Reis RR, dos Santos IA, Martins MB (2021): Collecting arboreal arthropods: a technique for sampling plant‐inhabiting arthropod communities in a tropical forest understory. _Entomologia Experimentalis et Applicata_, 169: 312-321. https://doi.org/10.1111/eea.13012  
   
 **Branch trap for canopy arthropods**  
 A new interception + fall trap designed for sampling arthropods on thick tree branches was proposed by Koponen _et al._ (1997). It was successful at sampling several invertebrate groups, including Diplopoda and Chilopoda.  
-Koponen S, Rinne V, Clayhills T (1997): Arthropods on oak branches in SW Finland, collected by a new trap type. _Entomologica Fennica_, 8 (3): 177–183. https://doi.org/10.33338/ef.83940  
+* Koponen S, Rinne V, Clayhills T (1997): Arthropods on oak branches in SW Finland, collected by a new trap type. _Entomologica Fennica_, 8 (3): 177–183. https://doi.org/10.33338/ef.83940  
   
 **Malaise traps**  
 In general, not efficient for sampling myriapods.  
-Skvarla MJ, Larson JL, Fisher JR, Dowling APG (2020): A Review of Terrestrial and Canopy Malaise Traps. _Annals of the Entomological Society of America_, 114 (1): 27–47. https://doi.org/10.1093/aesa/saaa044  
+* Skvarla MJ, Larson JL, Fisher JR, Dowling APG (2020): A Review of Terrestrial and Canopy Malaise Traps. _Annals of the Entomological Society of America_, 114 (1): 27–47. https://doi.org/10.1093/aesa/saaa044  
 Remark: Chilopoda and Diplopoda, as per reference to Moeed & Meads (1987), were overlooked on table 4, page 34.  
-Abdul Moeed & M. J. Meads (1987): Seasonality of arthropods caught in a Malaise trap in mixed lowland forest of the Orongorongo Valley, New Zealand. _New Zealand Journal of Zoology_, 14 (2): 197-208. https://doi.org/10.1080/03014223.1987.10422990  
+* Abdul Moeed & M. J. Meads (1987): Seasonality of arthropods caught in a Malaise trap in mixed lowland forest of the Orongorongo Valley, New Zealand. _New Zealand Journal of Zoology_, 14 (2): 197-208. https://doi.org/10.1080/03014223.1987.10422990  
   
 **Tracking devices**  
 No terrestrial arthropod studies using tracking devices on myriapods are mentioned by Batsleer _et al._ (2020) but their paper is of general interest.  
@@ -79,7 +79,7 @@ Soil fauna can be extracted from leaf litter using Tullgren funnels under 25 wat
   
 **Pitfall traps**  
 Efficient for sampling myriapods.  
-Stašiov S, Čiliak M, Wiezik M, Svitok M, Wieziková A, Diviaková A (2021). Pitfall trap design affects the capture efficiency of harvestmen (Opiliones) and millipedes (Diplopoda). _Ecology and Evolution_, 11 (14): 9864– 9875. https://doi.org/10.1002/ece3.7820   
+* Stašiov S, Čiliak M, Wiezik M, Svitok M, Wieziková A, Diviaková A (2021). Pitfall trap design affects the capture efficiency of harvestmen (Opiliones) and millipedes (Diplopoda). _Ecology and Evolution_, 11 (14): 9864– 9875. https://doi.org/10.1002/ece3.7820   
   
 **Drill holes with scraping nets and troglofauna traps**  
 **Drill holes:**  
