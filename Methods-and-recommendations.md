@@ -66,6 +66,7 @@ A new interception + fall trap designed for sampling arthropods on thick tree br
 **Malaise traps**  
 In general, not efficient for sampling myriapods.  
 * Skvarla MJ, Larson JL, Fisher JR, Dowling APG (2020): A Review of Terrestrial and Canopy Malaise Traps. _Annals of the Entomological Society of America_, 114 (1): 27–47. https://doi.org/10.1093/aesa/saaa044  
+  
 Remark: Chilopoda and Diplopoda, as per reference to Moeed & Meads (1987), were overlooked on table 4, page 34.  
 * Abdul Moeed & M. J. Meads (1987): Seasonality of arthropods caught in a Malaise trap in mixed lowland forest of the Orongorongo Valley, New Zealand. _New Zealand Journal of Zoology_, 14 (2): 197-208. https://doi.org/10.1080/03014223.1987.10422990  
   
