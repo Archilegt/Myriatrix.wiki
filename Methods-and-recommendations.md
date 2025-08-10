@@ -3,7 +3,7 @@ Currently a dump list on methods and recommendations related to research on Myri
 **Acknowledgements:**  
 M. Sc. Leif Moritz contributed information on repositories for morphological data and images in 2021. M. Sc. Giovanni Bianco (Senckenberg Gesellschaft für Naturforschung, Frankfurt) contributed two references on tree-related microhabitats (Bütler et al., 2020; Martin et al., 2022) in 2023.  
   
-_Last updated: 20.i.2025_  
+_Last updated: 10.viii.2025_  
   
 ## **Title**
 The title should fit the paper like a glove to a hand. Don't make the title too broad. If you are dealing with a subgenus, then write e.g., _Otostigmus_ (_Otostigmus_) and not just _Otostigmus_.  
@@ -65,14 +65,40 @@ In general, not efficient for sampling myriapods.
 Skvarla MJ, Larson JL, Fisher JR, Dowling APG (2020): A Review of Terrestrial and Canopy Malaise Traps. _Annals of the Entomological Society of America_, 114 (1): 27–47. https://doi.org/10.1093/aesa/saaa044  
 Remark: Chilopoda and Diplopoda, as per reference to Moeed & Meads (1987), were overlooked on table 4, page 34.  
 Abdul Moeed & M. J. Meads (1987): Seasonality of arthropods caught in a Malaise trap in mixed lowland forest of the Orongorongo Valley, New Zealand. _New Zealand Journal of Zoology_, 14 (2): 197-208. https://doi.org/10.1080/03014223.1987.10422990  
-
+  
+**Tracking devices**  
+No terrestrial arthropod studies using tracking devices on myriapods are mentioned by Batsleer _et al._ (2020) but their paper is of general interest.  
+* Batsleer F, Bonte D, Dekeukeleire D, Goossens S, Poelmans W, Van der Cruyssen E, Maes D, and Vandegehuchte ML (2020): The neglected impact of tracking devices on terrestrial arthropods. _Methods in Ecology and Evolution_, 11 (3): 350–361. https://doi.org/10.1111/2041-210X.13356  
+  
+**Tullgren funnels**  
+Soil fauna can be extracted from leaf litter using Tullgren funnels under 25 watt incandescent lamps for 72 h. Light and heat from the lamps drives the animals out of the litter towards the base of the funnel and into a collection vial containing 100% ethanol. Nevertheless, leaf litter should be checked under a microscope for any remaining fauna. See Halse & Pearson (2014).  
+  
 **Pitfall traps**  
 Efficient for sampling myriapods.  
 Stašiov S, Čiliak M, Wiezik M, Svitok M, Wieziková A, Diviaková A (2021). Pitfall trap design affects the capture efficiency of harvestmen (Opiliones) and millipedes (Diplopoda). _Ecology and Evolution_, 11 (14): 9864– 9875. https://doi.org/10.1002/ece3.7820   
   
-**Tracking devices**  
-No terrestrial arthropod studies using tracking devices on myriapods are mentioned by Batsleer _et al._ (2020) but their paper is of general interest.  
-Batsleer F, Bonte D, Dekeukeleire D, Goossens S, Poelmans W, Van der Cruyssen E, Maes D, and Vandegehuchte ML (2020): The neglected impact of tracking devices on terrestrial arthropods. _Methods in Ecology and Evolution_, 11 (3): 350–361. https://doi.org/10.1111/2041-210X.13356
+**Drill holes with scraping nets and troglofauna traps**  
+**Drill holes:**  
+See Halse & Pearson (2014) and Marek _et al._ (2021). Geological exploration holes can be drilled with a reverse circulation process, whereby rock is broken up by a pneumatic hammer and the rock chips are sent to the surface by air pressure. Typical diameter is 150 mm, reported length varies from 4 m to more than 300 m. Length is used here rather than depth, as drill holes can be not just vertical but also inclined 30° from vertical. After drilling, holes should be fitted with a short, capped PVC collar extending approximately 1.5 m below ground surface. The collar prevents the collapse of the hole near the surface, where substrates are most unstable. The remainder of the hole remains open to the surrounding rock matrix. Drill holes can be sampled for subterranean invertebrates with specifically designed nets and traps that are lowered into the holes.  
+  
+**Scraping nets:**  
+See Halse & Pearson (2014, figure 2Ai, 2Aii, 2B). The scraping method of collecting troglofauna was developed by modifying a haul net used to sample stygofauna in wells. The principle is simple: a cone-shaped net is dropped down a drill hole and dragged back up against the wall of the hole. Troglofauna crawling on the wall are ‘scraped’ into the net and collected.  
+  
+Different diameter nets are used for scraping according to the size of holes being sampled, with the ideal net diameter being about 60% of the diameter of the drill hole. The net consists of a metal ring, a cone-shaped net of 150 micron mesh, and a polycarbonate catching vial. The leading edge of the net, which is wrapped over the metal ring, can be reinforced with Kevlar to reduce wear as the net is retrieved. A cylindrical brass weight is attached to the narrow base of the net using cable ties and the 120 mm polycarbonate sample collecting vial is screwed into the brass weight, which has an internal thread. A protective metal base can be fitted around the base of the vial.  
+  
+When collecting data on the troglofauna yield of scraping, the net should be lowered to the base of the drill hole and retrieved four times, dragging the net against a different sector of the hole during each retrieval. A short metal cylinder can be fitted into the collar at the top of the holes while sampling to reduce friction and wear on the nylon cord. After each retrieval of the net, the contents of the polycarbonate vial, including sand and stones from the sides of the drill hole, should be emptied into a sample jar. The contents of the jar can be preserved in 100% ethanol at 4°C after completion of four hauls. In the laboratory, samples should be elutriated to separate animals from heavier sediment and screened into size fractions using Endecotts sieves (250, 90, and 53 µm) to remove debris and improve searching efficiency. Samples can then be sorted under a dissecting microscope.  
+  
+Scraping can be done immediately before setting a troglofauna trap. The results of the two methods can be combined during data analysis.  
+  
+**Troglofauna traps:**  
+See Biota (2006, unpublished), Halse & Pearson (2014, figure 2Aiii), and Marek _et al._ (2021). Troglofauna traps or "trogtraps" consist of a short length of cylindrical PVC tube of 50 mm internal diameter, with holes drilled in the upper part of the tube to allow access of fauna, and which are half-filled with moist leaf litter as bait. The leaf litter bait is prepared in advance. It is wetted, allowed to decompose over weeks or months, and then sterilized via microwaving. The sterile leaf litter is wetted and placed into the trap.  
+  
+Trogtraps are placed in drill holes by lowering them on nylon cord to varying depths. Multiple traps can be set into one drill hole to cover the desired sampling depths. Drill holes must be capped at the surface to minimize the collection of surface invertebrates. Trogtraps can be left in the field for two up to five months for fauna to be attracted to the scent of decaying leaf litter. At the end of the sampling period, traps are pulled out of drill holes. The leaf litter content should be placed in zip lock bags, allowing enough oxygen for transit back to the laboratory. In the laboratory, fauna can be extracted from the leaf litter using Tullgren funnels.  
+  
+* Marek PE, Buzatto BA, Shear WA, Means JC, Black DG, Harvey MS, Rodriguez J (2021): The first true millipede—1306 legs long. _Scientific Reports_, 11: 23126. https://doi.org/10.1038/s41598-021-02447-0
+* Halse S, Pearson GB (2014): Troglofauna in the vadose zone: comparison of scraping and trapping results and sampling adequacy. _Subterranean Biology_, 13: 17-34. https://doi.org/10.3897/subtbiol.13.6991
+* Biota (2006): **Mesa A and Robe Valley mesas troglobitic fauna survey. Project no. 291.** Unpublished report by Biota Environmental Sciences, Leederville, 74 pp.
+
   
 ## **Preparation techniques**  
 **For preservation**  
