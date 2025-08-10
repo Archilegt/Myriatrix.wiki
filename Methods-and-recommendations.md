@@ -52,6 +52,9 @@ The GeoNames geographical database covers all countries and contains over eleven
 ## **Collecting methods**  
 This section is organized from the highest above-ground sampling methods (e.g., forest canopy methods) to the deepest below-ground sampling methods. Both efficient and non-efficient collecting methods will be referred below.  
   
+**Canopy fogging**  
+See Adis _et al._ (1998), Ecotropica 4: 93-97.  
+  
 **Arboreal arthropod collector**  
 A new active sampling technique combining the use of beating trays with a telescopic pole was proposed by Viana‐Junior _et al._ (2021). However, out of 8 888 arthropod specimens only one scutigeromorph was collected.  
 Viana‐Junior AB, Quijano‐Cuervo LG, Ferreira JC, do Nascimento Reis RR, dos Santos IA, Martins MB (2021): Collecting arboreal arthropods: a technique for sampling plant‐inhabiting arthropod communities in a tropical forest understory. _Entomologia Experimentalis et Applicata_, 169: 312-321. https://doi.org/10.1111/eea.13012  
