@@ -74,9 +74,9 @@ Remark: Chilopoda and Diplopoda, as per reference to Moeed & Meads (1987), were 
 No terrestrial arthropod studies using tracking devices on myriapods are mentioned by Batsleer _et al._ (2020) but their paper is of general interest.  
 * Batsleer F, Bonte D, Dekeukeleire D, Goossens S, Poelmans W, Van der Cruyssen E, Maes D, and Vandegehuchte ML (2020): The neglected impact of tracking devices on terrestrial arthropods. _Methods in Ecology and Evolution_, 11 (3): 350–361. https://doi.org/10.1111/2041-210X.13356  
   
-**Tullgren funnels**  
+**Berlese-Tullgren funnels**  
 Efficient for sampling myriapods.  
-Soil fauna can be extracted from leaf litter using Tullgren funnels under 25 watt incandescent lamps for 72 h. Light and heat from the lamps drives the animals out of the litter towards the base of the funnel and into a collection vial containing 100% ethanol. Nevertheless, leaf litter should be checked under a microscope for any remaining fauna. See Halse & Pearson (2014).  
+Soil fauna can be extracted from leaf litter using Tullgren funnels under 25-watt incandescent lamps for 72 h. Light and heat from the lamps drives the animals out of the litter towards the base of the funnel and into a collection vial containing 100% ethanol. Nevertheless, leaf litter should be checked under a microscope for any remaining fauna. See Halse & Pearson (2014).  
   
 **Pitfall traps**  
 Efficient for sampling myriapods.  
