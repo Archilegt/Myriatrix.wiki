@@ -13,7 +13,7 @@ Recent checklists of Diplopoda from Cambodia, India, Laos, Myanmar, Thailand, an
 * Morrone J. J. (2014): Biogeographical regionalisation of the Neotropical region. _Zootaxa_, 3782 (1): 1–110. https://doi.org/10.11646/zootaxa.3782.1.1
 * Morrone J. J. (2015): Biogeographical regionalisation of the world: A reappraisal. _Australian Systematic Botany_, 28: 81–90.
   
-_Last updated: 28.ii.2025_  
+_Last updated: 20.xii.2025_  
   
 ## **0. World**
   
@@ -144,8 +144,11 @@ Taskaeva A, Velle G, Zawierucha K, Zmudczyńska-Skarbek K. The terrestrial and f
   
 ### **40. Indian Subcontinent: Assam, Bangladesh, East Himalaya, India, Laccadive Is., Maldives, Nepal, Pakistan, Sri Lanka, West Himalaya**  
   
+* **2018**. Golovatch SI, Martens J. Distribution, diversity patterns and faunogenesis of the millipedes (Diplopoda) of the Himalayas. In: Stoev P, Edgecombe GD (Eds) Proceedings of the 17th International Congress of Myriapodology, Krabi, Thailand. ZooKeys 741: 3-34. https://doi.org/10.3897/zookeys.741.20041
+* **1996**. Golovatch SI, Martens J. On the distribution and faunogenesis of Himalayan millipedes (Diplopoda): preliminary results. In: Geoffroy J-J, Mauriès J-P, Nguyen Duy-Jackemin M (Eds), Acta Myriapodologica. Mémoires du Muséum national d’Histoire naturelle, 169: 163–174.
+  
 **India (IND)**  
-* **2016**. Golovatch, S. I. and T. Wesener. A species checklist of the millipedes (Myriapoda, Diplopoda) of India. _Zootaxa_, 4129 (1): 1-75. https://doi.org/10.11646/zootaxa.4129.1.1 [Book]  
+* **2016**. Golovatch SI, Wesener T. A species checklist of the millipedes (Myriapoda, Diplopoda) of India. _Zootaxa_, 4129 (1): 1-75. https://doi.org/10.11646/zootaxa.4129.1.1 [Monograph]  
   
 **Sri Lanka (SRL-OO)**  
 * **2016**. Dissanayake DSB, Thewarage LD, Wickramasinghe S. An annotated checklist of centipedes (Myriapoda: Chilopoda) of Sri Lanka. _NeBIO_, 7 (3): 71-77. https://www.researchgate.net/publication/306184743  
