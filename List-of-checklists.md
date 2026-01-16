@@ -140,11 +140,11 @@ Taskaeva A, Velle G, Zawierucha K, Zmudczyńska-Skarbek K. The terrestrial and f
 * **2020**. Kokhia MS, Golovatch SI. Diversity and distribution of the millipedes (Diplopoda) of Georgia, Caucasus. In: Korsós Z, Dányi L (Eds) Proceedings of the 18th International Congress of Myriapodology, Budapest, Hungary. _ZooKeys_, 930: 199-219. https://doi.org/10.3897/zookeys.930.47490
 * **2018**. Kokhia MS, Golovatch SI. A checklist of the millipedes of Georgia, Caucasus (Diplopoda). In: Stoev P, Edgecombe GD (Eds) Proceedings of the 17th International Congress of Myriapodology, Krabi, Thailand. _ZooKeys_, 741: 35-48. https://doi.org/10.3897/zookeys.741.20042
   
-### **34. Western Asia: **
+### **34. Western Asia**
   
-### **35. Arabian Peninsula: **
+### **35. Arabian Peninsula**
   
-### **36. China: **
+### **36. China**
   
 ### **37. Mongolia: Mongolia (MON-OO)**
   
