@@ -140,6 +140,23 @@ Taskaeva A, Velle G, Zawierucha K, Zmudczyńska-Skarbek K. The terrestrial and f
 * **2020**. Kokhia MS, Golovatch SI. Diversity and distribution of the millipedes (Diplopoda) of Georgia, Caucasus. In: Korsós Z, Dányi L (Eds) Proceedings of the 18th International Congress of Myriapodology, Budapest, Hungary. _ZooKeys_, 930: 199-219. https://doi.org/10.3897/zookeys.930.47490
 * **2018**. Kokhia MS, Golovatch SI. A checklist of the millipedes of Georgia, Caucasus (Diplopoda). In: Stoev P, Edgecombe GD (Eds) Proceedings of the 17th International Congress of Myriapodology, Krabi, Thailand. _ZooKeys_, 741: 35-48. https://doi.org/10.3897/zookeys.741.20042
   
+### **34. Western Asia: **
+  
+### **35. Arabian Peninsula: **
+  
+### **36. China: **
+  
+### **37. Mongolia: Mongolia (MON-OO)**
+  
+### **38. Eastern Asia: Japan, Korea, Kazan-retto, Nansei-shoto, Ogasawara-shoto, Taiwan**
+  
+**Korea: North Korea (KOR-NK), South Korea (KOR-SK)**  
+* **2023**. Kim G, Adebimpe AA, Nguyen AD, Korsós Z, Hwang UW. An Annotated Checklist of Millipedes (Myriapoda: Diplopoda) Inhabiting the Korean Peninsula. _Animal Systematics, Evolution and Diversity_, 39 (4): 133-154. https://doi.org/10.5635/ASED.2023.39.4.019
+* **2019**. National Institute of Biological Resources. National species list of Korea. II. Vertebrates, invertebrates, protozoans. Designzip, Seoul, pp. 1-908.
+* **1958**. Paik KY. A list of Chilopoda, Symphila and Diplopoda from Korea. Kyungpook University Thesis Collection, 2:351-369 (in Korean with English summary). 
+* **1944**. Takakuwa Y, Takashima H. Chilopods and Diplopods known from Korea, part II. Acta Arachnologica, 9: 22-32. https://doi.org/10.2476/asjaa.9.22
+* **1940**. Takakuwa Y, Takashima H.. Chilopods and Diplopods known from Korea. Acta Arachnologica, 5: 164-185. https://doi.org/10.2476/asjaa.5.164
+
 ## **4. Asia-Tropical**  
   
 ### **40. Indian Subcontinent: Assam, Bangladesh, East Himalaya, India, Laccadive Is., Maldives, Nepal, Pakistan, Sri Lanka, West Himalaya**  
