@@ -13,7 +13,7 @@ Recent checklists of Diplopoda from Cambodia, India, Laos, Myanmar, Thailand, an
 * Morrone J. J. (2014): Biogeographical regionalisation of the Neotropical region. _Zootaxa_, 3782 (1): 1–110. https://doi.org/10.11646/zootaxa.3782.1.1
 * Morrone J. J. (2015): Biogeographical regionalisation of the world: A reappraisal. _Australian Systematic Botany_, 28: 81–90.
   
-_Last updated: 20.xii.2025_  
+_Last updated: 19.i.2026_  
   
 ## **0. World**
   
@@ -153,7 +153,8 @@ Taskaeva A, Velle G, Zawierucha K, Zmudczyńska-Skarbek K. The terrestrial and f
 **Korea: North Korea (KOR-NK), South Korea (KOR-SK)**  
 * **2023**. Kim G, Adebimpe AA, Nguyen AD, Korsós Z, Hwang UW. An Annotated Checklist of Millipedes (Myriapoda: Diplopoda) Inhabiting the Korean Peninsula. _Animal Systematics, Evolution and Diversity_, 39 (4): 133-154. https://doi.org/10.5635/ASED.2023.39.4.019
 * **2019**. National Institute of Biological Resources. National species list of Korea. II. Vertebrates, invertebrates, protozoans. Designzip, Seoul, pp. 1-908.
-* **1958**. Paik KY. A list of Chilopoda, Symphila and Diplopoda from Korea. Kyungpook University Thesis Collection, 2:351-369 (in Korean with English summary). 
+* **2016**. Nguyen AD, Jang KH, Hyun JS, Hwang UW. An updated checklist and perspective study of millipedes (Arthropoda: Myriapoda: Diplopoda) in the Korean Peninsula. _Animal Systematics, Evolution and Diversity_, 32 (1): 44-48. https://doi.org/10.5635/ASED.2016.32.1.044
+* **1958**. Paik KY. A list of Chilopoda, Symphila and Diplopoda from Korea. Kyungpook University Thesis Collection, 2:351-369 (in Korean with English summary, Symphyla misspelled in the title).
 * **1944**. Takakuwa Y, Takashima H. Chilopods and Diplopods known from Korea, part II. Acta Arachnologica, 9: 22-32. https://doi.org/10.2476/asjaa.9.22
 * **1940**. Takakuwa Y, Takashima H.. Chilopods and Diplopods known from Korea. Acta Arachnologica, 5: 164-185. https://doi.org/10.2476/asjaa.5.164
 
