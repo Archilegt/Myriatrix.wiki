@@ -70,8 +70,14 @@ In general, not efficient for sampling myriapods.
 Remark: Chilopoda and Diplopoda, as per reference to Moeed & Meads (1987), were overlooked on table 4, page 34.  
 * Abdul Moeed & M. J. Meads (1987): Seasonality of arthropods caught in a Malaise trap in mixed lowland forest of the Orongorongo Valley, New Zealand. _New Zealand Journal of Zoology_, 14 (2): 197-208. https://doi.org/10.1080/03014223.1987.10422990  
   
-**Tracking devices**  
-No terrestrial arthropod studies using tracking devices on myriapods are mentioned by Batsleer _et al._ (2020) but their paper is of general interest.  
+**Mark-recapture**  
+Color markers: Drahokoupilová & Tuf (2011) used nail polish and bee marker on the pill millipede _Glomeris tetrasticha_ in laboratory settings. There was no observed influence of marking on survival, but there was an evident influence on the frequency of feeding, resting and hiding.  
+* Drahokoupilová T, Tuf IH. (2011): Behavior of pill millipedes can be affected by external marking. _International Journal of Myriapodology_, 6: 51–60. https://doi.org/10.3897/ijm.6.2182
+
+Fluorescent powder: Irons & Snyder (2026) used Magenta Fluorescent UV Powder (Techno Glow, Inc., Ennis, TX) on millipedes. The authors reported their results from the Initial Powder Retention Experiment (lab setting, microcosm), Puddle Test (lab), and Field Experiment (mesocosm). The fluorescent powder successfully marked millipedes in the lab and field over periods of weeks.  
+* Irons, S., & Snyder, B. A. (2026): Use of fluorescent powder as a method for marking millipedes. _Biologia Serbica_, 48 (1), 139–149. https://doi.org/10.5281/zenodo.20649525
+  
+Tracking devices: No terrestrial arthropod studies using tracking devices on myriapods are mentioned by Batsleer _et al._ (2020) but their paper is of general interest.  
 * Batsleer F, Bonte D, Dekeukeleire D, Goossens S, Poelmans W, Van der Cruyssen E, Maes D, and Vandegehuchte ML (2020): The neglected impact of tracking devices on terrestrial arthropods. _Methods in Ecology and Evolution_, 11 (3): 350–361. https://doi.org/10.1111/2041-210X.13356  
   
 **Berlese-Tullgren funnels**  
