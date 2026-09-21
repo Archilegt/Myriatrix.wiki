@@ -3,7 +3,7 @@ Currently a dump list on methods and recommendations related to research on Myri
 **Acknowledgements:**  
 M. Sc. Leif Moritz contributed information on repositories for morphological data and images in 2021. M. Sc. Giovanni Bianco (Senckenberg Gesellschaft für Naturforschung, Frankfurt) contributed two references on tree-related microhabitats (Bütler et al., 2020; Martin et al., 2022) in 2023.  
   
-_Last updated: 10.viii.2025_  
+_Last updated: 21.ix.2026_  
   
 ## **Title**
 The title should fit the paper like a glove to a hand. Don't make the title too broad. If you are dealing with a subgenus, then write e.g., _Otostigmus_ (_Otostigmus_) and not just _Otostigmus_.  
